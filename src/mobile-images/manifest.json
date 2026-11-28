@@ -3161,6 +3161,242 @@
       "height": 1279
     }
   ],
+  "img/nageiredo.jpg": [
+    {
+      "file": "c2875f7c1259220b.webp",
+      "width": 480,
+      "height": 852
+    },
+    {
+      "file": "7a81f15d02eb585f.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/nageiredo/bell.jpg": [
+    {
+      "file": "78d6810dbe1a7c7d.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "b3894ec0913b7f92.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/chain.jpg": [
+    {
+      "file": "f309dc46a20f329c.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/charm.jpg": [
+    {
+      "file": "8311f805fc21fd68.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "9fa87f815bd284e1.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/cover.jpg": [
+    {
+      "file": "a7e32bbcf83dec1c.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nageiredo/footprint.jpg": [
+    {
+      "file": "890a689f57cc5fc3.webp",
+      "width": 720,
+      "height": 1130
+    }
+  ],
+  "img/nageiredo/gloves.jpg": [
+    {
+      "file": "9dfe3796ac9cbc8e.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "fa39db55df95708d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/guardian.jpg": [
+    {
+      "file": "c4506a71827ab164.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "fe56bec3d102c87b.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/hall1.jpg": [
+    {
+      "file": "dd7d831a372f5e40.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "56d47dd23546278a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/hall2.jpg": [
+    {
+      "file": "dd1050121dc9be09.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "330bb1c4713ac6fe.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/honden.jpg": [
+    {
+      "file": "5b826821affbe927.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nageiredo/jizo.jpg": [
+    {
+      "file": "a660a7639d24eb03.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nageiredo/kannon.jpg": [
+    {
+      "file": "242129ce25bcd34b.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nageiredo/monju.jpg": [
+    {
+      "file": "7ce09c109834a0e2.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "cc1f4c89f9db0df5.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/rock.jpg": [
+    {
+      "file": "f0f5c1bd5c711177.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "54b9a00ae941247f.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/rokkon.jpg": [
+    {
+      "file": "6c60292c56d969d8.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "c7300487c457ee3d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/roots.jpg": [
+    {
+      "file": "ed55195dd06b960c.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "d409d2155c0e0d82.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/rules.jpg": [
+    {
+      "file": "b65a25da42bd2529.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nageiredo/sign.jpg": [
+    {
+      "file": "93ec94e9c9c09097.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "6e5c7b44efe0704b.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/statue.jpg": [
+    {
+      "file": "a2ce6e5940994fda.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "cd6ae69b149183a0.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/view.jpg": [
+    {
+      "file": "4dbc1f3a42c8b2b6.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/nageiredo/wagesa.jpg": [
+    {
+      "file": "c622657a6c16c69f.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "27328ae337570adc.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nageiredo/waraji.jpg": [
+    {
+      "file": "2adbc0a01ddc9fe9.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "9ebeb1b920e98e73.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/nagoya-morning.jpg": [
     {
       "file": "eae05f24701ebf39.webp",
