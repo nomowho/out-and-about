@@ -288,7 +288,7 @@
     "date": "2026-11-29"
   },
   "/stories/oslo-people/": {
-    "hash": "34eb63ddbaa03cc7b1092dc526b4621102567afbff5d5b7d64b258680e557203",
+    "hash": "0b56b35f9b3c088e5ea34026d075807c605407a1f8c2f97de3006627e73a52fc",
     "date": "2026-11-29"
   },
   "/stories/lofoten-e10/": {
@@ -496,7 +496,7 @@
     "date": "2026-11-28"
   },
   "/category/guide/": {
-    "hash": "92d1ece0a1db104275ecb75b9dea4bdb0da65d403a0155393fac7554d189274b",
+    "hash": "d2a29561ef17a30df2d952337270ac75e7a4191f52ff430f4c630bd278731ceb",
     "date": "2026-11-29"
   },
   "/series/japan/": {
@@ -512,7 +512,7 @@
     "date": "2026-11-28"
   },
   "/series/norway/": {
-    "hash": "869fcf242d884a919e7e977d25a9cc1e0c4a1bb0ee116a6030d892f72efa03a2",
+    "hash": "dbaad165b5840d07063d4e1e9dda70661f6f15293d0b1e08f9d830593083e41b",
     "date": "2026-11-29"
   },
   "/series/architecture-walk/": {
@@ -568,7 +568,7 @@
     "date": "2026-11-28"
   },
   "/destinations/norway/": {
-    "hash": "6ae34752c1f057f06bdab38ca734492ffcfc24c1e5ccefd54a94c397f25d2f84",
+    "hash": "464d5129edb39f7992ae2403134dd98844aa735bff674eaf9594e886f9186873",
     "date": "2026-11-29"
   },
   "/destinations/sweden/": {
@@ -592,7 +592,7 @@
     "date": "2026-11-28"
   },
   "/destinations/": {
-    "hash": "5ccb981a904d84760e8ecf2eefc1874ca122b08b86669f24ee7cbd2b0be8b029",
+    "hash": "c12708bc06fb24ce4fd467e972dcb1e5883699b4f8ea57a17e8a95572375fa81",
     "date": "2026-11-29"
   },
   "/about/": {
@@ -600,7 +600,7 @@
     "date": "2026-11-23"
   },
   "/stories/": {
-    "hash": "83f4eaef5618b2019591a1ba6b56350cc5a0c136d2316234c3d599b5485322c7",
+    "hash": "dece666da8a4642536b7f36944ed02624ccb9da43a838403f8ead36d8eb6e86b",
     "date": "2026-11-29"
   },
   "/news/": {
@@ -996,8 +996,8 @@
     "date": "2026-11-29"
   },
   "article:oslo-people": {
-    "hash": "bf1bced590883a43777bbef1cc94332473eba44558a65857d12615306e916213",
-    "date": "2026-11-25"
+    "hash": "1f721ad0b130a73a5d266100a8079609109a194fa9f0d97327924de15bc218b1",
+    "date": "2026-11-29"
   },
   "article:lofoten-e10": {
     "hash": "ea136b7fc6d58d8fff255f6900920e2a0f6f16759eff6e9a740ba2f3296f6c26",

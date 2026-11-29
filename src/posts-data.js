@@ -73,7 +73,7 @@ const POSTS = [
   { id:'adachi-museum',      ig:'DAqun5phSWc', likes:181, cat:'ART', extraCats:['NATURE','ARCHITECTURE'],          date:'2024.10.03', region:'Japan', area:'島根', zh:'足立美術館', title:'京都名園都輸給它：連續 23 年日本庭園第一的足立美術館' },
   { id:'tottori-dunes',      ig:'DAoH4T3htHE', likes:139, cat:'NATURE', extraCats:['ARCHITECTURE','FOOD','GUIDE','ART'],       date:'2024.10.02', region:'Japan', area:'鳥取', zh:'鳥取沙丘', title:'最接近月球的風景：爬上 47 公尺的鳥取沙丘馬之背看日本海' },
   { id:'nageiredo',          ig:'DAd3VpChrcB', likes:170, cat:'HISTORY', extraCats:['ARCHITECTURE','NATURE','GUIDE'],      date:'2024.09.28', region:'Japan', area:'鳥取', zh:'三德山投入堂', title:'草鞋翻船、阿嬤脫我襪子：爬上日本最危險的國寶三德山投入堂' },
-  { id:'oslo-people',        ig:'DATi1-4BUnU', likes:170, photo:false, cat:'GUIDE',        date:'2024.09.24', region:'Norway', area:'Oslo', zh:'奧斯陸街頭', title:'冷酷的奧斯陸人？在街上拍了一下午，才發現保持距離也是一種體貼' },
+  { id:'oslo-people',        ig:'DATi1-4BUnU', likes:170, cat:'GUIDE',        date:'2024.09.24', region:'Norway', area:'Oslo', zh:'奧斯陸街頭', title:'冷酷的奧斯陸人？在街上拍了一下午，才發現保持距離也是一種體貼' },
   { id:'lofoten-e10',        ig:'C9pxsjvhiQ2', likes:131, photo:false, cat:'NATURE', extraCats:['GUIDE','ARCHITECTURE'],       date:'2024.07.20', region:'Norway', area:'Lofoten', zh:'E10 國王之路', title:'用一條路把群島縫起來：羅浮敦 E10 國王之路自駕' },
   { id:'a-lofoten',          ig:'C9U8775BYmh', likes:118, cat:'NATURE', extraCats:['HISTORY','ARCHITECTURE','GUIDE'],         date:'2024.07.12', region:'Norway', area:'Lofoten', zh:'Å 村', title:'世界上名字最短的村子只有一個字：Å，和 1844 年老麵包坊的肉桂捲' },
   { id:'reine',              ig:'C9EYy1cBAe8', likes:121, photo:false, cat:'NATURE', extraCats:['ARCHITECTURE','GUIDE'],       date:'2024.07.06', region:'Norway', area:'Lofoten', zh:'Reine 與 Hamnøy', title:'為了一張冬天的照片而來，看到的是夏天：羅浮敦明信片頭版 Reine' },

@@ -3624,6 +3624,179 @@
       "height": 1278
     }
   ],
+  "img/oslo-people.jpg": [
+    {
+      "file": "f25a84d84f555abe.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "28545ff4b7fe7b7b.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/band.jpg": [
+    {
+      "file": "0aa9932829ce73c7.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/oslo-people/banner.jpg": [
+    {
+      "file": "1067bb66eff33776.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/brick.jpg": [
+    {
+      "file": "c0012f9e4a26ab8e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/oslo-people/cafe.jpg": [
+    {
+      "file": "835d5bb2c313040a.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/cover.jpg": [
+    {
+      "file": "508324b8196f9361.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/oslo-people/dogs.jpg": [
+    {
+      "file": "560291f47e45a7ba.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/ducks.jpg": [
+    {
+      "file": "7ebba3cf3061e24e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/oslo-people/eldorado.jpg": [
+    {
+      "file": "4f0597e60ae22cec.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/hall.jpg": [
+    {
+      "file": "66642479eec806ee.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/oslo-people/headphones.jpg": [
+    {
+      "file": "3e1374dc34f93686.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/oslo-people/iceberg.jpg": [
+    {
+      "file": "8ec06a3cb072f791.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/kids.jpg": [
+    {
+      "file": "fa5f46d1bb136bb8.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/oslo-people/ladies.jpg": [
+    {
+      "file": "e539c05b3dea57e0.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/library.jpg": [
+    {
+      "file": "82f0d8e42cb50829.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/museum.jpg": [
+    {
+      "file": "241d81bbd76596db.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/nobel.jpg": [
+    {
+      "file": "4884013c65b4d00f.webp",
+      "width": 720,
+      "height": 430
+    }
+  ],
+  "img/oslo-people/phone.jpg": [
+    {
+      "file": "e26b941bfe44b3fb.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/oslo-people/ramen.jpg": [
+    {
+      "file": "e9409e8a21930516.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/oslo-people/roof.jpg": [
+    {
+      "file": "fbb9efb6e8cd8812.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/oslo-people/sorenga.jpg": [
+    {
+      "file": "692c5bfd5391ca41.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/oslo-people/square.jpg": [
+    {
+      "file": "c3881caa40897c65.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/oslo-people/statue.jpg": [
+    {
+      "file": "80062ad9e7519a9b.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/oslo-people/swim.jpg": [
+    {
+      "file": "a74dee0ec6393e31.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/porta-santa.jpg": [
     {
       "file": "abaf79b97fd6bbc0.webp",
@@ -6769,6 +6942,23 @@
     },
     {
       "file": "44768e758ced8523.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/oslo-people/cover.jpg": [
+    {
+      "file": "d66130af0bbde802.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "1de47ee4becc4a3e.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "19c78cdeeb69cbea.webp",
       "width": 1600,
       "height": 1200
     }
