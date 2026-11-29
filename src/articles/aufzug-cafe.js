@@ -5,7 +5,7 @@
 //   前 CA 總部 1911 年 Paternoster 循環電梯的兩節車廂；營業週三至週日 9–17 時（Falter、The Vienna Review、Spotted by Locals）
 // ⚠️ IG 原文更正：「四座百年木製電梯」改為各車廂的具體來源；「老闆是電梯修復師」改為「電梯收藏家」（來源說施工是他和家人朋友自己完成）
 // 造訪時間：12 月（Nomo 2026-11-20 確認）
-// 照片：Nomo 2026-11-28 補上（output/photos/_待補照片/06_奧地利/aufzug-cafe_Aufzug Café/）：首圖＝DSC09521（橫幅，橫式縮圖自動用它）、直式縮圖＝DSC09523（img/aufzug-cafe.jpg，加 cardV:true）；
+// 照片：Nomo 2026-11-28 補上（output/photos/_待補照片/06_奧地利/aufzug-cafe_Aufzug Café/）：首圖＝官網照 official.jpg（11-29 Nomo 改；原本是 DSC09521＝cover.jpg，現未使用；橫式縮圖自動用首圖）、直式縮圖＝DSC09523（img/aufzug-cafe.jpg，加 cardV:true）；
 //   內文用 09514／3603／3620／2F8A4A9D（IG 用過的同一張）／3611／09519／3604；未用：09522（歪斜、與 09523 相近）、3622（與 2F8A 構圖相同）、9D08B609（與 3611 相近）、
 //   official.jpg＝DSC03246-2-1024x691（官網照，老闆 Christian Tauss 2026-11-28 回信同意使用官網照片，圖說標「Aufzug Café 提供」；只有 1024px，收到原圖再換）
 //   menu.jpg／official.jpg 已列入 journal-exclude.json（菜單屬資訊型、官網照非 Nomo 拍攝）
@@ -19,9 +19,9 @@ POST_DETAIL['aufzug-cafe'] = {
   seoTitle:'維也納 Aufzug Café：坐在百年老電梯裡喝咖啡，中央車站旁的電梯主題咖啡館',
   dek:'Aufzug Café 在維也納中央車站斜對面，2023 年秋天開幕。老闆 Christian Tauss 原本是修電梯的電機技師，收藏了十五座老電梯，挑出三座、四節車廂搬進店裡當座位：1906 年的新藝術裝飾車廂、d’Ester 工廠的木頭車廂，還有兩節 1911 年的 Paternoster 循環電梯。坐進去喝杯咖啡，像搭著電梯回到維也納的黃金年代。',
   updated:'2026-11-28',
-  cover:'img/aufzug-cafe/cover.jpg',
+  cover:'img/aufzug-cafe/official.jpg',   // 11-29 Nomo 指定首圖改官網照 DSC03246-2-1024x691（1024px，收到店家原圖再換）；原首圖 DSC09521＝cover.jpg 暫未使用
   cardV:true,   // /stories/ 用直式縮圖 img/aufzug-cafe.jpg（Nomo 指定直式縮圖 DSC09523）
-  coverCap:"吧台後面，穿著電梯服務員制服拉花的老闆。",
+  coverCap:"牆邊的木頭車廂，每一節都是座位。照片：Aufzug Café 提供（aufzug.cafe），經店家同意使用。",
   place:{
     alt:['Aufzug Café','Aufzug Cafe Wien','Erstes Wiener Aufzug Café','Elevator Café Vienna'],
     address:{ streetAddress:'Wiedner Gürtel 4', addressLocality:'Wien', postalCode:'1040', addressCountry:'AT' }
@@ -41,7 +41,6 @@ POST_DETAIL['aufzug-cafe'] = {
     { t:'p', text:'開咖啡館的念頭，來自一間小咖啡館。烘豆的香味、咖啡機的嘶嘶聲，還有店主對細節的講究，讓他想起自己當初為什麼迷上老電梯。現在他收藏了十五座老電梯，最早的是 1901 年、最晚的 1935 年，最偏愛 1914 年以前的客梯，他的說法是「很養眼」。' },
     { t:'h', id:'elevators', text:'Aufzug Café 的電梯來自哪裡' },
     { t:'p', text:'十五座收藏裡，店裡只放得下三座，一共四節車廂。一節是 1908 年 d’Ester 電梯工廠的木頭車廂，工廠當年在第三區的 Schlachthausgasse 15；一節是 Hanns Füglister 工廠 1906 年的裝飾車廂，木板雕著花紋、鑲著金色飾條，門上的銘牌還印著奧匈帝國時代的「皇家特許」字樣，工廠在第五區的 Embelgasse 17–19。另外兩節，來自同一座 Paternoster 循環電梯。' },
-    { t:'img', size:'wide', src:'img/aufzug-cafe/official.jpg', cap:"牆邊的木頭車廂，每一節都是座位。照片：Aufzug Café 提供（aufzug.cafe），經店家同意使用。" },
     { t:'p', text:'Paternoster 是拉丁文的「我們的天父」，主禱文的開頭。這種電梯沒有門，一串車廂掛在鏈條上不停循環，一側往上、一側往下，乘客看準時機自己跨進跨出，一節接一節轉過去的樣子很像念珠，名字就是從念珠來的。奧地利從 1960 年代起就不再核准新的 Paternoster，國內現存最老、還在運轉的一座，是 1910 年裝在施瓦岑貝格廣場旁 Haus der Industrie 的那一座。' },
     { t:'p', text:'店裡這兩節 Paternoster 車廂是 1911 年的，來自 Schottentor 旁的「前 CA 總部」。那棟大樓 1909 到 1912 年蓋好時，其實是 Wiener Bankverein 銀行的總行；1934 年銀行合併成 Creditanstalt-Bankverein，也就是維也納人說的 CA，這裡當了將近七十年的總部，一直用到 2002 年。現在它叫 Haus am Schottentor，一樓開了超市，地下室是健身房。' },
     { t:'p', text:'一百多年前，電梯在維也納還是奢侈品，所以做得特別講究。Christian 說，一座老電梯是各種手藝的大集合：鎖匠、木工、軟墊師傅，還有他本行的電機。開店前他就說過，要放進店裡的其中一節，是整批收藏裡最華麗、身世最多的一節，「電梯形式的新藝術極致」。' },
