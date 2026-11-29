@@ -20,7 +20,7 @@ POST_DETAIL['belvedere'] = {
   updated:'2026-11-28',
   cover:'img/belvedere/cover.jpg',
   cardV:true,   // /stories/ 用直式縮圖 img/belvedere.jpg（DSC09556 上宮正面，Nomo 11-29 改；原本 09621）
-  cardPos:'50% 65%',   // 直式卡片取景：11-29 Nomo「圖不要裁到頭，往上移」→ 往下露出更多，底下人群不被裁到頭（預設 50%）
+  // 11-29 試過 cardPos:'50% 65%'（猜是底下人群被裁到頭），Nomo 說改回來，現為預設置中 50%
   coverCap:'冬天的水池很安靜，整座上美景宮都倒映在裡面。',
   place:{
     alt:['Belvedere','Schloss Belvedere','Upper Belvedere','Oberes Belvedere','Lower Belvedere','Unteres Belvedere','美景宮','觀景宮'],
