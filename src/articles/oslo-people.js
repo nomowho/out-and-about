@@ -25,7 +25,7 @@ POST_DETAIL['oslo-people'] = {
   dek:'在奧斯陸街上拍了一天的人：挪威人很少大聲說話，等紅燈會自動站開一段距離，看久了才發現那是一種體貼。從老戲院改成的書店、週末的銅管樂隊，到港邊可以走上屋頂的歌劇院、在峽灣裡游泳的人，這座建城近千年、改過三次名字的首都，把最好的位置都留給了市民。',
   updated:'2026-11-29',
   cover:'img/oslo-people/cover.jpg',
-  coverPos:'50% 60%',  // 首圖往上移 10%（預設 50%→60%，多露下方水面；Nomo 11-29）
+  coverPos:'50% 70%',  // 首圖往上移 20%（預設 50%→60%→70%，多露下方水面；Nomo 11-29 兩次各上移 10%）
   coverCap:'白色的歌劇院從水裡斜斜長上來，屋頂上走著的都是人。',
   cardH:'img/oslo-people/roof.jpg',   // 橫式卡片格＝IMG_2645 歌劇院屋頂（Nomo 指定）
   cardV:true,                         // /stories/ 用直式縮圖 img/oslo-people.jpg（IMG_2679 She Lies，Nomo 指定）
