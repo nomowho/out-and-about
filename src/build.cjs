@@ -90,14 +90,14 @@ function dims(rel) {
 }
 const MOBILE_MEDIA = JSON.parse(read('mobile-images/manifest.json'));
 const missing = [];
-function img(src, alt, { lazy = true, sizes = '100vw', cls = '', small = false, mobile = true } = {}) {
+function img(src, alt, { lazy = true, sizes = '100vw', cls = '', small = false, mobile = true, mobileKey = '' } = {}) {
   const rel = src.replace(/^\//, ''), d = dims(rel), mrel = rel.replace(/\.[^.]+$/, '.m.jpg'), m = dims(mrel), srel = rel.replace(/\.[^.]+$/, '.s.jpg'), sm = small ? dims(srel) : null;
   if (!d) missing.push(rel);
   const lrel = rel.replace(/.[^.]+$/, '.l.jpg'), lg = dims(lrel);
   const parts = [sm && d && sm.w < d.w && (!m || sm.w < m.w) ? `/${srel} ${sm.w}w` : '', d && m && m.w < d.w ? `/${mrel} ${m.w}w` : '', lg && d && lg.w < d.w && (!m || lg.w > m.w) ? `/${lrel} ${lg.w}w` : '', d ? `/${rel} ${d.w}w` : ''].filter(Boolean);   // small＝另加 600px 縮圖（Photo Journal 瀑布流用）
   const srcset = parts.length > 1 ? ` srcset="${parts.join(', ')}" sizes="${sizes}"` : '';
   const image = `<img src="/${srcset && m ? mrel : rel}"${srcset} alt="${esc(alt || '')}"${d ? ` width="${d.w}" height="${d.h}"` : ''}${lazy ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async"${cls ? ` class="${cls}"` : ''}>`;
-  const variants = mobile && MOBILE_MEDIA[rel];
+  const variants = mobile && ((mobileKey && MOBILE_MEDIA[mobileKey]) || MOBILE_MEDIA[rel]);   // mobileKey：首圖用 4:3 裁切的大尺寸版本（optimize-mobile-images.py）
   return variants ? `<picture><source media="(max-width:700px)" type="image/webp" srcset="${variants.map(v => '/assets/mobile-images/' + v.file + ' ' + v.width + 'w').join(', ')}" sizes="${sizes}">${image}</picture>` : image;
 }
 const CARD_SIZES = '(max-width:560px) calc(100vw - 40px), (max-width:1000px) 50vw, 380px';   // 手機卡片左右各 20px 留白，標準確才會選 720px 縮圖（PageSpeed 11-18）
@@ -370,7 +370,7 @@ for (const p of POSTS) {
     ? `<header class="ahead noimg">${head}</header>`
     : split
       ? `<section class="split"><header class="ahead">${head}</header><figure>${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '(max-width:900px) 100vw, 44vw' })}${d.coverCap ? `<figcaption>${d.coverCap}</figcaption>` : ''}</figure></section>`
-      : `<div class="cover">${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '100vw' }).replace('<img ', (d.coverPos || Number.isFinite(d.coverSaturation)) ? `<img style="${d.coverPos ? `object-position:${d.coverPos};` : ''}${Number.isFinite(d.coverSaturation) ? `filter:saturate(${d.coverSaturation});` : ''}" ` : '<img ')}</div>${d.coverCap ? `<p class="covercap">${d.coverCap}</p>` : ''}<header class="ahead">${head}</header>`;
+      : `<div class="cover">${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '100vw', mobileKey: 'cover:' + cover }).replace('<img ', (d.coverPos || Number.isFinite(d.coverSaturation)) ? `<img style="${d.coverPos ? `object-position:${d.coverPos};` : ''}${Number.isFinite(d.coverSaturation) ? `filter:saturate(${d.coverSaturation});` : ''}" ` : '<img ')}</div>${d.coverCap ? `<p class="covercap">${d.coverCap}</p>` : ''}<header class="ahead">${head}</header>`;
   const heads = d.body.filter(b => b.t === 'h');
   const bodyHtml = withSignoff(layoutSides(d.body).map(block), related);
   const linkedInText = new Set([...((bodyHtml.match(/<nav class="related-reading"[\s\S]*?<\/nav>/) || [''])[0]).matchAll(/href="(?:https:\/\/nomowho\.com)?\/stories\/([^/"?#]+)\//g)].map(m => m[1]));

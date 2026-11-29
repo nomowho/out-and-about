@@ -420,13 +420,6 @@
       "height": 1279
     }
   ],
-  "img/aufzug-cafe/cover.jpg": [
-    {
-      "file": "9c10bc1830516366.webp",
-      "width": 720,
-      "height": 405
-    }
-  ],
   "img/aufzug-cafe/front.jpg": [
     {
       "file": "851dcd824ce47830.webp",
@@ -475,18 +468,6 @@
       "file": "23fbaf6e953ac67d.webp",
       "width": 720,
       "height": 486
-    }
-  ],
-  "img/aufzug-cafe/street.jpg": [
-    {
-      "file": "d54af289f063e7f5.webp",
-      "width": 480,
-      "height": 640
-    },
-    {
-      "file": "9b0f1c404379fb1e.webp",
-      "width": 720,
-      "height": 960
     }
   ],
   "img/aufzug-cafe/table.jpg": [
@@ -6411,6 +6392,495 @@
       "file": "b5b9a899c372127f.webp",
       "width": 720,
       "height": 1278
+    }
+  ],
+  "cover:img/adachi-museum/cover.jpg": [
+    {
+      "file": "649acb94639be522.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "4ea20735957830cf.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/aufzug-cafe/official.jpg": [
+    {
+      "file": "46a1503b18f11bac.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "e51fb204e8a6735e.webp",
+      "width": 921,
+      "height": 691
+    }
+  ],
+  "cover:img/belvedere/cover.jpg": [
+    {
+      "file": "0c5235684b353b75.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "23a4e5ff0f8d222e.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "526097a6be6c2669.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/belvedere-klimt/crowd.jpg": [
+    {
+      "file": "1ee4f589e0b15716.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "4c7283f4fbf88bff.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "e6f469e1760c293c.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/bergen/harbour-cover-hq.jpg": [
+    {
+      "file": "731255dd78a030f3.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "f281bdca7178d071.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "6b129a91913e9ca5.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/budapest-parliament/cover.jpg": [
+    {
+      "file": "064fc4ad4f53a1cc.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "e6522df1093c61b5.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "5c0853ac19518b63.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/byrne-portugal/cover.jpg": [
+    {
+      "file": "915446eebcfa4ba4.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "46f499a7d43f3304.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "4c07aa89371cf33b.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/caravaggio/cover.jpg": [
+    {
+      "file": "4b64cb252f550a00.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "504332195c9ada41.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "6d0975a6ff982c5c.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/como-christmas/cover.jpg": [
+    {
+      "file": "477f2d232470d4d6.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "8d533bc3a430824a.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/dolomiti-winter/c02.jpg": [
+    {
+      "file": "eed27c9667975d85.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "98a186302d656502.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "43089d0433ca562d.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/etna/cover.jpg": [
+    {
+      "file": "2e1edec402e96261.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "f1e9f61ab54276aa.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "8dad10b4bbbcf926.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/hallstatt/cover.jpg": [
+    {
+      "file": "2f61cf9f44e677f5.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "77747ed3551ad30e.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "36b37cbac246c4d3.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/hundertwasser/cover.jpg": [
+    {
+      "file": "339c4a0589fd5d84.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "3f665d0f114423a3.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "14e57e04682dc228.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/kilden/cover.jpg": [
+    {
+      "file": "7e18a699ec712a31.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "301d514c3868e07c.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/koenigssee/cover.jpg": [
+    {
+      "file": "528260daeb6d2c95.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "d20f0a1f10e3f61d.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/lofoten-stockfish/fish-heads-cover.jpg": [
+    {
+      "file": "d391b52802f5482b.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "cc39227bc2147a5d.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/matera/cover.jpg": [
+    {
+      "file": "281f13bca0bb0331.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "d7bb013931da0668.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "b2d91c1c706917e7.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/nageiredo/cover.jpg": [
+    {
+      "file": "1eac1064dce6cab8.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "2c7d925558c57c82.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "44768e758ced8523.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/reinebringen/cover.jpg": [
+    {
+      "file": "f5070950e4a48e9a.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "563fe6ef72fb22a0.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/sagrada-familia/content-card01.jpg": [
+    {
+      "file": "0807bcaa90ab2090.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "953df10aea7e2068.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "7b808c811a2dc360.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/salzburg/cover.jpg": [
+    {
+      "file": "264c62586499a125.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "55b0ae295967eccb.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "d4863705c700d52a.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/secession/cover.jpg": [
+    {
+      "file": "c1469b55cd4e8f72.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "1eed1bbb694280e3.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "ea332e8ba7727787.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/siracusa/cover.jpg": [
+    {
+      "file": "b2fb432818ae340c.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "18e0ec01ac669ec6.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "da41c3141fb0c6dc.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/stavanger/fjord.jpg": [
+    {
+      "file": "9c873b1efea7cb2f.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "4683315cab4540a7.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/szentendre/cover.jpg": [
+    {
+      "file": "d468e052bb030569.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "bae602be325a2c1c.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "d491b1c20a64c959.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/taormina/cover.jpg": [
+    {
+      "file": "c4347ccc3a1d436c.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "a6ff6a312536ee58.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "fa8e3a74b2c934f8.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/terme-di-caracalla/IMG_1116.jpg": [
+    {
+      "file": "8ea82fd293f0342d.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "514de655111f86c9.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "27ed61f93c02a221.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/the-twist/cover.jpg": [
+    {
+      "file": "532156e0f1a1a85b.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "480d0cde0c6c059d.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/tivoli/cover.jpg": [
+    {
+      "file": "8660c8219be1a838.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "5f75677d52491fd3.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "42cffe3d79c10aa9.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/tottori-dunes/cover.jpg": [
+    {
+      "file": "1f4381b9a31bc310.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "0c170191414cbbf4.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/under/aerial.jpg": [
+    {
+      "file": "c75fe2bd221ea745.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "023f68a5e0b6d690.webp",
+      "width": 1200,
+      "height": 900
+    }
+  ],
+  "cover:img/vienna-christmas/night.jpg": [
+    {
+      "file": "3b3ee618bd3dde9b.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "1decc700e9622d14.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "41a642285d94ce98.webp",
+      "width": 1600,
+      "height": 1200
     }
   ]
 }
