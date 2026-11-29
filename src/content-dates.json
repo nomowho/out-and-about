@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "02d1eb342814a9ad3825eae714b6bf985a0fdc8d489c8fb2abaf611317163e24",
-    "date": "2026-11-28"
+    "hash": "3336d8fd9d26640833c475a5af289f28513a71c9b6df776984ebbd0d5905e6a6",
+    "date": "2026-11-29"
   },
   "/stories/dolomiti-winter/": {
     "hash": "ded7c9dceb761f7aea24254989100e66b84d580cd61062bf77996f35780c85e1",
@@ -468,12 +468,12 @@
     "date": "2026-11-27"
   },
   "/news/chiricahua/": {
-    "hash": "360acb480b8fb2b0a722a9dfcc7b5a865e5d04a71cfdde21f29db6936990b0fa",
-    "date": "2026-11-28"
+    "hash": "59eb2669525074db43ac16426e5bb5851a247caffbfe7c7a01d05c361dfd280d",
+    "date": "2026-11-29"
   },
   "/news/beautiful-shops/": {
-    "hash": "29aa9f5aee589912f6bc2e2cea6ab80763539e5372afe9ce4635ecff0585f6ac",
-    "date": "2026-11-28"
+    "hash": "fc1d5d2fe1cd8645d5059d827f86bf32aa19b1b70ded2b1b2d901ab86249423b",
+    "date": "2026-11-29"
   },
   "/category/architecture/": {
     "hash": "07406b0f50db1d5cbff903f3bf37d848167d31fb7f51260fbb38942a5f45a52b",
@@ -604,12 +604,12 @@
     "date": "2026-11-29"
   },
   "/news/": {
-    "hash": "70f68b7ca4ee66e28f6f44cb5a5d007c0b5b977ea30e46bd2de30e00c29f547c",
-    "date": "2026-11-28"
+    "hash": "e4c7e4edcc87ae56cec1412b5cd023c201cef7caa4cf12cc5c43279a7914c31d",
+    "date": "2026-11-29"
   },
   "/news/archive/": {
-    "hash": "df87034b77ba0648f560daa401673f1074716c404dcd97995e6b49c430a8c294",
-    "date": "2026-11-28"
+    "hash": "bc14344db86b4c6b5bd741661c7d38e3e33afec252db5e82344806f2d0debc20",
+    "date": "2026-11-29"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1264,8 +1264,8 @@
     "date": "2026-11-26"
   },
   "/news/brussels-kanal-centre-pompidou-museum-2026/": {
-    "hash": "6f6ca277b0174493b5ef7b1230dac26400c6e30caad25107299edddf1bb2ba4d",
-    "date": "2026-11-28"
+    "hash": "9447168bfedf3b7d6e93e106ffb484e1c9c58f3ccb048ecdac5e6c254c71c7b2",
+    "date": "2026-11-29"
   },
   "/journal/page/12/": {
     "hash": "571427db73874a000ebd0c77d18e8cbecdb26ce65c54b4b162aa6e05131bcc6c",
@@ -1298,5 +1298,13 @@
   "/stories/belvedere-klimt/": {
     "hash": "90f846a6c4c9b15651cde44247272d6be60cf3f248f3045bf7df9d32c9420145",
     "date": "2026-11-28"
+  },
+  "news:cervinia-vs-zermatt-cheaper-matterhorn-2026": {
+    "hash": "a970778673dacd8910baebea0b3462cbe6cff28e6f14a484808344d3efe30e4a",
+    "date": "2026-11-24"
+  },
+  "/news/cervinia-vs-zermatt-cheaper-matterhorn-2026/": {
+    "hash": "efcc6540bdc66b1844ff3a2873fbc84e19741c7e6da5f0c64e80c574c2dd6033",
+    "date": "2026-11-29"
   }
 }
