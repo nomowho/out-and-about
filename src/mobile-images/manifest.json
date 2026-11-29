@@ -671,6 +671,13 @@
       "height": 406
     }
   ],
+  "img/belvedere/fountain.jpg": [
+    {
+      "file": "926f6be4adbf310d.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
   "img/belvedere/gallery.jpg": [
     {
       "file": "e3e8fd9d381092fd.webp",
@@ -3251,14 +3258,9 @@
       "height": 406
     }
   ],
-  "img/nageiredo/monju.jpg": [
+  "img/nageiredo/monju-lg.jpg": [
     {
-      "file": "7ce09c109834a0e2.webp",
-      "width": 480,
-      "height": 640
-    },
-    {
-      "file": "cc1f4c89f9db0df5.webp",
+      "file": "6a4e941e3499d41f.webp",
       "width": 720,
       "height": 960
     }

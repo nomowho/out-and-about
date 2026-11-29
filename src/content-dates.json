@@ -260,8 +260,8 @@
     "date": "2026-11-28"
   },
   "/stories/belvedere/": {
-    "hash": "e0935b9456268f3cf849d58105b683030c18f0bc58189e639b29799a58c20453",
-    "date": "2026-11-28"
+    "hash": "997dfb3477f7a252083e8192453ae758744da4a5a519da8ea83c8bb4a00edee3",
+    "date": "2026-11-29"
   },
   "/stories/aufzug-cafe/": {
     "hash": "b47200cb79842f0806579cdc633c1044312bc8dacc5362e1607fc924ad29fd6b",
@@ -284,7 +284,7 @@
     "date": "2026-11-28"
   },
   "/stories/nageiredo/": {
-    "hash": "208924d725ccb153f3eb21ed1c38d477abc054420e49bf91abe2cfce0ec152c0",
+    "hash": "527fa1c558b3d5dd643fa6141d5201b6c63993d6cc0804470382ed27b637a9e3",
     "date": "2026-11-29"
   },
   "/stories/oslo-people/": {
@@ -968,8 +968,8 @@
     "date": "2026-11-28"
   },
   "article:belvedere": {
-    "hash": "390f397d1e79eec98904b3d8dc6ad3c45ec27c7d9dce201d697f1f939df2f813",
-    "date": "2026-11-28"
+    "hash": "1f923278f85378789c9b917bb79290d58cb3d65fbb93754a6dc6a7f243e728ab",
+    "date": "2026-11-29"
   },
   "article:aufzug-cafe": {
     "hash": "7d6a065f9aa5c7014f2e5f2100ab77b996785eb7d6dbc607d4ed870c5dc6b5ad",
@@ -992,7 +992,7 @@
     "date": "2026-11-26"
   },
   "article:nageiredo": {
-    "hash": "edce03fed6ba6c0f87eecc1c79e612c8e97b7c5dd1acf2d2d33928675c6e99a8",
+    "hash": "aa7f22baa28df71642cc1cf05f4bed92c16f311bf32acc1abf274dab945e7230",
     "date": "2026-11-29"
   },
   "article:oslo-people": {
