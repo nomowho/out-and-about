@@ -10,7 +10,7 @@ out=root/'src'/'mobile-images'; out.mkdir(exist_ok=True)
 rels=set()
 for page in [*(root/'stories').glob('*/index.html'),root/'stories/index.html',*(root/'series').glob('*/index.html')]:
  for tag in re.findall(r'<img\s[^>]+>',page.read_text(encoding='utf-8')):
-  match=re.search(r'src="/([^"?]+\.jpg)"',tag)
+  match=re.search(r'src="(?:https://img\.nomowho\.com)?/([^"?]+\.jpg)(?:\?[^"]*)?"',tag)
   if not match: continue
   rel=re.sub(r'\.[msl]\.jpg$','.jpg',match[1]); rels.add(rel)
 manifest={};before=after=0;encoded=skipped=0
@@ -45,7 +45,7 @@ for page in sorted((root/'stories').glob('*/index.html')):
  if not box: continue
  tag=re.search(r'<img\s[^>]+>',box[1])
  if not tag: continue
- src=re.search(r'src="/([^"?]+\.jpg)"',tag[0])
+ src=re.search(r'src="(?:https://img\.nomowho\.com)?/([^"?]+\.jpg)(?:\?[^"]*)?"',tag[0])
  if not src: continue
  rel=re.sub(r'\.[msl]\.jpg$','.jpg',src[1]); original=root/rel
  if not original.exists(): continue

@@ -1,0 +1,8 @@
+# wrangler（Cloudflare 工具）暫存
+.wrangler/
+
+# 圖片在 Cloudflare R2（img.nomowho.com），新圖片不再加進網站倉庫（2026-11-29 Nomo 同意）。
+# 已追蹤的舊圖片先保留一兩週讓 Google 換網址，之後再 git rm --cached 移除（src/mobile-images/manifest.json 要留）
+/img/
+/assets/mobile-images/
+/src/mobile-images/*.webp

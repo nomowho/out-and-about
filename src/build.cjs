@@ -5,6 +5,7 @@
 const fs = require('fs'), path = require('path'), vm = require('vm'), crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '..'), SRC = __dirname;
 const CFG = JSON.parse(fs.readFileSync(path.join(SRC, 'site.config.json'), 'utf8'));
+const IMG_BASE = String(process.env.IMG_BASE !== undefined ? process.env.IMG_BASE : (CFG.imgBase || '')).replace(/\/+$/, '');   // 圖片網域（Cloudflare R2）；空字串＝圖片仍由本站提供
 const SITE = CFG.url.replace(/\/$/, '');           // 正式網址（不含結尾斜線）
 const abs = p => SITE + p;
 const read = f => fs.readFileSync(path.join(SRC, f), 'utf8');
@@ -183,7 +184,8 @@ function page({ file, title, desc, metaDescription = desc, canonical, type = 'we
 <link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/assets/browser-logo.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="/assets/browser-logo.png">
-${extraHead}<link rel="preload" href="/assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+${IMG_BASE ? `<link rel="preconnect" href="${IMG_BASE}">
+` : ''}${extraHead}<link rel="preload" href="/assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/${style}.css?v=${assetVersion(style + '.css')}">
 <link rel="stylesheet" href="/assets/common.css?v=${assetVersion('common.css')}">
@@ -933,3 +935,8 @@ if (CFG.domain) fs.writeFileSync(path.join(ROOT, 'CNAME'), CFG.domain + '\n');
   if (fs.existsSync(nd)) for (const e of fs.readdirSync(nd, { withFileTypes: true })) if (e.isDirectory() && !keep.has(e.name)) { fs.rmSync(path.join(nd, e.name), { recursive: true, force: true }); console.log('news retired:', e.name); } }
 console.log(`built: ${POSTS.length} stories, ${newsAll.length} news (${newsNew.length} latest), ${Object.keys(CATS).length} categories, ${SERIES.length} series, ${regions.length} destinations → ${SITE}`);
 if (missing.length) console.warn('MISSING IMAGES:', [...new Set(missing)]);
+/* 圖片網域（Cloudflare R2）：src/site.config.json 的 imgBase 有值時，把所有輸出檔的圖片網址改指向圖片網域並加 ?v=雜湊；空字串＝不改寫（退回用）。環境變數 IMG_BASE 可覆寫 */
+{ const base = IMG_BASE;
+  if (base) { const r = require('./img-rewrite.cjs').rewriteTree(ROOT, base, path.join(SRC, 'r2-manifest.json'));
+    console.log(`img base ${base}: ${r.changed}/${r.scanned} files rewritten`);
+    if (r.missing.length) console.warn('IMG REWRITE: no local file for', r.missing.length, 'urls, e.g.', r.missing.slice(0, 5)); } }
