@@ -3242,28 +3242,11 @@
       "height": 960
     }
   ],
-  "img/nageiredo/hall1.jpg": [
+  "img/nageiredo/hall.jpg": [
     {
-      "file": "dd7d831a372f5e40.webp",
-      "width": 480,
-      "height": 640
-    },
-    {
-      "file": "56d47dd23546278a.webp",
+      "file": "27e0f191b6558836.webp",
       "width": 720,
-      "height": 960
-    }
-  ],
-  "img/nageiredo/hall2.jpg": [
-    {
-      "file": "dd1050121dc9be09.webp",
-      "width": 480,
-      "height": 640
-    },
-    {
-      "file": "330bb1c4713ac6fe.webp",
-      "width": 720,
-      "height": 960
+      "height": 406
     }
   ],
   "img/nageiredo/honden.jpg": [
@@ -3331,25 +3314,6 @@
     },
     {
       "file": "d409d2155c0e0d82.webp",
-      "width": 720,
-      "height": 960
-    }
-  ],
-  "img/nageiredo/rules.jpg": [
-    {
-      "file": "b65a25da42bd2529.webp",
-      "width": 720,
-      "height": 406
-    }
-  ],
-  "img/nageiredo/sign.jpg": [
-    {
-      "file": "93ec94e9c9c09097.webp",
-      "width": 480,
-      "height": 640
-    },
-    {
-      "file": "6e5c7b44efe0704b.webp",
       "width": 720,
       "height": 960
     }

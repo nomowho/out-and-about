@@ -3,6 +3,7 @@
 // 照片：Nomo 2026-11-28 補上（output/photos/_待補照片/06_奧地利/belvedere_美景宮/）：封面＝DSC09709（人群後的《吻》，橫幅；Nomo 2026-11-28 指定，原本用直式 DSC09713）、直式縮圖＝DSC09713（img/belvedere-klimt.jpg，cardV:true，內文也用 kiss.jpg）、
 //   橫式縮圖 cardH＝DSC09709（同封面）；內文 IMG_4054 judith／4043 fritza＋4038 adele2／4050 sunflower／4039 bride＋4070 white／4072 schiele
 //   畫作照片（克林姆、席勒皆 1918 年過世，作品已屬公有領域）列入 journal-exclude.json（框裱畫作不進 Journal）
+// 2026-11-29 Nomo 指示新增並排兩張：DSC09740（Sala Terrena 的亞特拉斯）＋DSC09724（白色大樓梯），沿用歷史建築篇已出好的 img/belvedere/atlas.jpg、stair.jpg（3:4 裁切），放在「去美景宮看克林姆要注意什麼」段落
 // 造訪時間：EXIF 12 月 24 日，iPhone 拍畫作 12:49–13:30、Sony 拍《吻》約當地 13:57；info 只寫 12 月
 // 查證（2026-11-28）：美景宮線上典藏（《吻》1908 Kunstschau 以 Liebespaar 展出、左下角未完成、1908-07-10 決定以 25,000 克朗購入、1909 年 6 月底完成、7-22 送達；
 //   金、銀、鉑箔與黃銅箔，背景在油樹脂未乾時灑入碎箔；男方角形女方圓形；胸針〈Umarmung〉EMILIE 與 30.8.1908、Alice Strobl 1984 的推測與典藏文章的保留看法；
@@ -63,6 +64,7 @@ POST_DETAIL['belvedere-klimt'] = {
     { t:'p', text:'美景宮也收藏了席勒的《死神與少女》（1915 年，150 × 180 公分）。那一年，席勒告訴從 1911 年起就跟他住在一起的模特兒瓦莉・諾伊齊爾（Wally Neuzil），他要娶艾迪絲・哈姆斯，瓦莉當場離開，從此再也沒見過他。畫裡兩個人緊緊抱在一起，一般認為抱著少女的死神就是席勒自己；他最早替這幅畫取的名字，是《男人與女孩》。' },
     { t:'h', id:'tips', text:'去美景宮看克林姆要注意什麼' },
     { t:'p', text:'克林姆的畫都在上美景宮，上宮每天 9:00 到 18:00 開放。《吻》前面幾乎整天都有人，想拍到比較乾淨的畫面，開館後第一個時段或傍晚比較有機會。我是早上先逛花園，中午過後才進上宮，結果就是照片裡那一大群人。' },
+    { t:'pair', imgs:['img/belvedere/atlas.jpg','img/belvedere/stair.jpg'], cap:'左：進了上宮，白色大廳裡的巨人像扛著天花板。右：白色大樓梯往上，通到樓上的展廳。' },
     { t:'p', text:'想看克林姆的另一面，可以再去分離派會館看《貝多芬飾帶》，兩個地方搭電車或走路都不遠。' },
     { t:'p', text:'→ 美景宮本身的故事：<a href="/stories/belvedere/">將軍的夏宮與國家條約</a>｜<a href="/stories/secession/">分離派會館的《貝多芬飾帶》</a>｜<a href="/stories/aufzug-cafe/">附近的 Aufzug Café</a>' }
   ],
