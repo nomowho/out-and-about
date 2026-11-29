@@ -1,7 +1,7 @@
 // 美景宮｜歷史建築篇。原本由 IG 貼文 DBVKLqXBZO8（2024-10-20，152 讚）改寫成一篇以克林姆為主的文章；
 //   2026-11-28 Nomo 補照片時指示拆成兩篇：本篇（原網址 /stories/belvedere/）講宮殿歷史與建築，克林姆畫作移到 belvedere-klimt.js
 // 照片：Nomo 2026-11-28 補上（output/photos/_待補照片/06_奧地利/belvedere_美景宮/），Nomo 指定封面＝DSC09472（水池倒影）；
-//   直式縮圖＝DSC09621（img/belvedere.jpg，cardV:true）；內文 09421 gate／09434 lion＋09435 iron／09475 sun／09530 roof／09477 pavilion／
+//   直式縮圖＝DSC09556（img/belvedere.jpg，cardV:true；11-29 起，之前依序用過 09621／09477）；內文 09421 gate／09434 lion＋09435 iron／09475 sun／09530 roof／09477 pavilion／
 //   09539 view／09572 axis／09632 fountain（小天使噴泉，Nomo 11-29 指示新增、圖說用好玩的寫法）／09545 lower／09627 spider／09740 atlas＋09724 stair／09733 marble／09707 ceiling／09705 window／
 //   09718 gallery＋09722 visitor／IMG_4069 napoleon；未用：09580（花園小徑，與 axis 重複）、09642（施瓦岑貝格廣場蘇聯紀念碑，不在美景宮內）、IMG_4030（木雕十字架，認不出是哪件作品）
 //   09722 畫面裡的人應是同行者，圖說只寫房間不寫人
@@ -19,7 +19,8 @@ POST_DETAIL['belvedere'] = {
   dek:'美景宮（Belvedere）是打敗鄂圖曼的歐根親王在維也納城南山坡上蓋的巴洛克夏宮：下宮 1712 年動工，上宮 1723 年完成，中間是一整座法式花園。親王死後由瑪麗亞・特蕾莎買下，上宮在 1777 年成為世界最早的公共美術館之一；1955 年 5 月 15 日，奧地利在上宮的大理石廳簽下國家條約，重新成為獨立國家。',
   updated:'2026-11-28',
   cover:'img/belvedere/cover.jpg',
-  cardV:true,   // /stories/ 用直式縮圖 img/belvedere.jpg（DSC09621 花園中軸線）
+  cardV:true,   // /stories/ 用直式縮圖 img/belvedere.jpg（DSC09556 上宮正面，Nomo 11-29 改；原本 09621）
+  cardPos:'50% 65%',   // 直式卡片取景：11-29 Nomo「圖不要裁到頭，往上移」→ 往下露出更多，底下人群不被裁到頭（預設 50%）
   coverCap:'冬天的水池很安靜，整座上美景宮都倒映在裡面。',
   place:{
     alt:['Belvedere','Schloss Belvedere','Upper Belvedere','Oberes Belvedere','Lower Belvedere','Unteres Belvedere','美景宮','觀景宮'],
