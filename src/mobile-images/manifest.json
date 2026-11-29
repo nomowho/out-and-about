@@ -1,4 +1,93 @@
 {
+  "img/a-lofoten.jpg": [
+    {
+      "file": "fd514b995c4742a2.webp",
+      "width": 480,
+      "height": 720
+    },
+    {
+      "file": "706f33c26436eb1f.webp",
+      "width": 720,
+      "height": 1080
+    }
+  ],
+  "img/a-lofoten/bakery.jpg": [
+    {
+      "file": "ca835e3b8b1f1426.webp",
+      "width": 720,
+      "height": 957
+    }
+  ],
+  "img/a-lofoten/cover.jpg": [
+    {
+      "file": "ccb6ebab4091e1e1.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/a-lofoten/frame.jpg": [
+    {
+      "file": "161804a185ab7726.webp",
+      "width": 720,
+      "height": 542
+    }
+  ],
+  "img/a-lofoten/gulls.jpg": [
+    {
+      "file": "e3ad32e7e68e052f.webp",
+      "width": 720,
+      "height": 1217
+    }
+  ],
+  "img/a-lofoten/houses.jpg": [
+    {
+      "file": "0a5abc388b7eecc9.webp",
+      "width": 720,
+      "height": 957
+    }
+  ],
+  "img/a-lofoten/kraken.jpg": [
+    {
+      "file": "1aa635fdbeb3dee9.webp",
+      "width": 720,
+      "height": 1080
+    }
+  ],
+  "img/a-lofoten/loom.jpg": [
+    {
+      "file": "67c1fb15e2c46fd2.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/a-lofoten/meadow.jpg": [
+    {
+      "file": "2323ec6f1d1e6e89.webp",
+      "width": 720,
+      "height": 957
+    }
+  ],
+  "img/a-lofoten/rorbu.jpg": [
+    {
+      "file": "8ef06180721382ae.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/a-lofoten/signpost.jpg": [
+    {
+      "file": "101039f3dcfef1be.webp",
+      "width": 720,
+      "height": 957
+    }
+  ],
+  "img/a-lofoten/tables.jpg": [
+    {
+      "file": "725beef06df9cf9c.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/adachi-museum.jpg": [
     {
       "file": "2999b8d61dac551a.webp",
@@ -6389,6 +6478,23 @@
       "file": "b5b9a899c372127f.webp",
       "width": 720,
       "height": 1278
+    }
+  ],
+  "cover:img/a-lofoten/cover.jpg": [
+    {
+      "file": "fac92de8c29f2f26.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "5936c042d64aaa2c.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "376eed40b38967ab.webp",
+      "width": 1600,
+      "height": 1200
     }
   ],
   "cover:img/adachi-museum/cover.jpg": [
