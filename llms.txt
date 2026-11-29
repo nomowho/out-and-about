@@ -62,7 +62,7 @@
 - [三德山投入堂登山全紀錄：日本最危險的國寶，鎖鏈攀岩、草鞋翻船與入山 8 條規定](https://nomowho.com/stories/nageiredo/): 三德山三佛寺在鳥取縣三朝町，是天台宗修驗道的寺，傳說 706 年由役小角開山。最深處的奧院「投入堂」是國寶，一座木造小堂卡在斷崖的凹洞裡，平安時代後期蓋成，當年怎麼蓋上去至今沒人說得清楚。
 - [羅浮敦 Lofoten 自駕 E10 國王之路：一條路串起整個群島，終點是名字只有一個字的 Å](https://nomowho.com/stories/lofoten-e10/): E10 是貫穿挪威羅浮敦群島的主幹道，挪威人叫它「國王奧拉夫之路」（Kong Olavs vei），往西一路開到最南端的小村 Å 就是終點。2007 年 Lofast 道路通車後，從挪威本島開車進羅浮敦不必再搭渡輪。
 - [世界上名字最短的村子 Å：羅浮敦 Lofoten E10 終點，1844 年老麵包坊的肉桂捲](https://nomowho.com/stories/a-lofoten/): Å 是挪威羅浮敦群島最南端的小漁村，也是 E10 公路的終點。名字只有一個字母，意思是「小河」，是世界上最短的地名之一。整個村子幾乎都是挪威漁村博物館，保留著紅色的漁人小屋 rorbu 和曬魚架，外海還有讓愛倫坡寫進小說的大漩渦。
-- [羅浮敦 Lofoten｜Reine 與 Hamnøy：明信片頭版的紅色漁屋村，夏天夜裡的粉紅色山頭](https://nomowho.com/stories/reine/): Reine 是挪威羅浮敦群島最常出現在明信片上的漁村，紅白相間的漁屋貼著海岸，背後是從海面直直拔起的尖峰。往東 6 公里的 Hamnøy，從橋上看出去的紅色漁屋島，是全挪威最常被拍的畫面之一；旁邊的 Sakrisøy 則是一排黃色漁屋。
+- [羅浮敦 Lofoten｜Reine 與 Hamnøy：明信片頭版的紅色漁屋村，夏天夜裡的粉紅色山頭](https://nomowho.com/stories/reine/): Reine 是挪威羅浮敦群島最常出現在明信片上的漁村，紅白相間的漁屋貼著海岸，背後是從海面直直拔起的尖峰，1970 年代就被選為挪威最美的村莊。東北方約 1.5 公里的 Hamnøy，從橋上看出去的紅色漁屋島，是全挪威最常被拍的畫面之一；
 - [羅浮敦 Lofoten｜Henningsvær：北極圈的威尼斯，世界最美的島尖足球場與魚子醬工廠改建的美術館](https://nomowho.com/stories/henningsvaer/): Henningsvær 是挪威羅浮敦群島上的小漁村，整個村子蓋在 Heimøya 和 Hellandsøya 兩座小島上，有「羅浮敦的威尼斯」之稱。島尖那座被岩石和大海包圍的足球場，常被說是世界最美的球場；
 - [里斯本 28 號電車怎麼坐？從 Martim Moniz 上車，一路爬過阿法瑪、主教座堂與太陽門觀景台](https://nomowho.com/stories/tram-28/): 28 號黃色電車是里斯本的招牌，1914 年通車，從 Martim Moniz 一路開到西邊的 Campo de Ourique，全程約 7 公里。
 - [辛特拉蒙塞拉特宮：蕾絲般的摩爾式長廊，英國富商打造的浪漫主義夏宮與 33 公頃植物園](https://nomowho.com/stories/monserrate/): 蒙塞拉特宮（Palácio de Monserrate）在葡萄牙辛特拉山區，是十九世紀英國紡織富商 Francis Cook 請建築師 James Knowles 打造的夏宮，混合了哥德式、摩爾式和印度風格，室內的石雕細到像蕾絲。
@@ -255,7 +255,7 @@
 - [三德山投入堂登山全紀錄：日本最危險的國寶，鎖鏈攀岩、草鞋翻船與入山 8 條規定](https://nomowho.com/stories/nageiredo/): 三德山三佛寺在鳥取縣三朝町，是天台宗修驗道的寺，傳說 706 年由役小角開山。最深處的奧院「投入堂」是國寶，一座木造小堂卡在斷崖的凹洞裡，平安時代後期蓋成，當年怎麼蓋上去至今沒人說得清楚。
 - [羅浮敦 Lofoten 自駕 E10 國王之路：一條路串起整個群島，終點是名字只有一個字的 Å](https://nomowho.com/stories/lofoten-e10/): E10 是貫穿挪威羅浮敦群島的主幹道，挪威人叫它「國王奧拉夫之路」（Kong Olavs vei），往西一路開到最南端的小村 Å 就是終點。2007 年 Lofast 道路通車後，從挪威本島開車進羅浮敦不必再搭渡輪。
 - [世界上名字最短的村子 Å：羅浮敦 Lofoten E10 終點，1844 年老麵包坊的肉桂捲](https://nomowho.com/stories/a-lofoten/): Å 是挪威羅浮敦群島最南端的小漁村，也是 E10 公路的終點。名字只有一個字母，意思是「小河」，是世界上最短的地名之一。整個村子幾乎都是挪威漁村博物館，保留著紅色的漁人小屋 rorbu 和曬魚架，外海還有讓愛倫坡寫進小說的大漩渦。
-- [羅浮敦 Lofoten｜Reine 與 Hamnøy：明信片頭版的紅色漁屋村，夏天夜裡的粉紅色山頭](https://nomowho.com/stories/reine/): Reine 是挪威羅浮敦群島最常出現在明信片上的漁村，紅白相間的漁屋貼著海岸，背後是從海面直直拔起的尖峰。往東 6 公里的 Hamnøy，從橋上看出去的紅色漁屋島，是全挪威最常被拍的畫面之一；旁邊的 Sakrisøy 則是一排黃色漁屋。
+- [羅浮敦 Lofoten｜Reine 與 Hamnøy：明信片頭版的紅色漁屋村，夏天夜裡的粉紅色山頭](https://nomowho.com/stories/reine/): Reine 是挪威羅浮敦群島最常出現在明信片上的漁村，紅白相間的漁屋貼著海岸，背後是從海面直直拔起的尖峰，1970 年代就被選為挪威最美的村莊。東北方約 1.5 公里的 Hamnøy，從橋上看出去的紅色漁屋島，是全挪威最常被拍的畫面之一；
 - [羅浮敦 Lofoten｜Henningsvær：北極圈的威尼斯，世界最美的島尖足球場與魚子醬工廠改建的美術館](https://nomowho.com/stories/henningsvaer/): Henningsvær 是挪威羅浮敦群島上的小漁村，整個村子蓋在 Heimøya 和 Hellandsøya 兩座小島上，有「羅浮敦的威尼斯」之稱。島尖那座被岩石和大海包圍的足球場，常被說是世界最美的球場；
 - [辛特拉蒙塞拉特宮：蕾絲般的摩爾式長廊，英國富商打造的浪漫主義夏宮與 33 公頃植物園](https://nomowho.com/stories/monserrate/): 蒙塞拉特宮（Palácio de Monserrate）在葡萄牙辛特拉山區，是十九世紀英國紡織富商 Francis Cook 請建築師 James Knowles 打造的夏宮，混合了哥德式、摩爾式和印度風格，室內的石雕細到像蕾絲。
 - [辛特拉雷加萊拉宮：走下螺旋啟蒙井、鑽進地道，像闖進魔戒的矮人王國](https://nomowho.com/stories/regaleira/): 雷加萊拉宮（Quinta da Regaleira）在葡萄牙辛特拉，是富商 Carvalho Monteiro 在 1890 年代買下後，請義大利建築師兼舞台設計師 Luigi Manini 打造的神祕莊園。
@@ -332,7 +332,7 @@
 - [奧斯陸街拍筆記：挪威人不是冷酷，只是比較慢熟，保持距離也是一種體貼](https://nomowho.com/stories/oslo-people/): 在奧斯陸街上拍了一天的人：挪威人很少大聲說話，等紅燈會自動站開一段距離，看久了才發現那是一種體貼。從老戲院改成的書店、週末的銅管樂隊，到港邊可以走上屋頂的歌劇院、在峽灣裡游泳的人，這座建城近千年、改過三次名字的首都，把最好的位置都留給了市…
 - [羅浮敦 Lofoten 自駕 E10 國王之路：一條路串起整個群島，終點是名字只有一個字的 Å](https://nomowho.com/stories/lofoten-e10/): E10 是貫穿挪威羅浮敦群島的主幹道，挪威人叫它「國王奧拉夫之路」（Kong Olavs vei），往西一路開到最南端的小村 Å 就是終點。2007 年 Lofast 道路通車後，從挪威本島開車進羅浮敦不必再搭渡輪。
 - [世界上名字最短的村子 Å：羅浮敦 Lofoten E10 終點，1844 年老麵包坊的肉桂捲](https://nomowho.com/stories/a-lofoten/): Å 是挪威羅浮敦群島最南端的小漁村，也是 E10 公路的終點。名字只有一個字母，意思是「小河」，是世界上最短的地名之一。整個村子幾乎都是挪威漁村博物館，保留著紅色的漁人小屋 rorbu 和曬魚架，外海還有讓愛倫坡寫進小說的大漩渦。
-- [羅浮敦 Lofoten｜Reine 與 Hamnøy：明信片頭版的紅色漁屋村，夏天夜裡的粉紅色山頭](https://nomowho.com/stories/reine/): Reine 是挪威羅浮敦群島最常出現在明信片上的漁村，紅白相間的漁屋貼著海岸，背後是從海面直直拔起的尖峰。往東 6 公里的 Hamnøy，從橋上看出去的紅色漁屋島，是全挪威最常被拍的畫面之一；旁邊的 Sakrisøy 則是一排黃色漁屋。
+- [羅浮敦 Lofoten｜Reine 與 Hamnøy：明信片頭版的紅色漁屋村，夏天夜裡的粉紅色山頭](https://nomowho.com/stories/reine/): Reine 是挪威羅浮敦群島最常出現在明信片上的漁村，紅白相間的漁屋貼著海岸，背後是從海面直直拔起的尖峰，1970 年代就被選為挪威最美的村莊。東北方約 1.5 公里的 Hamnøy，從橋上看出去的紅色漁屋島，是全挪威最常被拍的畫面之一；
 - [羅浮敦 Lofoten｜Henningsvær：北極圈的威尼斯，世界最美的島尖足球場與魚子醬工廠改建的美術館](https://nomowho.com/stories/henningsvaer/): Henningsvær 是挪威羅浮敦群島上的小漁村，整個村子蓋在 Heimøya 和 Hellandsøya 兩座小島上，有「羅浮敦的威尼斯」之稱。島尖那座被岩石和大海包圍的足球場，常被說是世界最美的球場；
 - [里斯本 28 號電車怎麼坐？從 Martim Moniz 上車，一路爬過阿法瑪、主教座堂與太陽門觀景台](https://nomowho.com/stories/tram-28/): 28 號黃色電車是里斯本的招牌，1914 年通車，從 Martim Moniz 一路開到西邊的 Campo de Ourique，全程約 7 公里。
 - [葡萄牙帕伊瓦步道與 Arouca 516：沿河 8 公里木棧道，再走一趟懸空 175 公尺的世界級吊橋](https://nomowho.com/stories/paiva-arouca/): 帕伊瓦步道（Passadiços do Paiva）在葡萄牙北部的 Arouca，是沿著帕伊瓦河谷蓋的 8 公里多木棧道。步道旁的 Arouca 516 是一座長 516 公尺、離河面約 175 公尺高的行人吊橋，2021 年開放時是世界…
