@@ -43,7 +43,7 @@ POST_DETAIL['oslo-people'] = {
     { t:'pair', imgs:['img/oslo-people/phone.jpg','img/oslo-people/headphones.jpg'], cap:'左：講電話的老先生，跟誰都站得遠遠的。右：戴著耳機的大叔，一個人坐著也很自在。' },
     { t:'p', text:'北歐有個常被拿來解釋這種性格的詞，叫「詹特法則」（Janteloven），出自丹麥裔挪威作家桑德莫塞（Aksel Sandemose）1933 年的諷刺小說，第一條就是「不要以為你很特別」。小說原本在嘲諷小鎮裡誰都被盯著看的壓抑，後來這個詞卻變成北歐人平等、低調的代名詞：不炫耀、不出風頭，也不去打擾別人。' },
     { t:'p', text:'看久了會發現，這種距離不是排斥。沒有人盯著你看，沒有人急著跟你搭話，你可以安安靜靜地做自己的事。對一個習慣擁擠城市的人來說，這種被留白的感覺，反而讓人很放鬆。' },
-    { t:'img', size:'side', src:'img/oslo-people/ladies.jpg', cap:'兩位阿姨提著購物袋邊走邊聊，這時候就一點都不冷了。' },
+    { t:'img', size:'side', src:'img/oslo-people/ladies.jpg', cap:'冷酷的表情只是他們比較慢熟吧XD' },
     { t:'p', text:'他們不是冷酷，只是比較慢熟。可能是氣候，可能是民族性，可能是害羞，也可能只是很享受跟自己獨處。一旦熟了，挪威人的熱情一點都不少。' },
 
     { t:'h', id:'morning', text:'週六早上的街頭' },
