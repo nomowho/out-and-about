@@ -69,7 +69,7 @@ const POSTS = [
   { id:'belvedere-klimt',    ig:'DBVKLqXBZO8', likes:152, cat:'ART', extraCats:['HISTORY'],          date:'2024.10.20', region:'Austria', area:'Vienna',   zh:'上美景宮', title:'全世界最多克林姆的地方：在美景宮擠到《吻》的最前排' },
   { id:'aufzug-cafe',        ig:'DA9s3SHhf1r', likes:189, cat:'FOOD', extraCats:['HISTORY','ARCHITECTURE'],         date:'2024.10.11', region:'Austria', area:'Vienna',   zh:'Aufzug Café', title:'坐在 1911 年的老電梯裡喝咖啡：維也納 Aufzug Café' },
   { id:'ueda-shoji-museum',  ig:'DAyTjuLhWsA', likes:180, cat:'ART', extraCats:['ARCHITECTURE','NATURE'],          date:'2024.10.06', region:'Japan', area:'鳥取', zh:'植田正治寫真美術館', title:'清水模牆把大山框成一張照片：植田正治寫真美術館與「植田調」' },
-  { id:'izumo-taisha',       ig:'DAu30uZBSah', likes:140, photo:false, cat:'HISTORY', extraCats:['ARCHITECTURE'],      date:'2024.10.05', region:'Japan', area:'島根', zh:'出雲大社', title:'全日本的神都來這裡開會：出雲大社 5.2 噸的大注連繩與二禮四拍手' },
+  { id:'izumo-taisha',       ig:'DAu30uZBSah', likes:140, cat:'HISTORY', extraCats:['ARCHITECTURE'],      date:'2024.10.05', region:'Japan', area:'島根', zh:'出雲大社', title:'全日本的神都來這裡開會：出雲大社 5.2 噸的大注連繩與二禮四拍手' },
   { id:'adachi-museum',      ig:'DAqun5phSWc', likes:181, cat:'ART', extraCats:['NATURE','ARCHITECTURE'],          date:'2024.10.03', region:'Japan', area:'島根', zh:'足立美術館', title:'京都名園都輸給它：連續 23 年日本庭園第一的足立美術館' },
   { id:'tottori-dunes',      ig:'DAoH4T3htHE', likes:139, cat:'NATURE', extraCats:['ARCHITECTURE','FOOD','GUIDE','ART'],       date:'2024.10.02', region:'Japan', area:'鳥取', zh:'鳥取沙丘', title:'最接近月球的風景：爬上 47 公尺的鳥取沙丘馬之背看日本海' },
   { id:'nageiredo',          ig:'DAd3VpChrcB', likes:170, cat:'HISTORY', extraCats:['ARCHITECTURE','NATURE','GUIDE'],      date:'2024.09.28', region:'Japan', area:'鳥取', zh:'三德山投入堂', title:'草鞋翻船、阿嬤脫我襪子：爬上日本最危險的國寶三德山投入堂' },

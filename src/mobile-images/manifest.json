@@ -2484,6 +2484,134 @@
       "height": 960
     }
   ],
+  "img/izumo-taisha.jpg": [
+    {
+      "file": "cff365fd2880fbbe.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "36cf0216aee5dd14.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/izumo-taisha/cover.jpg": [
+    {
+      "file": "b9c004d901316dbf.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "58ab0b33234e3f3b.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/izumo-taisha/ema.jpg": [
+    {
+      "file": "cd18e3cc8a08a4d9.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/izumo-taisha/haiden-roof.jpg": [
+    {
+      "file": "6588bf8285aa64ba.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/izumo-taisha/haiden.jpg": [
+    {
+      "file": "2a3eeab6670292d3.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "82820568f7e0ee7f.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/izumo-taisha/miko.jpg": [
+    {
+      "file": "8351f8a5f475333c.webp",
+      "width": 720,
+      "height": 439
+    }
+  ],
+  "img/izumo-taisha/omikuji.jpg": [
+    {
+      "file": "9cb7906bcf82fb0c.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/izumo-taisha/rabbits.jpg": [
+    {
+      "file": "bc5b7ec69b8bd80b.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/izumo-taisha/ritual.jpg": [
+    {
+      "file": "f1ba792d78073fe7.webp",
+      "width": 719,
+      "height": 413
+    },
+    {
+      "file": "fc5c811e85700e0f.webp",
+      "width": 720,
+      "height": 413
+    }
+  ],
+  "img/izumo-taisha/shimenawa.jpg": [
+    {
+      "file": "167b64f4dc91dcd6.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "3fd6c16e9f450b91.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/izumo-taisha/shokokan.jpg": [
+    {
+      "file": "0276cce02d9ee52a.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/izumo-taisha/small-shrine.jpg": [
+    {
+      "file": "6bdcf7eb51b43e57.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/izumo-taisha/timber.jpg": [
+    {
+      "file": "7c1645248f23361f.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/izumo-taisha/yatsuashi.jpg": [
+    {
+      "file": "76d411ff33e1201a.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "b21bade479b995fe.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/kaneja.jpg": [
     {
       "file": "b74063171d0299e3.webp",
@@ -7003,6 +7131,23 @@
     },
     {
       "file": "14e57e04682dc228.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/izumo-taisha/cover.jpg": [
+    {
+      "file": "aa97aa7ecece3116.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "de79f1dd809e095b.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "29210a7f821df8fd.webp",
       "width": 1600,
       "height": 1200
     }
