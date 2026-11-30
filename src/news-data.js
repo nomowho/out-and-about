@@ -2,6 +2,39 @@
 // 數字、日期皆對照原文；date＝原文發佈日
 // ⚠️ img 直接引用原站照片，只供本機試作；正式上線要換成有授權的圖（官方新聞圖庫／Unsplash）
 const NEWS = [
+// 來源已查證：2026-11-30
+{
+  id:'massy-centre-pompidou-francilien-2026', region:'FRANCE', date:'2026.11.28', place:'馬西，法國',
+  src:'Dezeen', srcTitle:'Timber grid and external stair offer “a wink” to Centre Pompidou at its annexe in Massy', srcAuthor:'Jon Astbury',
+  url:'https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/',
+  title:'巴黎近郊馬西 2027 春季開放 Centre Pompidou Francilien：3 萬平方公尺新館收藏逾 15 萬件庫房藝術品，外牆木造階梯向龐畢度致敬',
+  dek:'法國建築事務所 PCA-Stream 完成 Centre Pompidou Francilien，位在巴黎近郊馬西（Massy）湖畔，是龐畢度中心在法蘭西島大區的第一座分館。總面積3萬平方公尺，預計2027年春天對外開放，館內將讓逾15萬件原本藏在庫房的作品被看見。',
+  body:[
+    { h:'Centre Pompidou Francilien 是什麼樣的博物館？', p:[
+      '根據《Dezeen》記者 Jon Astbury 的報導，這座建築正式名稱為 Centre Pompidou Francilien Fabrique de l’Art（藝術工廠），位在巴黎近郊的馬西，是龐畢度中心在法蘭西島大區的第一座分館。建築由法國事務所 PCA-Stream 設計，總面積約3萬平方公尺，預計2027年春天開放給公眾參觀。',
+      '它的定位兼具收藏庫與展覽場。館內會存放龐畢度中心庫房收藏的逾15萬件作品，並透過臨時展覽空間讓一般觀眾看見，同時設有不對外的保存與修復區。'] },
+    { h:'一座藏品庫房為什麼要設計成讓人參觀？', p:[
+      '設計者 Philippe Chiambretta 說，這個案子的題目有點矛盾：要怎麼展示平常看不見的東西？他的答案是以邊長9公尺的立方格網為骨架，事務所形容這就像一件巨大的 Sol LeWitt 作品，格網形成開放又有彈性的空間，既能收藏也能展覽。',
+      '他認為，貝堡（Beaubourg，即巴黎龐畢度中心）真正的精神不在外觀，而在大跨度、可彈性使用的樓板，讓機構可以隨時間重新定義用途。馬西這棟新館想繼承的就是這個原則。'] },
+    { h:'外牆的木造階梯有什麼典故？', p:[
+      '格網正面是開放的木構架，外側有一道木造大階梯，設計團隊暱稱為「毛毛蟲」（the caterpillar）。它呼應巴黎龐畢度中心外牆那條玻璃管狀手扶梯，Chiambretta 形容這是一種「眨眼」式的致敬，像是在建築外面貼上一枚貝堡精神的標籤。',
+      '西側的木階梯把一樓的咖啡館與書店，連到中段的展覽樓層，再通往屋頂露台。館內其他外牆則使用預鑄混凝土板，展覽空間的天花板覆蓋著黑色鋼製吊架。'] },
+    { h:'走進這棟建築會是什麼樣的動線？', p:[
+      '建築面向一座小湖，周圍是公園與樹林。Chiambretta 說，貝堡開創了向城市敞開的博物館概念，馬西則把這份慷慨轉換到公園、湖與樹的環境裡。',
+      '觀眾不會進入庫房本身，而是把整棟建築當成一段旅程，從水邊一路走上樹冠高度。格網的開放程度也有漸層：中央與東半部是較封閉的收藏與修復區，外牆以弧形金屬百葉控制自然光進入。'] },
+    { h:'歐洲的博物館為什麼愈來愈愛展示庫房？', p:[
+      '報導提到，歐洲近年有數座博物館嘗試把收藏與展示結合，讓訪客有不同程度的幕後參觀機會。倫敦有 Diller Scofidio + Renfro 設計的 V&A East Storehouse，荷蘭則有2021年由 MVRDV 完成的 Depot Boijmans Van Beuningen。馬西這座新館，正是這股趨勢在巴黎周邊的新一站。'] },
+    { h:'編者按', p:['報導同時提到，巴黎龐畢度中心目前閉館五年進行整修，由法國 Moreau Kusunoki Architectes 與墨西哥 Frida Escobedo Studio 主導。想在巴黎行程裡看龐畢度的人，這段期間可以考慮把馬西的新館排進去。原文沒有提到交通方式、門票與開放時間，開幕前請以官方公告為準。'] }
+  ],
+  faq:[
+    ["Centre Pompidou Francilien 在哪裡？", "位在巴黎近郊的馬西，面向一座小湖，是龐畢度中心在法蘭西島大區的第一座分館。"],
+    ["Centre Pompidou Francilien 什麼時候開放？", "依報導，預計2027年春天對外開放，原文沒有公布確切日期。"],
+    ["Centre Pompidou Francilien 有多大？", "總面積約3萬平方公尺，館內將存放並展示龐畢度中心庫房收藏的逾15萬件作品。"],
+    ["外牆的木造階梯為什麼叫「毛毛蟲」？", "設計團隊用這個暱稱稱呼外側的大木階梯，用來呼應巴黎龐畢度中心外牆的玻璃管狀手扶梯，是一種向貝堡致敬的設計。"],
+    ["巴黎龐畢度中心現在可以參觀嗎？", "報導指出巴黎龐畢度中心目前閉館五年整修，由 Moreau Kusunoki Architectes 與 Frida Escobedo Studio 主導。"]
+  ],
+  facts:[['地點','法國巴黎近郊馬西，湖畔'],['設計','PCA-Stream（創辦人 Philippe Chiambretta）'],['規模','約3萬平方公尺，藏品逾15萬件'],['開放時間','預計2027年春天'],['特色','9公尺立方格網、外側木造「毛毛蟲」階梯、屋頂露台']]
+},
 // 來源已查證：2026-11-29
 {
   id:'cervinia-vs-zermatt-cheaper-matterhorn-2026', region:'ITALY', date:'2026.11.24', place:'切爾維尼亞，義大利',

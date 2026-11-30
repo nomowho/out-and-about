@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "3336d8fd9d26640833c475a5af289f28513a71c9b6df776984ebbd0d5905e6a6",
-    "date": "2026-11-29"
+    "hash": "ef372dbfebf114f078c1d2017413ec70cb52c37d60bacfa76d267fe4b43059ed",
+    "date": "2026-11-30"
   },
   "/stories/dolomiti-winter/": {
     "hash": "ded7c9dceb761f7aea24254989100e66b84d580cd61062bf77996f35780c85e1",
@@ -464,16 +464,16 @@
     "date": "2026-11-24"
   },
   "/news/rapa-nui/": {
-    "hash": "f86c1889e145ca68eb76bd60d14033598b20e12820681c3c5a35d51442987064",
-    "date": "2026-11-27"
+    "hash": "ba60d47b7f5c6a75849bbc868e5616e10eac85c3534e9159f3f7167184836186",
+    "date": "2026-11-30"
   },
   "/news/chiricahua/": {
-    "hash": "59eb2669525074db43ac16426e5bb5851a247caffbfe7c7a01d05c361dfd280d",
-    "date": "2026-11-29"
+    "hash": "df9eeb35978b701c4239fa81a415c9a35dc53827608f8c884e1f6d02d986b389",
+    "date": "2026-11-30"
   },
   "/news/beautiful-shops/": {
-    "hash": "fc1d5d2fe1cd8645d5059d827f86bf32aa19b1b70ded2b1b2d901ab86249423b",
-    "date": "2026-11-29"
+    "hash": "3b8c2b9eede88111e8321f1d617fbb6532c694c64a1509175b25441c0622ba0b",
+    "date": "2026-11-30"
   },
   "/category/architecture/": {
     "hash": "ce82e7942c5ab379e60355ac11d0271dbeab157129000ea53db86b3634c4ef81",
@@ -604,12 +604,12 @@
     "date": "2026-11-30"
   },
   "/news/": {
-    "hash": "e4c7e4edcc87ae56cec1412b5cd023c201cef7caa4cf12cc5c43279a7914c31d",
-    "date": "2026-11-29"
+    "hash": "2d5df6056f2407b590425fe62b8e81d1209785873854e796d8972998a8aab984",
+    "date": "2026-11-30"
   },
   "/news/archive/": {
-    "hash": "bc14344db86b4c6b5bd741661c7d38e3e33afec252db5e82344806f2d0debc20",
-    "date": "2026-11-29"
+    "hash": "61553cfdcc4eb9b87e7669aabf68375d7b87499602a930d5b4c8e71a8ab93912",
+    "date": "2026-11-30"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1306,5 +1306,13 @@
   "/news/cervinia-vs-zermatt-cheaper-matterhorn-2026/": {
     "hash": "efcc6540bdc66b1844ff3a2873fbc84e19741c7e6da5f0c64e80c574c2dd6033",
     "date": "2026-11-29"
+  },
+  "news:massy-centre-pompidou-francilien-2026": {
+    "hash": "cb91fd8e2b03c845849e9cff66c3bf7acedb94ec36f388f3c53f0acddbfc75af",
+    "date": "2026-11-28"
+  },
+  "/news/massy-centre-pompidou-francilien-2026/": {
+    "hash": "9ac0fbb470398fac8131e60bdc09c02c1907216c569d586e4de53eb6ec9e2e5b",
+    "date": "2026-11-30"
   }
 }
