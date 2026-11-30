@@ -37,6 +37,7 @@ POST_DETAIL['izumo-taisha'] = {
     { t:'img', size:'wide', fit:'natural', src:'img/izumo-taisha/haiden.jpg', cap:'拜殿也掛著注連繩，和封面那座神樂殿是不同建築。' },
     { t:'p', text:'神樂殿的大注連繩長 13.6 公尺、胴圍 8 公尺、重 5.2 噸，由島根縣飯南町的居民編製，約每六到八年更換一次。注連繩用來標示神聖空間的界線；面對神樂殿看，左端較粗、右端逐漸收細，編繩的方向和一般神社相反。' },
     { t:'p', text:'現在的神樂殿在 1981 年擴建重建，大廳有 270 張榻榻米的面積，承接祈禱、婚禮與各種祭事。抬頭看正面山牆，還能找到神社建築少見的彩繪玻璃，圖案包含社紋與雲。大注連繩很搶眼，往上看才會發現這一層細節。' },
+    { t:'img', size:'wide', fit:'natural', src:'img/izumo-taisha/cover.jpg', cap:'神樂殿正面的大屋簷與注連繩，退遠一點才能看見完整的建築比例。' },
     { t:'img', size:'wide', fit:'natural', src:'img/izumo-taisha/miko.jpg', cap:'神樂殿不只供人參觀，也是祈禱、婚禮與祭事使用的空間。' },
     { t:'p', text:'拜殿則是在 1953 年火災後，於 1959 年重新落成。建築師福山敏男將大社造與切妻造的形式結合，以木曾檜木構築、銅板覆頂。正面屋簷向外舒展，中央又疊出一道弧線，與神樂殿寬闊的三角形正面很不一樣。' },
     { t:'img', size:'tall', fit:'natural', src:'img/izumo-taisha/haiden-roof.jpg', cap:'拜殿正面層疊的屋簷，把視線一路帶到高處的屋脊。' },
