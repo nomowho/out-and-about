@@ -2998,6 +2998,124 @@
       "height": 1279
     }
   ],
+  "img/lofoten-e10.jpg": [
+    {
+      "file": "a5bfde2d3d5eddea.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "d1b336089fb86e7d.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/lofoten-e10/atlantic-air.jpg": [
+    {
+      "file": "bac24805076f6c27.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/lofoten-e10/atlantic-curve.jpg": [
+    {
+      "file": "9a916c52c87f852a.webp",
+      "width": 720,
+      "height": 463
+    }
+  ],
+  "img/lofoten-e10/atlantic-view.jpg": [
+    {
+      "file": "cd45c85f55d8e1ae.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/lofoten-e10/bridge-drive.jpg": [
+    {
+      "file": "7c27d6162b90935a.webp",
+      "width": 720,
+      "height": 542
+    }
+  ],
+  "img/lofoten-e10/church.jpg": [
+    {
+      "file": "5c7c504fd48851a1.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "1e9cf77b1b895c8b.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/lofoten-e10/coast.jpg": [
+    {
+      "file": "4d719d2253cddee6.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "b2b76eb6e0fbccae.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/lofoten-e10/cover.jpg": [
+    {
+      "file": "6efbb4a612901e17.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/lofoten-e10/fredvang.jpg": [
+    {
+      "file": "beb11fb7247ce938.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/lofoten-e10/reine-air.jpg": [
+    {
+      "file": "a299905a8a6d63df.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/lofoten-e10/reine-bridge.jpg": [
+    {
+      "file": "380243df56724b12.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/lofoten-e10/road.jpg": [
+    {
+      "file": "d1907937be68aefd.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/lofoten-e10/shore.jpg": [
+    {
+      "file": "4bee2ecb1b028f8e.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "ef80d9eaf9f4950a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/lofoten-e10/village.jpg": [
+    {
+      "file": "fc7c78d21bce3b07.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
   "img/lofoten-stockfish.jpg": [
     {
       "file": "bdac00a75d27ebff.webp",
@@ -7174,6 +7292,23 @@
       "file": "d20f0a1f10e3f61d.webp",
       "width": 1200,
       "height": 900
+    }
+  ],
+  "cover:img/lofoten-e10/cover.jpg": [
+    {
+      "file": "883bcbfa4bc0faf1.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "133690f6096bfab9.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "5e9d4166a2ec4ae0.webp",
+      "width": 1600,
+      "height": 1200
     }
   ],
   "cover:img/lofoten-stockfish/fish-heads-cover.jpg": [
