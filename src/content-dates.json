@@ -160,8 +160,8 @@
     "date": "2026-11-28"
   },
   "/stories/munch/": {
-    "hash": "450cb75e71b83b31c3e0b6ab0e7f9669d4b1abb48ca29d58c1a0f33314ccd95b",
-    "date": "2026-11-28"
+    "hash": "0d859aea05280f6d7c4722765aa1e33eb0bad960ce99a663e22c039b9582e3a8",
+    "date": "2026-12-01"
   },
   "/stories/the-twist/": {
     "hash": "f4a5a19aee40cd0e0da02b65b799f693f882269b45dca098cd0352802f4bbb57",
@@ -180,8 +180,8 @@
     "date": "2026-11-28"
   },
   "/stories/preikestolen/": {
-    "hash": "c64adff52eb544a64976b012f9fc2525569aa24338f308fe2febbf7ca8f60efe",
-    "date": "2026-11-30"
+    "hash": "c07a04ae7bf5c3698ca37e92bd977d6ff1e44a2115e53d6ced12a84bbea47e3e",
+    "date": "2026-12-01"
   },
   "/stories/stavanger/": {
     "hash": "40215271cb528b8f6d6304cd82a1421d16736743674eed7641be42f41c5edfe0",
@@ -192,8 +192,8 @@
     "date": "2026-11-30"
   },
   "/stories/lofoten-stockfish/": {
-    "hash": "1cc7935f727c622200e02ce4f74eec36e97ff62c92aede37f4fb04576d2383e5",
-    "date": "2026-11-28"
+    "hash": "369590744fe074a5bb425dde547084238a287b0fe485f47cbb97731e0bc558f0",
+    "date": "2026-12-01"
   },
   "/stories/volandstind/": {
     "hash": "2466871fd6c08762b7e5e76ddf72ee212519b2a29a0c5a0bce233079ea59ac1d",
@@ -288,8 +288,8 @@
     "date": "2026-11-29"
   },
   "/stories/oslo-people/": {
-    "hash": "4d6ec3731e362232dec2dabb68b075943e778406481403e018096b8ad1de9622",
-    "date": "2026-11-30"
+    "hash": "7c0c69016ceda4c1cac7c5d4b8b61229dc18e843f5c0beba326e8408c12db9ec",
+    "date": "2026-12-01"
   },
   "/stories/lofoten-e10/": {
     "hash": "3fc9d42a838e2f73fa3fb0c5967ea512ffbf4da64bcfb94aa1c03704006da10c",
@@ -304,8 +304,8 @@
     "date": "2026-11-30"
   },
   "/stories/henningsvaer/": {
-    "hash": "bc30b3e7c5152fbfe41b0ae4faa9beb8e62346d68aa0d944f6111224d24a624a",
-    "date": "2026-11-30"
+    "hash": "ee5141102f425729f72026d80933a11c9450691e7447bb992baef5e16df6aa85",
+    "date": "2026-12-01"
   },
   "/stories/pasteis-de-belem/": {
     "hash": "3d60c9cae67acd73459e7b08f67b2462d9a78a6ee290a39e64102a1741be4970",
@@ -476,28 +476,28 @@
     "date": "2026-11-30"
   },
   "/category/architecture/": {
-    "hash": "2f22f20aa5dfbb65b0abfd02a48767ee95dbdb82b4822d68260522d6813d67a4",
-    "date": "2026-11-30"
+    "hash": "0d4baed9639c74a54af3af998a50b3a88e35c0a28b5b7675ca25658bd4be68fd",
+    "date": "2026-12-01"
   },
   "/category/art/": {
-    "hash": "144851ce7052a80d5252501166be2443c2367515301f9b4cbd288f747aebeb9c",
-    "date": "2026-11-28"
+    "hash": "56f52a691b786e2c60603308f62f7fd148df358387769c013b5ab27c34ac9d92",
+    "date": "2026-12-01"
   },
   "/category/history/": {
     "hash": "96b77ef449b92a2328896c394310f6ccc31c7a74c25a19de4662ab99c0b8f734",
     "date": "2026-11-30"
   },
   "/category/nature/": {
-    "hash": "ec0aa29a8e944c5144b4212bcee9943416cd59cdfa696ee4986f559c422e375f",
-    "date": "2026-11-30"
+    "hash": "e71dfc28194d1cafc0272a77a72bc5e2c58f0e9923a9e5b9a55e8593d3e395fa",
+    "date": "2026-12-01"
   },
   "/category/food/": {
     "hash": "a0a0c9c30bcf2cb6e17c8f9a59cba810cb70cf666ee33d318a3b24e98f7569c0",
     "date": "2026-11-28"
   },
   "/category/guide/": {
-    "hash": "197722f55251a98d7dac7ab2a63f96e5c9323f09798ea4c234031084f3b7e126",
-    "date": "2026-11-30"
+    "hash": "1d71c436aab6377b803b6510acd898cc90070a273f30b23412022e89c1b5e185",
+    "date": "2026-12-01"
   },
   "/series/japan/": {
     "hash": "48b40017459d6339114aa46372350c0c7ca6611ca7004e119856f1e08e6d7333",
@@ -512,16 +512,16 @@
     "date": "2026-11-28"
   },
   "/series/norway/": {
-    "hash": "02bff31a4439928d87de1f64c7bb26257c4d99b78895cc71e039dd060eed9662",
-    "date": "2026-11-30"
+    "hash": "861c9b7b897198f8be3f5e1931b343bd97efeaf9610391da819314ad2359597f",
+    "date": "2026-12-01"
   },
   "/series/architecture-walk/": {
-    "hash": "9fd8f9d21a3ab089cb222d1968866c8fbbf36143f477d2c56f381c5784bb6141",
-    "date": "2026-11-30"
+    "hash": "a3ea6e7eae071ec09d29ce958adfbf0bd6aca48bb5c4df80ea72878526535a22",
+    "date": "2026-12-01"
   },
   "/series/art-wander/": {
-    "hash": "a3d23b95aefe5d8db6c835839d86290f0623e33d551274ce841e274599951cdc",
-    "date": "2026-11-28"
+    "hash": "b4d50939a32781b7e7e47f5fe57e572f79b8320aadce9258c27a82a7877c8535",
+    "date": "2026-12-01"
   },
   "/series/tohoku-winter/": {
     "hash": "82b7f2aa54649fbd5b7eae8e21696cbdf9c8a9dfe65a6290ab993dddb156656f",
@@ -568,8 +568,8 @@
     "date": "2026-11-28"
   },
   "/destinations/norway/": {
-    "hash": "02f2eee4e59eff4f0cb298500bc916990d1c46714be1a1741bafbc1d27fd7844",
-    "date": "2026-11-30"
+    "hash": "0e9c3e4bdbb0691e09a2f2ae9da85505bdd9ce24807a47634fd7fcf931902cc8",
+    "date": "2026-12-01"
   },
   "/destinations/sweden/": {
     "hash": "975d76b7209438fd30a31a138b72f996a34e372e4d08cd1d8970c267954dfbf3",
@@ -592,16 +592,16 @@
     "date": "2026-11-28"
   },
   "/destinations/": {
-    "hash": "03f4fae473b47416f1027eff4a3ac80d0398df3362b80142a327fd9cef6fce47",
-    "date": "2026-11-30"
+    "hash": "a9f403b451abe68c0d3d4834396ec8633c6d1ce0314d41735e8dcdc75279adda",
+    "date": "2026-12-01"
   },
   "/about/": {
     "hash": "20eb4b5a5b48c9a1355383fd88e0735d68baaebb2956da0519e52e5fcb35591d",
     "date": "2026-11-23"
   },
   "/stories/": {
-    "hash": "ef53ad21959d9f0f383d6063c37e4e9d69b71dc730b63658fe50f405a1a38247",
-    "date": "2026-11-30"
+    "hash": "814bff0e51952261e70635c453fc78ede0a48260ed187cda0559235761190c50",
+    "date": "2026-12-01"
   },
   "/news/": {
     "hash": "2d5df6056f2407b590425fe62b8e81d1209785873854e796d8972998a8aab984",
@@ -1012,8 +1012,8 @@
     "date": "2026-11-30"
   },
   "article:henningsvaer": {
-    "hash": "29679e0ee5380beecb7df72b22a4a9455017863a4364d5f5a7bd0994cc12cb0f",
-    "date": "2026-11-25"
+    "hash": "0d0aa431d20162baf26102bcf859fef9f31f27e53041a86d82aaf1210d24fcb3",
+    "date": "2026-12-01"
   },
   "article:pasteis-de-belem": {
     "hash": "82c851e1c36790fcd571d0bbc8905b3867ccc83568fe6f65977f67a80ba2f70a",

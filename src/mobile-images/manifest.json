@@ -2172,6 +2172,74 @@
       "height": 1278
     }
   ],
+  "img/henningsvaer.jpg": [
+    {
+      "file": "a6f157ee5754d4c4.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "965585a2193c26cd.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/henningsvaer/cover.jpg": [
+    {
+      "file": "3aa309e1c18f1e2e.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/henningsvaer/islands.jpg": [
+    {
+      "file": "da3b5b46a61442d6.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/henningsvaer/pitch-v.jpg": [
+    {
+      "file": "3a6221fbbd6078cf.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/henningsvaer/pitch.jpg": [
+    {
+      "file": "a5b99be14dfc1ba5.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/henningsvaer/rocks.jpg": [
+    {
+      "file": "6825c0bf2ad0986d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/henningsvaer/sheep.jpg": [
+    {
+      "file": "7a4b331f3d598a2c.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/henningsvaer/street.jpg": [
+    {
+      "file": "5843dc4c90175277.webp",
+      "width": 720,
+      "height": 1080
+    }
+  ],
+  "img/henningsvaer/village.jpg": [
+    {
+      "file": "8a60b7faf2d2618d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/hoshino-oirase.jpg": [
     {
       "file": "e2c06ba883adcb08.webp",
