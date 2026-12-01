@@ -51,7 +51,7 @@ POST_DETAIL['reine'] = {
     { t:'img', size:'wide', src:'img/reine/rorbu.jpg', cap:'紅色漁屋踩在木樁上，船可以直接停到門口。' },
     { t:'p', text:'漁屋幾乎都是紅色或赭黃色，原因很實際：這兩種是當年最便宜、自己就調得出來的顏料；白色最貴，通常只用在漁村主人的大宅。現在漁屋大多改建成住宿，可以住進去，推開門就是海。' },
     { t:'img', size:'side', src:'img/reine/sakrisoy.jpg', cap:'晚上八點的 Sakrisøy，黃色漁屋還曬得到太陽。' },
-    { t:'p', text:'Reine 和 Hamnøy 之間的小島 Sakrisøy，就是一整排赭黃色的漁屋，在藍色海面上特別顯眼，現在也改成了住宿。羅浮敦的漁業與鱈魚乾，可以接著看<a href="/stories/lofoten-stockfish/">羅浮敦鱈魚乾</a>。' },
+    { t:'p', text:'Reine 和 Hamnøy 之間的小島 Sakrisøy，就是一整排赭黃色的漁屋，在藍色海面上特別顯眼，現在也改成了住宿。羅浮敦的漁業與鱈魚乾，可以接著看這篇文章<a href="/stories/lofoten-stockfish/">羅浮敦鱈魚乾</a>。' },
 
     { t:'h', id:'hamnoy', text:'Hamnøy 橋頭那座紅色小島' },
     { t:'p', text:'Hamnøy 在 Reine 東北方，直線距離大約 1.5 公里，是 Moskenesøya 島東側小半島上的漁村。以前要靠渡輪往返 Reine，後來才由 E10 公路的橋連起來。開過橋時，旁邊會出現一座擠滿紅色漁屋的小島，背後是 Festhæltinden 的大岩壁，這被說是全挪威最常被拍的畫面之一，橋頭幾乎隨時都有人架著腳架。' },

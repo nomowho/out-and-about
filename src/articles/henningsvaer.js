@@ -43,7 +43,7 @@ POST_DETAIL['henningsvaer'] = {
 
     { t:'h', id:'history', text:'鱈魚乾養大的漁村' },
     { t:'p', text:'這一帶大約從 1700 年代開始有人定居。1842 年，Henrik Drejer 買下了 Henningsvær，一直經營到 1882 年，鱈魚乾是這裡最主要的出口品。戰後不久的鱈魚季，來羅浮敦捕魚的人約有兩萬，據說多達四分之一就落腳在 Henningsvær。' },
-    { t:'p', text:'公路來得比想像中晚。816 號公路 1960 年通到對岸的 Festvåg，1963 年開了渡輪，一直到 1983 年 Henningsvær 橋接通，村子才跟本島用公路連在一起。鱈魚乾的來龍去脈，可以接著看<a href="/stories/lofoten-stockfish/">羅浮敦鱈魚乾</a>。' },
+    { t:'p', text:'公路來得比想像中晚。816 號公路 1960 年通到對岸的 Festvåg，1963 年開了渡輪，一直到 1983 年 Henningsvær 橋接通，村子才跟本島用公路連在一起。鱈魚乾的來龍去脈，可以接著看這篇文章<a href="/stories/lofoten-stockfish/">羅浮敦鱈魚乾</a>。' },
     { t:'img', size:'side', src:'img/henningsvaer/street.jpg', cap:'招牌頂上畫著一條魚，漁村的路標就是這個調調。' },
     { t:'p', text:'今天的 Henningsvær 還是漁村，只是多了畫廊、咖啡館和餐廳，港邊的 Fiskekrogen 有魚湯和鱈魚舌。在這個看似被世界遺忘的邊陲，反而有一股新的創作能量；這裡也是攀岩和潛水的熱門地點。' },
 
