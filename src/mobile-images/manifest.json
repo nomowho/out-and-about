@@ -3430,6 +3430,123 @@
       "height": 1278
     }
   ],
+  "img/monserrate.jpg": [
+    {
+      "file": "557c4b1b56e83239.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "ef1386273f7994ff.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/monserrate/ceiling.jpg": [
+    {
+      "file": "86cdd722232e23c4.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/monserrate/cover.jpg": [
+    {
+      "file": "cf7febefe2699173.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/monserrate/dome-1.jpg": [
+    {
+      "file": "8c5d63177f085a0c.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/monserrate/dome-2.jpg": [
+    {
+      "file": "52544a88eaabe2ae.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/monserrate/eaves.jpg": [
+    {
+      "file": "6610b70c68ded574.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/monserrate/facade.jpg": [
+    {
+      "file": "cc191eea1ab52d16.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/monserrate/gallery.jpg": [
+    {
+      "file": "e32c5704894d6c7e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/monserrate/garden.jpg": [
+    {
+      "file": "9e56e293e449078c.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/monserrate/lawn.jpg": [
+    {
+      "file": "b2b4ff050c177282.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/monserrate/path.jpg": [
+    {
+      "file": "abb14b919c9f627a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/monserrate/ruin.jpg": [
+    {
+      "file": "228c9d97539e1cda.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/monserrate/stairwell.jpg": [
+    {
+      "file": "f43f31d8246db43c.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/monserrate/tower.jpg": [
+    {
+      "file": "1329b48465c2a3c9.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/monserrate/trunk.jpg": [
+    {
+      "file": "6f2322ff4e37bbd4.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/monserrate/view.jpg": [
+    {
+      "file": "6c32b0d11f3f1f13.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/moses.jpg": [
     {
       "file": "34f14dc021e858a9.webp",
