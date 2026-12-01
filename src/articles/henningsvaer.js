@@ -17,7 +17,7 @@
 //     816 號公路 1960 年通到 Festvåg，1963 年開渡輪，1983 年 Henningsvær 橋通車（Norwegian Wikipedia Henningsvær）；
 //     Fiskekrogen＝港邊餐廳，有魚湯、鱈魚舌（Visit Norway 官方列表）
 // 2026-12-01 KaviarFactory 段落補照片與介紹（Nomo 從 OneDrive 文件資料夾給 4 張，檔名 UUID、無 EXIF）：
-//   4063CB14（遠景，裁成 2200×1467 讓建物完整）→ kaviar-far；DF9FECD0（外牆＋INSIDE OUT 布條＋OPEN 花盆）→ kaviar-front；
+//   4063CB14（遠景）→ kaviar-far、DF9FECD0（外牆＋INSIDE OUT 布條＋OPEN 花盆）→ kaviar-front：Nomo 12-01 指定兩張改並排，所以都裁成 3:4（遠景取左下 1600×2133 讓建物放大；外牆取 ypos 0.9 保留招牌字、布條與花盆）；
 //   F1ED73CE（館內大廳，窗外海與山、地板玻璃）→ kaviar-hall；54228F0E（頭像油畫）→ kaviar-painting（不指認作者）
 //   查證：PORT 2017（Simon Parkin，館主 Rolf Hoff 訪談）：1990 年代停產、差點被拆蓋公寓、Venke 買下、Dolk 與 Pøbel 先借用、logo 少 A／R／T 由 Michael Sailstorfer 設計（PORT 圖說拼成 Sailstrorfer，採正確拼法）、
 //     廠房蓋在海堤上方便船裝卸魚子醬、天花板開口現蓋玻璃、門窗位置不變、一年一檔展；Visit Lofoten：藝術家名單、禮品店、停車、2020 年北挪威建築獎；
@@ -65,9 +65,8 @@ POST_DETAIL['henningsvaer'] = {
 
     { t:'h', id:'kaviar', text:'Henningsvær 的 KaviarFactory' },
     { t:'p', text:'KaviarFactory 是一座蓋在岸邊的當代美術館，原本是一間魚子醬工廠。2013 年，收藏家 Venke 和 Rolf Hoff 夫婦把它買下改建，保留工業建築的骨架，變成約 500 平方公尺的展覽空間，2020 年還拿下北挪威建築獎。官方介紹提到的藝術家包括 Bjarne Melgaard、艾未未、Marina Abramović、小野洋子，並引用 Visit Norway 的說法，稱它是卑爾根以北的當代藝術第一名。' },
-    { t:'img', size:'wide', src:'img/henningsvaer/kaviar-far.jpg', cap:'灰灰的天空下，一棟白色方塊坐在岸邊的石頭上。' },
+    { t:'pair', imgs:['img/henningsvaer/kaviar-far.jpg','img/henningsvaer/kaviar-front.jpg'], cap:'左：灰灰的天空下，一棟白色方塊坐在岸邊的石頭上。右：門口的花盆寫著 OPEN，就當營業中的招牌。' },
     { t:'p', text:'外牆上的 KAVI FAC ORY 不是拼錯，招牌刻意少了 A、R、T 三個字母，是德國藝術家 Michael Sailstorfer 設計的 logo。' },
-    { t:'img', size:'side', src:'img/henningsvaer/kaviar-front.jpg', cap:'門口的花盆寫著 OPEN，就當營業中的招牌。' },
     { t:'p', text:'這棟廠房在 1990 年代停止運作，後來有人想把它拆掉蓋公寓，Venke 於是先把它買下來，卻一時不知道要拿它做什麼。剛好挪威兩位知名的街頭藝術家 Dolk 和 Pøbel 來到羅浮敦，夫婦就把空廠房借給他們當據點和展場。當時機器都清掉了，沒水也沒電，展覽還是很成功，這才決定把它做成美術館。' },
 
     { t:'h', id:'inside-out', text:'INSIDE OUT：整檔展都在看「頭」' },
