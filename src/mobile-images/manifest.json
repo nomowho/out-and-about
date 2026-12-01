@@ -6548,6 +6548,88 @@
       "height": 1278
     }
   ],
+  "img/tram-28.jpg": [
+    {
+      "file": "f032cd2e8a2b2762.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "07ea5ae6b15e3dbb.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/tram-28/bica.jpg": [
+    {
+      "file": "0fcfeda78f6ad4b9.webp",
+      "width": 720,
+      "height": 433
+    }
+  ],
+  "img/tram-28/cover.jpg": [
+    {
+      "file": "59cbf7613b2e08fc.webp",
+      "width": 720,
+      "height": 456
+    }
+  ],
+  "img/tram-28/cross.jpg": [
+    {
+      "file": "db60d29474d80414.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tram-28/dusk.jpg": [
+    {
+      "file": "5b1a76cb610e7411.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tram-28/front.jpg": [
+    {
+      "file": "850eebec0666f1a2.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tram-28/queue.jpg": [
+    {
+      "file": "f1e57c497d2f79b2.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tram-28/se.jpg": [
+    {
+      "file": "a63c4e3cbd53f54a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tram-28/street.jpg": [
+    {
+      "file": "be932d3c9edbc373.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tram-28/tree.jpg": [
+    {
+      "file": "1bea47d11aa5ad4a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tram-28/twin.jpg": [
+    {
+      "file": "621f98fb6dfa1d91.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/trevarefabrikken/cafe.jpg": [
     {
       "file": "bd108000ed848d23.webp",
@@ -7935,6 +8017,23 @@
       "file": "0c170191414cbbf4.webp",
       "width": 1200,
       "height": 900
+    }
+  ],
+  "cover:img/tram-28/cover.jpg": [
+    {
+      "file": "5ebddd5a2159a8a3.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "a4cbf607988077f8.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "a650f6bc6aa68a09.webp",
+      "width": 1600,
+      "height": 1200
     }
   ],
   "cover:img/under/aerial.jpg": [
