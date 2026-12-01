@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "e99da6115c814f0c7e81a6afd52c3bc6dac902c1f539605b35bcaae405e29409",
-    "date": "2026-11-30"
+    "hash": "5f0bb4d8c9233e5e060c99609c1c5352fdf0ca2bf2efec892b42ff280ea0055c",
+    "date": "2026-12-01"
   },
   "/stories/dolomiti-winter/": {
     "hash": "ded7c9dceb761f7aea24254989100e66b84d580cd61062bf77996f35780c85e1",
@@ -464,16 +464,16 @@
     "date": "2026-11-24"
   },
   "/news/rapa-nui/": {
-    "hash": "ba60d47b7f5c6a75849bbc868e5616e10eac85c3534e9159f3f7167184836186",
-    "date": "2026-11-30"
+    "hash": "b882f819ee7d8186d37ae2843a18602d4d29d7259e5dc49679479877813f2748",
+    "date": "2026-12-01"
   },
   "/news/chiricahua/": {
-    "hash": "d37f2c6e180144535c36bee43f41871596d8f334ed1c82d9e5852e72ef411ea5",
-    "date": "2026-11-30"
+    "hash": "fc807078d322137a4046742ae9501b9e7954f1dd7b755ce8445492dfd5820dbe",
+    "date": "2026-12-01"
   },
   "/news/beautiful-shops/": {
-    "hash": "3b8c2b9eede88111e8321f1d617fbb6532c694c64a1509175b25441c0622ba0b",
-    "date": "2026-11-30"
+    "hash": "7d98854d8f18c87981ae3870ecd2dc24055cfa3652a5912ff11ac4dcceb99177",
+    "date": "2026-12-01"
   },
   "/category/architecture/": {
     "hash": "0d4baed9639c74a54af3af998a50b3a88e35c0a28b5b7675ca25658bd4be68fd",
@@ -604,12 +604,12 @@
     "date": "2026-12-01"
   },
   "/news/": {
-    "hash": "2d5df6056f2407b590425fe62b8e81d1209785873854e796d8972998a8aab984",
-    "date": "2026-11-30"
+    "hash": "7fba500f1070662d3c27d20c3783a2353db4790afb1cd8bfa71589d41060c05d",
+    "date": "2026-12-01"
   },
   "/news/archive/": {
-    "hash": "61553cfdcc4eb9b87e7669aabf68375d7b87499602a930d5b4c8e71a8ab93912",
-    "date": "2026-11-30"
+    "hash": "3d31292147634621cce27d22835b7754cc229e49aaff861f3fd046278b2e7506",
+    "date": "2026-12-01"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1314,5 +1314,13 @@
   "/news/massy-centre-pompidou-francilien-2026/": {
     "hash": "9ac0fbb470398fac8131e60bdc09c02c1907216c569d586e4de53eb6ec9e2e5b",
     "date": "2026-11-30"
+  },
+  "news:osaka-glico-sign-renewal-2026": {
+    "hash": "a06470d9ca1e528eb27ee81416dfeaf0aa4c0844cbad31f76cd569469421556d",
+    "date": "2026-12-01"
+  },
+  "/news/osaka-glico-sign-renewal-2026/": {
+    "hash": "126c88f8590c8147ab2df047d22d3af1e1d78962b2b632272def6e522909a5d0",
+    "date": "2026-12-01"
   }
 }
