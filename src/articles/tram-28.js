@@ -3,7 +3,7 @@
 // 2026-12-01 補照片並擴寫（Nomo 存在收件匣 10 張，檔名為手機匯出的 UUID、無 EXIF，全數使用）：
 //   首圖＝F9892B9D（橫幅 3487×2208：電車車身近景，窗邊乘客與車外的人，Nomo 指定）→ 橫幅封面；
 //   直式縮圖＝32B7DA51（1101×2040，迎面開來的 PRAZERES 28，Nomo 指定）→ img/tram-28.jpg（裁 9:16），封面是橫幅所以文章檔加 cardV:true，/stories/ 才會用直式縮圖；
-//   橫式縮圖 cardH＝8BD81E92（電車轉過主教座堂前，Nomo 指定，內文也用 se.jpg）；
+//   橫式縮圖 cardH＝F9892B9D 同首圖（Nomo 12-01 改指定；原本是 8BD81E92 電車轉過主教座堂前，現在只在內文用 se.jpg）；
 //   內文：887BCA6C 兩台電車錯身、9FF54796 Bica 纜車（⚠️不是電車，是 Ascensor da Bica，圖說與段落都標明）、7A119888 窄街爬坡、45FD8F13 等車的人、
 //   218FA984 傍晚窄街＋6BC312E9 兩台電車（並排）、BCC7441F 大樹下＋32B7DA51 迎面（並排）
 //   圖說不寫人、不列廣告品牌（車身有酒、可樂、服飾廣告）、不指認拍攝地點（除了能確定的主教座堂與 Bica 纜車）；
@@ -31,7 +31,7 @@ POST_DETAIL['tram-28'] = {
   updated:'2026-12-01',
   cover:'img/tram-28/cover.jpg',
   coverCap:'陽光斜斜打在黃色車身上，窗邊的乘客一路看著街景。',
-  cardH:'img/tram-28/se.jpg',   // 橫式卡片格＝8BD81E92 電車轉過主教座堂前（Nomo 指定）
+  cardH:'img/tram-28/cover.jpg',   // 橫式卡片格＝F9892B9D 同首圖（Nomo 12-01 指定）
   cardV:true,                   // 封面是橫幅，/stories/ 直式卡要用直式縮圖 img/tram-28.jpg（32B7DA51，Nomo 指定）
   place:{
     alt:['Tram 28','Elétrico 28','28E','里斯本 28 號電車'],
