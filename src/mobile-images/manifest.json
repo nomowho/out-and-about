@@ -2198,6 +2198,34 @@
       "height": 960
     }
   ],
+  "img/henningsvaer/kaviar-far.jpg": [
+    {
+      "file": "7d3f740a95a9116b.webp",
+      "width": 720,
+      "height": 480
+    }
+  ],
+  "img/henningsvaer/kaviar-front.jpg": [
+    {
+      "file": "d1da3958d58315a9.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/henningsvaer/kaviar-hall.jpg": [
+    {
+      "file": "b36f119976483679.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/henningsvaer/kaviar-painting.jpg": [
+    {
+      "file": "a3806b4269aeeee7.webp",
+      "width": 720,
+      "height": 982
+    }
+  ],
   "img/henningsvaer/pitch-v.jpg": [
     {
       "file": "3a6221fbbd6078cf.webp",
