@@ -312,7 +312,7 @@
     "date": "2026-12-01"
   },
   "/stories/tram-28/": {
-    "hash": "c672a184f1095e932bddb4b52f38892ca662986733742616e15f7688cf0ea203",
+    "hash": "168e92b4ff6853a91502a5e7d7d1bce3ae67d9d3a6e3b5f8a00fde51ec3ae775",
     "date": "2026-12-01"
   },
   "/stories/monserrate/": {
@@ -320,23 +320,23 @@
     "date": "2026-12-01"
   },
   "/stories/regaleira/": {
-    "hash": "646e3152891762a75211b4353ba247f52d78175db0c72149b9c98ef1efa82eb8",
-    "date": "2026-11-28"
+    "hash": "002e407f2856f0d49200e0c54a1a2382e0507076626fbaca4c773c0acf7b6201",
+    "date": "2026-12-01"
   },
   "/stories/maat/": {
     "hash": "199dfe2361c017d4a68d42bfc01ba21a3647cdffdeb9b2ba2a359174a140c6c2",
     "date": "2026-12-01"
   },
   "/stories/champalimaud/": {
-    "hash": "564f5a46cfb0c2596b900b8a4a3810065fcbbb0aaf9c27c8a40aec848e3052cf",
-    "date": "2026-11-28"
+    "hash": "54283b6d6481ff302e4084e420afdf043b0b403e06ca8a2fee26ebacc0894128",
+    "date": "2026-12-01"
   },
   "/stories/livraria-lello/": {
     "hash": "af37b3f07ab3a348d648d1178ee9dbdc9bf05c5801e539a1bcf1d4b663cce551",
     "date": "2026-12-01"
   },
   "/stories/bom-jesus/": {
-    "hash": "0cb0ea539fabc4caf0fb14267057f49e62227a9a37ba450d2a3cb2cf1e0afa6c",
+    "hash": "1e75625457699a4f38cd5ea5aad8827d2ebcb3209e179a24f1db32f68478b1b8",
     "date": "2026-12-01"
   },
   "/stories/obras-do-fidalgo/": {
@@ -344,7 +344,7 @@
     "date": "2026-12-01"
   },
   "/stories/paiva-arouca/": {
-    "hash": "02d520d019479cffdd95d1221ae9a05f1651d8f3327d5089d26cd742ae5c0fdf",
+    "hash": "e83f9785e35527eef6f7f360b0d3e20b9df5940c1112999c583783dc93bdecb7",
     "date": "2026-12-01"
   },
   "/stories/cortegaca/": {
@@ -364,7 +364,7 @@
     "date": "2026-12-01"
   },
   "/stories/evora/": {
-    "hash": "8f9f9f74a0e9d5c330faf01d323598454d0517af55148880ab3b6db39f606280",
+    "hash": "560ab8036fa18d46f03d3ddd6d06965d40d7b977715ce088ab0d9189000b2cd4",
     "date": "2026-12-01"
   },
   "/stories/benagil/": {
@@ -476,19 +476,19 @@
     "date": "2026-12-01"
   },
   "/category/architecture/": {
-    "hash": "3892a88ecdf1249f9b5e7736fd0b1997369abfa3292b5c2f917add69e0e20a16",
+    "hash": "1ddeabfd1bb71fb9bfbb0cff94663750d10c0f24ecda513044739ef84da79843",
     "date": "2026-12-01"
   },
   "/category/art/": {
-    "hash": "35494ca10460163ed65533b27b4bca9b698ccbcb6aaee4c404074ef1225df133",
+    "hash": "0c21de253e324ec37c1189a02b0be5d0680c324bbe95a57cf79f425ad984edd8",
     "date": "2026-12-01"
   },
   "/category/history/": {
-    "hash": "5c6436fa293c05ab81c54227df9fa91be28b22cf876148bff7c748cc1016f1c6",
+    "hash": "3c9c62fcb63bc6eee213141423cbbec66fbd387ec5790c0450e2333be8dfe43a",
     "date": "2026-12-01"
   },
   "/category/nature/": {
-    "hash": "673e614a14c634f36cfdbb7dd8832ffbe5c89a4f88085044943049f8132233c8",
+    "hash": "71f035f96edc39d7d3653534210b82c1cb3f1a293c72a2603e7a1894d74a9648",
     "date": "2026-12-01"
   },
   "/category/food/": {
@@ -508,7 +508,7 @@
     "date": "2026-11-28"
   },
   "/series/portugal/": {
-    "hash": "e66d606863ed20fe5cf4e7ce30653e5da59b6baae82c3706dc47c22aa8260241",
+    "hash": "15b32e140bc9537615deec349b44e501e494f0a9450ab2e7ad5d59fff01e0d93",
     "date": "2026-12-01"
   },
   "/series/norway/": {
@@ -516,11 +516,11 @@
     "date": "2026-12-01"
   },
   "/series/architecture-walk/": {
-    "hash": "94586492444a192639f97513a08bd6090f1ba7a5e72fa23f3a2b622ac683042e",
+    "hash": "e21aa4f296957e4ac9412ca272e8cb3ae0dd0eb49e6187ffa7700dceeb4ec3e1",
     "date": "2026-12-01"
   },
   "/series/art-wander/": {
-    "hash": "26bf458935d2e402bb4860882db2c776c74355bd19b94495022dedf892303c51",
+    "hash": "20cc460e4d96a660bb8bf5d636f58cf86879a164891dcd75e33d5a2af9979b8e",
     "date": "2026-12-01"
   },
   "/series/tohoku-winter/": {
@@ -552,7 +552,7 @@
     "date": "2026-11-28"
   },
   "/destinations/portugal/": {
-    "hash": "05512d92c6e293485848476339ca61286413e7e8c7028fba267dc7df12640351",
+    "hash": "eb2a4338b694abaeeeba3900bdcfb8aac5aa0672b3179938feb9b9c5718314f5",
     "date": "2026-12-01"
   },
   "/destinations/austria/": {
@@ -592,7 +592,7 @@
     "date": "2026-11-28"
   },
   "/destinations/": {
-    "hash": "5951060f6dd6d82b2293ff5065d3ee4448b1cedfaebb0abedf5493004be1b88d",
+    "hash": "b54d80f393655c9fbc3be6c5a173c9a32668da61d858da92fc8077e4b953dbc9",
     "date": "2026-12-01"
   },
   "/about/": {
@@ -600,7 +600,7 @@
     "date": "2026-11-23"
   },
   "/stories/": {
-    "hash": "76f346c24f0f103a25aba84c5e91e827904d496f626248138a9511025056561d",
+    "hash": "5e753a2311fdb763a6277771b2b262d68491cf7dbc0379880551c3dd58ff7ed0",
     "date": "2026-12-01"
   },
   "/news/": {
@@ -1028,8 +1028,8 @@
     "date": "2026-12-01"
   },
   "article:regaleira": {
-    "hash": "58562154b2826ea98225fcd30651cad283f548f8fe6210dd0737f37f85b3890d",
-    "date": "2026-11-25"
+    "hash": "87946602594059d46b2e1985347019a96b149542e5ec12159b6f3be542871038",
+    "date": "2026-12-01"
   },
   "article:maat": {
     "hash": "4118ee6ecd421738caa007da66d6fd6b913822fba191398bcc1b20ea656a113f",
@@ -1212,7 +1212,7 @@
     "date": "2026-11-27"
   },
   "/series/heritage/": {
-    "hash": "deee07eb26f6e2f5a0039d1a28b56d37776367db05bce018e65a485d22e4c059",
+    "hash": "d864be84d73960a130a42533a458d0af3b47065b151d6a34e88b0fe6a11043a4",
     "date": "2026-12-01"
   },
   "/series/christmas-markets/": {
@@ -1224,7 +1224,7 @@
     "date": "2026-11-30"
   },
   "/series/day-trips/": {
-    "hash": "a02401d27ddf7840d0e6c9fddd612eadb7f6917986b0c9c2601c7d33a1090565",
+    "hash": "a66195e71c62ce85b1cf301a04358c69f6ed3f7dc44584ecbed49b72fffbe718",
     "date": "2026-12-01"
   },
   "/series/odd-places/": {

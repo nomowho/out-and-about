@@ -4650,6 +4650,165 @@
       "height": 960
     }
   ],
+  "img/regaleira.jpg": [
+    {
+      "file": "fbe1c0ffa4e9d3c6.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "7dca29f26f06656b.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/regaleira/balcony.jpg": [
+    {
+      "file": "54246b55bfd4400a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/ceiling.jpg": [
+    {
+      "file": "0d6cda8b6f282f9a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/regaleira/cover.jpg": [
+    {
+      "file": "3766d2d238965c81.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/regaleira/dining.jpg": [
+    {
+      "file": "74188c92f02908cc.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/regaleira/garden.jpg": [
+    {
+      "file": "ee87bd68a0a8718e.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/regaleira/grotto.jpg": [
+    {
+      "file": "24b014bee5cef38a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/handle.jpg": [
+    {
+      "file": "df51db85bf54a39d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/kitchen.jpg": [
+    {
+      "file": "165064043b12b0ed.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/lamp.jpg": [
+    {
+      "file": "ce85988ad76c1420.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/lane.jpg": [
+    {
+      "file": "0fb23bf05f4d9d41.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/mosswell.jpg": [
+    {
+      "file": "e6ae6cbeaf821d54.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/regaleira/round.jpg": [
+    {
+      "file": "497118f7403f9696.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/regaleira/spire-v.jpg": [
+    {
+      "file": "ba2da3edf393fed1.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/spire.jpg": [
+    {
+      "file": "03c064c25f46158b.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/regaleira/tiles.jpg": [
+    {
+      "file": "467f7531dc269686.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/tower-cafe.jpg": [
+    {
+      "file": "bbe2ebe42aad762b.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/tower.jpg": [
+    {
+      "file": "d81d8491f0d6d147.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/turret.jpg": [
+    {
+      "file": "d31d35f526154114.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/wall.jpg": [
+    {
+      "file": "6ef3682c837400ee.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/well-down.jpg": [
+    {
+      "file": "641c433987ffcfae.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/regaleira/well-up.jpg": [
+    {
+      "file": "7e38a4fb8456c65c.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/reine.jpg": [
     {
       "file": "cc1713f6e18466e9.webp",
@@ -7831,6 +7990,23 @@
     },
     {
       "file": "fda3b5da6fb553b7.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/regaleira/cover.jpg": [
+    {
+      "file": "9eeeb19f5d1ac3ad.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "dbb71b475e2c830e.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "bfd3b3bf1b44bd97.webp",
       "width": 1600,
       "height": 1200
     }
