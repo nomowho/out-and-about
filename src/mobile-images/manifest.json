@@ -4249,6 +4249,162 @@
       "height": 960
     }
   ],
+  "img/pasteis-de-belem.jpg": [
+    {
+      "file": "b6b3cf1c1c1a34c3.webp",
+      "width": 480,
+      "height": 689
+    },
+    {
+      "file": "2cbef23707b37bf3.webp",
+      "width": 720,
+      "height": 1034
+    }
+  ],
+  "img/pasteis-de-belem/batch.jpg": [
+    {
+      "file": "530c4c96a47b4e96.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "0a3951f0f1362eb9.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/pasteis-de-belem/counter.jpg": [
+    {
+      "file": "01a45cd254b895c3.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "65366f7f0177d54d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/pasteis-de-belem/cover.jpg": [
+    {
+      "file": "5ad305e4122d06f2.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "0ecee10c175869e8.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/pasteis-de-belem/fabrica-plate.jpg": [
+    {
+      "file": "f83b180049148aa7.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "dd32b1a81d53e648.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/pasteis-de-belem/fabrica-tray.jpg": [
+    {
+      "file": "51535cb04addc6c8.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "5a7fb0461cc8d3ac.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/pasteis-de-belem/fabrica-workshop.jpg": [
+    {
+      "file": "1c2e6d8af6e54084.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "fe602d1a858b8c1f.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/pasteis-de-belem/interior.jpg": [
+    {
+      "file": "4acadf617a1f3e80.webp",
+      "width": 719,
+      "height": 405
+    },
+    {
+      "file": "4aa0634e8626c630.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/pasteis-de-belem/local-table.jpg": [
+    {
+      "file": "2ac04542b73ef129.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "36f07dd78b079c92.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/pasteis-de-belem/local-window.jpg": [
+    {
+      "file": "084230b3063002cd.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "6d825639435fa9c4.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/pasteis-de-belem/manteigaria-box.jpg": [
+    {
+      "file": "9ac76a9e4fe8ab81.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "2c2568db5427462d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/pasteis-de-belem/manteigaria-counter.jpg": [
+    {
+      "file": "658abf1fd82ee1f0.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "8a45f436b1a770c4.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/pasteis-de-belem/padaria-ribeiro.jpg": [
+    {
+      "file": "5e85297c7f92fd10.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "d95a0869c04ecc6e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/porta-santa.jpg": [
     {
       "file": "abaf79b97fd6bbc0.webp",
@@ -7576,6 +7732,23 @@
     },
     {
       "file": "eb617508c41d905f.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/pasteis-de-belem/cover.jpg": [
+    {
+      "file": "137ef0ec94df0370.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "ce9cde884b688374.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "fda3b5da6fb553b7.webp",
       "width": 1600,
       "height": 1200
     }
