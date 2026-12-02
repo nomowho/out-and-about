@@ -1502,6 +1502,130 @@
       "height": 1278
     }
   ],
+  "img/champalimaud.jpg": [
+    {
+      "file": "0441ae66c4573171.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "c4cdd1fc80e06384.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/champalimaud/beach.jpg": [
+    {
+      "file": "82725c5f87b7a9a3.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/bridge-up.jpg": [
+    {
+      "file": "daaf227f9ee02351.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/bridge.jpg": [
+    {
+      "file": "10118d47d81a6bcc.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/cover.jpg": [
+    {
+      "file": "4bfd5e68fd30adf5.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/niche.jpg": [
+    {
+      "file": "8a35effc1ffa17ce.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/oval.jpg": [
+    {
+      "file": "e7507e33da91a9da.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/pillars-sun.jpg": [
+    {
+      "file": "e1758d6bef32fbce.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/pillars-v.jpg": [
+    {
+      "file": "2acd9efd6d6f8011.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/champalimaud/pillars.jpg": [
+    {
+      "file": "f394d405185a07ae.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/plaza-far.jpg": [
+    {
+      "file": "34ee5032c156525e.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/plaza.jpg": [
+    {
+      "file": "d6c07d1c2d621dfe.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/promenade.jpg": [
+    {
+      "file": "ffce0d8bfbe9e531.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/steps.jpg": [
+    {
+      "file": "71816d7ba6bccaad.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/wall-v.jpg": [
+    {
+      "file": "4b8675cbcd455ae1.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/champalimaud/water.jpg": [
+    {
+      "file": "07807a9ff5d38238.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/champalimaud/window.jpg": [
+    {
+      "file": "0197be01e29daf19.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/como-christmas.jpg": [
     {
       "file": "3e23859f7733bc31.webp",
@@ -7896,6 +8020,23 @@
     },
     {
       "file": "6d0975a6ff982c5c.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/champalimaud/cover.jpg": [
+    {
+      "file": "31fa1a1e39f99c47.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "b11cbcd3092a840f.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "21a6e3f7729bf006.webp",
       "width": 1600,
       "height": 1200
     }

@@ -328,8 +328,8 @@
     "date": "2026-12-02"
   },
   "/stories/champalimaud/": {
-    "hash": "54283b6d6481ff302e4084e420afdf043b0b403e06ca8a2fee26ebacc0894128",
-    "date": "2026-12-01"
+    "hash": "8f97bd8b529ef5a3b8a36fa25f8e45863356e7ae0205e82b9b5c445343b3f7f2",
+    "date": "2026-12-02"
   },
   "/stories/livraria-lello/": {
     "hash": "af37b3f07ab3a348d648d1178ee9dbdc9bf05c5801e539a1bcf1d4b663cce551",
@@ -360,8 +360,8 @@
     "date": "2026-12-01"
   },
   "/stories/marvao/": {
-    "hash": "685c43b1e36b1ddf6c6891682b0a54caf65fba37abe1b93457344bf278f46a7b",
-    "date": "2026-12-01"
+    "hash": "45a559ffd33f55fa8aef7677af3f47079d5c91218f5fed6a9218f167c8f93017",
+    "date": "2026-12-02"
   },
   "/stories/evora/": {
     "hash": "560ab8036fa18d46f03d3ddd6d06965d40d7b977715ce088ab0d9189000b2cd4",
@@ -476,7 +476,7 @@
     "date": "2026-12-02"
   },
   "/category/architecture/": {
-    "hash": "6e9fb45dab16290b990973bdb510dd5aa9fe29583f9976b5d1dbe9dd248509c1",
+    "hash": "a430058391eb4f6f8553e21e63ab5e13f5508d6f8e3b3c6cb240c00f60176a0c",
     "date": "2026-12-02"
   },
   "/category/art/": {
@@ -484,7 +484,7 @@
     "date": "2026-12-02"
   },
   "/category/history/": {
-    "hash": "f2448badf4e4ba84556a202f339ed4b8109c8f1e8087b8f723d314fcb6bb5c50",
+    "hash": "e7778cf9b3f91f37a53573058db312322bcc27c499a31fc82fe7fd4a3d215df6",
     "date": "2026-12-02"
   },
   "/category/nature/": {
@@ -508,7 +508,7 @@
     "date": "2026-11-28"
   },
   "/series/portugal/": {
-    "hash": "2ec69d6d55088feb35b3f8c205dcb464587319165385c5dd8c55323e464ce7a5",
+    "hash": "b26f0c70cf1f6ad107eb6de831b19872cfe4bf4a1aec37a3906542f71d0a010b",
     "date": "2026-12-02"
   },
   "/series/norway/": {
@@ -516,7 +516,7 @@
     "date": "2026-12-01"
   },
   "/series/architecture-walk/": {
-    "hash": "040212603965b68bdadaf94fb79a22e48bbbc83312d41fd879d05f49401dc556",
+    "hash": "bda5614275481d83655b984a916f65e919a8c0223b228f05f45593263aca1054",
     "date": "2026-12-02"
   },
   "/series/art-wander/": {
@@ -552,7 +552,7 @@
     "date": "2026-11-28"
   },
   "/destinations/portugal/": {
-    "hash": "0f53d2fb9c3cf280590ff992e05b741329eb25b35772ca8449d18b324dfbd497",
+    "hash": "486fea2299bfbcb3c1ae177ca88986cfe263a7f979b569ea0f1eba2cba01747e",
     "date": "2026-12-02"
   },
   "/destinations/austria/": {
@@ -592,7 +592,7 @@
     "date": "2026-11-28"
   },
   "/destinations/": {
-    "hash": "99582089b20fe4ae023fc57b31d406c3a2cf79a681480472ddfb0c18f780dea2",
+    "hash": "ca5c0348e8d6bdcd160310c77874ea5e9a993db438f7600424827161c1d5e034",
     "date": "2026-12-02"
   },
   "/about/": {
@@ -600,7 +600,7 @@
     "date": "2026-11-23"
   },
   "/stories/": {
-    "hash": "5f86fda0f5108533cfe4d40b276a239286b1e17126afdcf98cf586ad1534f00e",
+    "hash": "7aa758724567973a8189fcf600d9dd859fc794dbefb60d2592d06d5ff2341795",
     "date": "2026-12-02"
   },
   "/news/": {
@@ -1036,8 +1036,8 @@
     "date": "2026-12-02"
   },
   "article:champalimaud": {
-    "hash": "f70393be02bc6e72f0d2bf23f6374a2eac4787f13c4b3f77302901c23308ee93",
-    "date": "2026-11-25"
+    "hash": "b7747ddb3b3827e8344d5531854ebedfb7c7cce1e8e588bcce76a2229b1d6db8",
+    "date": "2026-12-02"
   },
   "article:livraria-lello": {
     "hash": "361a8340881110176fbcc9c7b05641345d0a9dfe431396cf42161abe740298a6",
