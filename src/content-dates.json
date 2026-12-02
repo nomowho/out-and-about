@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "5f0bb4d8c9233e5e060c99609c1c5352fdf0ca2bf2efec892b42ff280ea0055c",
-    "date": "2026-12-01"
+    "hash": "0d11571a5a0ac9c6ebe57425d8497f59be9165aa46d3efb3145d96756d01b058",
+    "date": "2026-12-02"
   },
   "/stories/dolomiti-winter/": {
     "hash": "ded7c9dceb761f7aea24254989100e66b84d580cd61062bf77996f35780c85e1",
@@ -464,16 +464,16 @@
     "date": "2026-11-24"
   },
   "/news/rapa-nui/": {
-    "hash": "b882f819ee7d8186d37ae2843a18602d4d29d7259e5dc49679479877813f2748",
-    "date": "2026-12-01"
+    "hash": "fac86bf74c4116a9d93ce400d6a4c43ce7483e76503a902c94fe4e5b1da8b924",
+    "date": "2026-12-02"
   },
   "/news/chiricahua/": {
-    "hash": "fc807078d322137a4046742ae9501b9e7954f1dd7b755ce8445492dfd5820dbe",
-    "date": "2026-12-01"
+    "hash": "a77024bb4bc3652c0e401326f852706c22a3b9dd2e18a640e1a9383222602eca",
+    "date": "2026-12-02"
   },
   "/news/beautiful-shops/": {
-    "hash": "7d98854d8f18c87981ae3870ecd2dc24055cfa3652a5912ff11ac4dcceb99177",
-    "date": "2026-12-01"
+    "hash": "d265f81f1c4c4cdb9958e9952fa73269cc8781b67b3829dbc94f6f7788c618c2",
+    "date": "2026-12-02"
   },
   "/category/architecture/": {
     "hash": "1ddeabfd1bb71fb9bfbb0cff94663750d10c0f24ecda513044739ef84da79843",
@@ -604,12 +604,12 @@
     "date": "2026-12-01"
   },
   "/news/": {
-    "hash": "7fba500f1070662d3c27d20c3783a2353db4790afb1cd8bfa71589d41060c05d",
-    "date": "2026-12-01"
+    "hash": "14a534f3c79a02781b8f946d10ea5d258ae88295a6795acb76d5ec00bc406434",
+    "date": "2026-12-02"
   },
   "/news/archive/": {
-    "hash": "3d31292147634621cce27d22835b7754cc229e49aaff861f3fd046278b2e7506",
-    "date": "2026-12-01"
+    "hash": "f1c3736125e5d9364105ab61ebd1b15010028ad8ab53db7ac28a03c4f6eb7b8f",
+    "date": "2026-12-02"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1322,5 +1322,13 @@
   "/news/osaka-glico-sign-renewal-2026/": {
     "hash": "126c88f8590c8147ab2df047d22d3af1e1d78962b2b632272def6e522909a5d0",
     "date": "2026-12-01"
+  },
+  "news:japan-furusato-nozei-travel-tickets-2026": {
+    "hash": "19b50cda594fb19bbb3e49a4b72d48c5ff3f6413c1ad33ff20c7327790ef4ecb",
+    "date": "2026-12-01"
+  },
+  "/news/japan-furusato-nozei-travel-tickets-2026/": {
+    "hash": "6cef3b01620383cd806ad38c903379e9f016682aec078fa0ba9fb494916d18b7",
+    "date": "2026-12-02"
   }
 }
