@@ -3346,6 +3346,130 @@
       "height": 900
     }
   ],
+  "img/maat.jpg": [
+    {
+      "file": "4aedfc89989e4d4a.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "4b949499b488c0f3.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/maat/bridge.jpg": [
+    {
+      "file": "2270ce11bf526157.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/cover.jpg": [
+    {
+      "file": "185e65282571146d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/curve.jpg": [
+    {
+      "file": "1d8312bfb283faf9.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/maat/dusk.jpg": [
+    {
+      "file": "c765bfa444f5216f.webp",
+      "width": 720,
+      "height": 424
+    }
+  ],
+  "img/maat/footbridge.jpg": [
+    {
+      "file": "ee591db31675fa86.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/gallery.jpg": [
+    {
+      "file": "e1b074ab76b5cd59.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/river.jpg": [
+    {
+      "file": "85615beae291af68.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/roof-road.jpg": [
+    {
+      "file": "47a8bef455e06941.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/roof-steps.jpg": [
+    {
+      "file": "8161602bcb1737c2.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/silhouette.jpg": [
+    {
+      "file": "0cf45e3e9d2870e4.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/soffit.jpg": [
+    {
+      "file": "c33b2ff0fefe3ee0.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/maat/steps.jpg": [
+    {
+      "file": "27e469573882bd1a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/sunset-v.jpg": [
+    {
+      "file": "05f6cfbbb4fbbe36.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/maat/under.jpg": [
+    {
+      "file": "e62a56887755edb4.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/maat/underside.jpg": [
+    {
+      "file": "f74691b0a3053858.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/maat/wall.jpg": [
+    {
+      "file": "94d511c578696793.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/matera.jpg": [
     {
       "file": "7cdad45da8cc2178.webp",
@@ -7924,6 +8048,23 @@
       "file": "cc39227bc2147a5d.webp",
       "width": 1200,
       "height": 900
+    }
+  ],
+  "cover:img/maat/cover.jpg": [
+    {
+      "file": "09c313a1907d105b.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "a13e40c8a3a294ae.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "75046f573616c6b3.webp",
+      "width": 1600,
+      "height": 1200
     }
   ],
   "cover:img/matera/cover.jpg": [
