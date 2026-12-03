@@ -3218,6 +3218,130 @@
       "height": 1279
     }
   ],
+  "img/livraria-lello.jpg": [
+    {
+      "file": "a8990f135d93972d.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "f14d2afe0d71f394.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/livraria-lello/above.jpg": [
+    {
+      "file": "190b778867088171.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/livraria-lello/backlit.jpg": [
+    {
+      "file": "a02af9ec03dd4234.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/livraria-lello/balcony.jpg": [
+    {
+      "file": "f128fdcc3fe687d6.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/livraria-lello/books.jpg": [
+    {
+      "file": "c6e0563ff57ba944.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/livraria-lello/bust.jpg": [
+    {
+      "file": "8a643b893391f2ef.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/livraria-lello/cover.jpg": [
+    {
+      "file": "e0672871a212579d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/livraria-lello/crowd.jpg": [
+    {
+      "file": "d1f3b1aa2db59646.webp",
+      "width": 720,
+      "height": 1154
+    }
+  ],
+  "img/livraria-lello/door.jpg": [
+    {
+      "file": "c40984b8a5b6313d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/livraria-lello/facade.jpg": [
+    {
+      "file": "2e5eff2bdb83b31a.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/livraria-lello/floor.jpg": [
+    {
+      "file": "13dc8e0a666c4710.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/livraria-lello/gallery.jpg": [
+    {
+      "file": "43dcf7c703954aa8.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/livraria-lello/glass.jpg": [
+    {
+      "file": "6fcfbd0ec53fd6d8.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/livraria-lello/hall.jpg": [
+    {
+      "file": "4347446a3c720480.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/livraria-lello/skylight.jpg": [
+    {
+      "file": "d7210f11ad26145b.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/livraria-lello/stairs.jpg": [
+    {
+      "file": "13f0b99c75ec6efd.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/livraria-lello/under.jpg": [
+    {
+      "file": "79e7fb9fc9149743.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/lofoten-e10.jpg": [
     {
       "file": "a5bfde2d3d5eddea.webp",
