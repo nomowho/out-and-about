@@ -2,6 +2,37 @@
 // 數字、日期皆對照原文；date＝原文發佈日
 // ⚠️ img 直接引用原站照片，只供本機試作；正式上線要換成有授權的圖（官方新聞圖庫／Unsplash）
 const NEWS = [
+// 來源已查證：2026-12-03
+{
+  id:'gstaad-grand-hotel-sonnenhof-2027', region:'SWITZERLAND', date:'2026.12.02', place:'格施塔德，瑞士',
+  src:'Dezeen', srcTitle:'Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings', srcAuthor:'Amy Peacock',
+  url:'https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/',
+  title:'瑞士格施塔德 Grand Hotel Sonnenhof 預計 2027 年 12 月開幕：Herzog & de Meuron 為 1914 年老屋加兩翼',
+  dek:'瑞士阿爾卑斯山的格施塔德地區預計在2027年12月迎來 Grand Hotel Sonnenhof。建築事務所 Herzog & de Meuron 將為一棟1914年的建築加上兩座包覆落葉松木的側翼，規劃31間客房，並設有餐廳、酒吧、水療與滑雪設施。',
+  body:[
+    { h:'格施塔德這間新飯店是什麼來頭？', p:[
+      '根據《Dezeen》12月2日報導，瑞士建築事務所 Herzog & de Meuron 公開了 Grand Hotel Sonnenhof 的設計。基地位在瑞士阿爾卑斯山的格施塔德（Gstaad）地區，預計2027年12月開幕。',
+      '飯店規劃31間客房，另有餐廳、酒吧、健身房、水療與滑雪設施。設計方向是一處溫暖安靜、讓人沉浸在自然裡的休憩地。'] },
+    { h:'老房子和新側翼怎麼接在一起？', p:[
+      '計畫的核心是一棟建於1914年的既有建築。事務所會在兩側加上對稱的側翼，造型取材自當地傳統木屋（chalet）。',
+      '新側翼外牆覆以落葉松木，結構採用雲杉與白蠟木的工程木材，並蓋在原建築的佔地範圍內。斜屋頂鋪設太陽能發電瓦片，屋頂線條與老屋相接。',
+      '事務所共同創辦人 Pierre de Meuron 表示，團隊從觀察山區既有的地景開始設計，當地傳統木屋展現的工藝帶給他們很大啟發，他們希望用當代工法延續其中的永續觀念。'] },
+    { h:'室內會是什麼樣子？', p:[
+      '室內由法國工作室 Festen 操刀，想營造家庭木屋般的舒適感。內容包括彩繪天花板、訂製與古董混搭的家具，以及瑞士設計工作室 Chaletbau Matti 製作的木雕。',
+      'Festen 的兩位共同創辦人說，靈感來自阿爾卑斯山的文化遺產與在地工藝，例如木雕、當地石材與手繪裝飾，再搭配寬敞空間、深座椅與絲絨等舒適元素。陽台與迴廊則望向周圍的山村。'] },
+    { h:'水療與庭園有哪些規劃？', p:[
+      '水療區由 Herzog & de Meuron 與 Festen 共同設計，有六座室內外泳池、室內與戶外三溫暖、蒸氣室、休息室與療程室。飯店周邊的庭園與景觀，交給法國景觀建築事務所 Jean Mus & Compagnie。'] },
+    { h:'編者按', p:['目前公開的是設計圖，距離預計開幕還有約一年。原文沒有提到房價與訂房時間，想把它排進阿爾卑斯山行程的人，可以等飯店後續公布。'] }
+  ],
+  faq:[
+    ["瑞士 Grand Hotel Sonnenhof 什麼時候開幕？", "依《Dezeen》報導，預計2027年12月開幕，位在瑞士阿爾卑斯山的格施塔德地區。"],
+    ["Grand Hotel Sonnenhof 有幾間房？", "規劃31間客房，另有餐廳、酒吧、健身房、水療與滑雪設施。"],
+    ["格施塔德 Sonnenhof 飯店是誰設計的？", "建築由瑞士的 Herzog & de Meuron 設計，室內由法國工作室 Festen 負責，景觀交給 Jean Mus & Compagnie。"],
+    ["Sonnenhof 是全新蓋的飯店嗎？", "不完全是。它保留一棟1914年的建築，再加上兩座對稱的木造側翼，蓋在原建築的佔地範圍內。"],
+    ["Sonnenhof 的水療有什麼設施？", "有六座室內外泳池、室內與戶外三溫暖、蒸氣室、休息室與療程室。"]
+  ],
+  facts:[['地點','瑞士阿爾卑斯山格施塔德地區'],['預計開幕','2027年12月'],['規模','31間客房'],['建築','1914年老屋加兩座落葉松木側翼'],['設計','Herzog & de Meuron（建築）、Festen（室內）']]
+},
 // 來源已查證：2026-12-02
 {
   id:'japan-furusato-nozei-travel-tickets-2026', region:'JAPAN', date:'2026.12.01', place:'日本各地，日本',

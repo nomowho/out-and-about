@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "0d11571a5a0ac9c6ebe57425d8497f59be9165aa46d3efb3145d96756d01b058",
-    "date": "2026-12-02"
+    "hash": "4044c9e99f1982572694ab2dced84bd514cb04172c9e0b83e155852bb6cad426",
+    "date": "2026-12-03"
   },
   "/stories/dolomiti-winter/": {
     "hash": "ded7c9dceb761f7aea24254989100e66b84d580cd61062bf77996f35780c85e1",
@@ -464,16 +464,16 @@
     "date": "2026-11-24"
   },
   "/news/rapa-nui/": {
-    "hash": "fac86bf74c4116a9d93ce400d6a4c43ce7483e76503a902c94fe4e5b1da8b924",
-    "date": "2026-12-02"
+    "hash": "93c5a025f01cf49d3d79efe980ed09a5114d4d82ba05b8d330f1ec43674eeef9",
+    "date": "2026-12-03"
   },
   "/news/chiricahua/": {
-    "hash": "a77024bb4bc3652c0e401326f852706c22a3b9dd2e18a640e1a9383222602eca",
-    "date": "2026-12-02"
+    "hash": "f13f33d9f1ea4c7c73e3405a0c0f32f88d5ee69886b15943efb375e3950a054b",
+    "date": "2026-12-03"
   },
   "/news/beautiful-shops/": {
-    "hash": "d265f81f1c4c4cdb9958e9952fa73269cc8781b67b3829dbc94f6f7788c618c2",
-    "date": "2026-12-02"
+    "hash": "1d7fe836c1fc12a87eb3dd12ca528cbd473e39c14827172f7802d8464aff3df6",
+    "date": "2026-12-03"
   },
   "/category/architecture/": {
     "hash": "a430058391eb4f6f8553e21e63ab5e13f5508d6f8e3b3c6cb240c00f60176a0c",
@@ -604,12 +604,12 @@
     "date": "2026-12-02"
   },
   "/news/": {
-    "hash": "14a534f3c79a02781b8f946d10ea5d258ae88295a6795acb76d5ec00bc406434",
-    "date": "2026-12-02"
+    "hash": "c301f4ae71200b19eec4ff0e1c9edc994e2923ca987a7710c3edb252d0021962",
+    "date": "2026-12-03"
   },
   "/news/archive/": {
-    "hash": "f1c3736125e5d9364105ab61ebd1b15010028ad8ab53db7ac28a03c4f6eb7b8f",
-    "date": "2026-12-02"
+    "hash": "feecb050c76984bd4f5ca885b70a58580b7740fa21ac4b40ecb36d8dd92192be",
+    "date": "2026-12-03"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1330,5 +1330,17 @@
   "/news/japan-furusato-nozei-travel-tickets-2026/": {
     "hash": "6cef3b01620383cd806ad38c903379e9f016682aec078fa0ba9fb494916d18b7",
     "date": "2026-12-02"
+  },
+  "news:gstaad-grand-hotel-sonnenhof-2027": {
+    "hash": "e167cb97f214992340f9572b5445a039ed9e971216689e09bbe9fccb2c88a095",
+    "date": "2026-12-02"
+  },
+  "/news/gstaad-grand-hotel-sonnenhof-2027/": {
+    "hash": "8e2aa8a9a7c49ceb26200a24d85d4c32f14050b6b3d612105665d38518c36f26",
+    "date": "2026-12-03"
+  },
+  "/news/archive/page/2/": {
+    "hash": "5680a0c730fe8ff65e55c5144aa978f9b70c99288f4f169ea0ef96a538658541",
+    "date": "2026-12-03"
   }
 }
