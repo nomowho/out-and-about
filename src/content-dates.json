@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "4044c9e99f1982572694ab2dced84bd514cb04172c9e0b83e155852bb6cad426",
-    "date": "2026-12-03"
+    "hash": "081d4de9a516af891bbb67eaae0a0ca2ca119f9d2a055d5020cdcf69fc93a0ec",
+    "date": "2026-12-04"
   },
   "/stories/dolomiti-winter/": {
     "hash": "ded7c9dceb761f7aea24254989100e66b84d580cd61062bf77996f35780c85e1",
@@ -468,12 +468,12 @@
     "date": "2026-12-03"
   },
   "/news/chiricahua/": {
-    "hash": "f13f33d9f1ea4c7c73e3405a0c0f32f88d5ee69886b15943efb375e3950a054b",
-    "date": "2026-12-03"
+    "hash": "63df77fde86270f25a7cf3d6616bdc27454c22b2c49daf9ef5f06e327172894a",
+    "date": "2026-12-04"
   },
   "/news/beautiful-shops/": {
-    "hash": "1d7fe836c1fc12a87eb3dd12ca528cbd473e39c14827172f7802d8464aff3df6",
-    "date": "2026-12-03"
+    "hash": "01cafed6ca9e0025842b46ffe2a3d946f9da725feffa47301bf892f51284cfbc",
+    "date": "2026-12-04"
   },
   "/category/architecture/": {
     "hash": "75b62a72e7089da5a888417e023b3b008fd7d9a397567034f32cbec41e30ccad",
@@ -604,12 +604,12 @@
     "date": "2026-12-03"
   },
   "/news/": {
-    "hash": "c301f4ae71200b19eec4ff0e1c9edc994e2923ca987a7710c3edb252d0021962",
-    "date": "2026-12-03"
+    "hash": "604b6a27a18163ba3a17ecc8c8443132dbd54911435f603c369f937448b03b40",
+    "date": "2026-12-04"
   },
   "/news/archive/": {
-    "hash": "feecb050c76984bd4f5ca885b70a58580b7740fa21ac4b40ecb36d8dd92192be",
-    "date": "2026-12-03"
+    "hash": "c48e494e2657e84c41d1fd0e0a8f4201d5546e66af0e6374c5487f606188d0b6",
+    "date": "2026-12-04"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1336,11 +1336,19 @@
     "date": "2026-12-02"
   },
   "/news/gstaad-grand-hotel-sonnenhof-2027/": {
-    "hash": "8e2aa8a9a7c49ceb26200a24d85d4c32f14050b6b3d612105665d38518c36f26",
-    "date": "2026-12-03"
+    "hash": "bff8fb7473b4e1d8c98b03a86367ac5f3f34bee4f9598f37e33090b2f0782e8d",
+    "date": "2026-12-04"
   },
   "/news/archive/page/2/": {
-    "hash": "5680a0c730fe8ff65e55c5144aa978f9b70c99288f4f169ea0ef96a538658541",
-    "date": "2026-12-03"
+    "hash": "6bb69ea5948bac47f24931caaf69af66f7f771ab98c6960e8bc1800464957be1",
+    "date": "2026-12-04"
+  },
+  "news:finnish-lapland-sled-dog-welfare-2026": {
+    "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
+    "date": "2026-12-01"
+  },
+  "/news/finnish-lapland-sled-dog-welfare-2026/": {
+    "hash": "643932506243e58e1a7d4e388e0ba4c87452d04cec905a9e4ac576fa3c9fe192",
+    "date": "2026-12-04"
   }
 }
