@@ -1044,7 +1044,7 @@
     "date": "2026-12-03"
   },
   "article:bom-jesus": {
-    "hash": "729df4766249e42b1c82dd2734a03ace6caf511c976bd9be6473ef7ab95ea5fa",
+    "hash": "3e5db51acd1c5b0805cfa99280cc98d2e1cc9e7360ed4fae1e95df59b5d58139",
     "date": "2026-12-05"
   },
   "article:obras-do-fidalgo": {
@@ -1360,11 +1360,11 @@
     "date": "2026-12-05"
   },
   "article:santa-marta": {
-    "hash": "ef4127298ef07c4dcd965b601ebd0a0e056a4a1361c1b5c22e2cbd0dfe7d37b5",
+    "hash": "a84467189bc3fff96eb03034f472c567e42c1ab7232687d0d6bc62c0ceb1e032",
     "date": "2026-12-05"
   },
   "/stories/santa-marta/": {
-    "hash": "7478582a5f9d88a9b87a3e2afb4d8f0e667de0d41e4c5616a9a20919245b1821",
+    "hash": "afa14702aec92ff8c9228bc17d74ffa540f9f45d8eb8fe3b29e8e210e42c71ff",
     "date": "2026-12-05"
   }
 }

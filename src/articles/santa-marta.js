@@ -31,7 +31,7 @@ POST_DETAIL['santa-marta'] = {
     { t:'p', text:'很可以。這裡離<a href="/stories/bom-jesus/">山上仁慈耶穌朝聖所</a>直線約 4 公里，同在布拉加南邊的山區，開車的話很適合排在同一個半天：先爬天梯，再躲進森林喘口氣。中途的 Sameiro 聖所也離 Falperra 很近。' },
     { t:'p', text:'到了別只看小教堂。沿著林蔭道走到另一頭，是 18 世紀的 Santa Maria Madalena 教堂（Igreja da Falperra），由建築師 André Soares 設計，是葡萄牙的國家級古蹟，裡面有 Policarpo de Oliveira Bernardes 的瓷磚畫。' },
     { t:'h', id:'open', text:'什麼時候可以進去？' },
-    { t:'p', text:'當時得知每年只有 5 到 10 月的週日對外開放，難怪這麼安靜。時間可能調整，想入內的話出發前先確認。' },
+    { t:'p', text:'當時得知每年只有 5 到 10 月的週日對外開放，可惜沒遇到，但也得到寧靜無人的體驗。' },
   ],
   info:[
     ['名稱','Capela de Santa Marta do Leão'],

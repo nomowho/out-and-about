@@ -12,6 +12,7 @@ POST_DETAIL['bom-jesus'] = {
   cover:'img/bom-jesus/cover.jpg',
   coverCap:'站在噴泉前抬頭，整座山都在邀請你開始爬。',
   cardH:'img/bom-jesus/stairs.jpg',
+  cardPos:'50% 65%',   // 直式縮圖上移 15%（Nomo 12-05）
   place:{
     alt:['Bom Jesus do Monte','Santuário do Bom Jesus do Monte','山上仁慈耶穌朝聖所','布拉加耶穌山'],
     address:{ addressLocality:'Braga', addressCountry:'PT' }
