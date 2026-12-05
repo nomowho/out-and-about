@@ -340,8 +340,8 @@
     "date": "2026-12-05"
   },
   "/stories/obras-do-fidalgo/": {
-    "hash": "5e1e0843a3426e37702a0ef01bbd1cc9d09c709d6354c918b5d0275fba2a438e",
-    "date": "2026-12-01"
+    "hash": "205a53853968085614b4311de8ff30d985b71827e19444da2e9d05feb8869774",
+    "date": "2026-12-05"
   },
   "/stories/paiva-arouca/": {
     "hash": "a5cb4de76985e4146e9678620a6cd5fabdf9f10e7e746734e3ed31abd378b068",
@@ -476,7 +476,7 @@
     "date": "2026-12-05"
   },
   "/category/architecture/": {
-    "hash": "a10a0d491d8030e7aeae52e01bf4ad3176d906e21400ec040da4b4b0461f4bfe",
+    "hash": "88efef262f7a1d59f72429befafacc5035c7b4d28fb4e261bfe4b7ab08fda8bc",
     "date": "2026-12-05"
   },
   "/category/art/": {
@@ -484,7 +484,7 @@
     "date": "2026-12-05"
   },
   "/category/history/": {
-    "hash": "8389bda2632b2156b30bda6c34fcff58550d1b24c2de72380a50e0f3415a6c23",
+    "hash": "0b03da8e50e84eed99fe62c54bad3cfdfa2dcbf213f477fe12cdd6a75f6d63c5",
     "date": "2026-12-05"
   },
   "/category/nature/": {
@@ -508,7 +508,7 @@
     "date": "2026-12-05"
   },
   "/series/portugal/": {
-    "hash": "ac27e0b2df0cf725ac9b672976f7823680600faa90ba14ef8786b0f61a898217",
+    "hash": "496f53cacce1c98cbdffa090af56510f2726203f8195036d9e2ca6a30333464a",
     "date": "2026-12-05"
   },
   "/series/norway/": {
@@ -516,7 +516,7 @@
     "date": "2026-12-05"
   },
   "/series/architecture-walk/": {
-    "hash": "6c443cea0f3e01b31c94933a0273cfdbdf8e667821b9fa27cfc2d66cd889d250",
+    "hash": "793d04d10f2a9e19305788d0ea27cf4f46cdef24a5febc21e8ae7acb43fbd67d",
     "date": "2026-12-05"
   },
   "/series/art-wander/": {
@@ -552,7 +552,7 @@
     "date": "2026-12-05"
   },
   "/destinations/portugal/": {
-    "hash": "c5fa958c82b8944e3c2ce638cd3d7e6a6dea7b757c8f7a9fa5f68a5e22400d18",
+    "hash": "6f4ec91e218e46b70eb9a83a2bc064bd5c5d06d0b4013aea7b471d14bba8cb39",
     "date": "2026-12-05"
   },
   "/destinations/austria/": {
@@ -592,7 +592,7 @@
     "date": "2026-12-05"
   },
   "/destinations/": {
-    "hash": "77f02e896e5fc3bd77a040ab6c5145e4bf1ff969c58e0eb8623745ed166742ef",
+    "hash": "0c7c2093bf9fc4d67cbed68dd5eb3d7d17d3f3c7afdcb8c76949bc5f3b3d7526",
     "date": "2026-12-05"
   },
   "/about/": {
@@ -600,7 +600,7 @@
     "date": "2026-11-23"
   },
   "/stories/": {
-    "hash": "a84d78d844195b8b3186552755e1c63f278e7df6da4014735d1138c99ffbca2e",
+    "hash": "1cfbdced2873124c9b690081029b51c7f7d8042873d0557c2053ed891b0959e2",
     "date": "2026-12-05"
   },
   "/news/": {
@@ -1048,8 +1048,8 @@
     "date": "2026-12-05"
   },
   "article:obras-do-fidalgo": {
-    "hash": "c4f4985bb7a62e4ba8f0b8de15d0d82dec4e12b3de8f13ad1da7105ed7d341d2",
-    "date": "2026-11-25"
+    "hash": "2f27e2e9377dd54bb348e0d1a036c7466aaee9f805c0182a54918679917b0310",
+    "date": "2026-12-05"
   },
   "article:paiva-arouca": {
     "hash": "48b52eab311af5b57911d265403e0b3b5eab6a59121fd44257d5ed4de307e1ed",
@@ -1228,7 +1228,7 @@
     "date": "2026-12-05"
   },
   "/series/odd-places/": {
-    "hash": "f2d2882e87cc822c9454cd5cab7254d24e6f6a8364a569e9c52f44b3dc27e700",
+    "hash": "489427bf1395def2fae8488fe0e4793eeae08e80b77a1016166bd3990628217a",
     "date": "2026-12-05"
   },
   "/series/roman-legacy/": {

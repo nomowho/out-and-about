@@ -4549,13 +4549,6 @@
       "height": 412
     }
   ],
-  "img/nazare/panel.jpg": [
-    {
-      "file": "ef1eb95acee10860.webp",
-      "width": 720,
-      "height": 960
-    }
-  ],
   "img/nazare/sign.jpg": [
     {
       "file": "2abe3fdfa5e1be55.webp",
@@ -4575,6 +4568,79 @@
       "file": "2dd63adbc30052cc.webp",
       "width": 720,
       "height": 406
+    }
+  ],
+  "img/obras-do-fidalgo.jpg": [
+    {
+      "file": "5a3397dc2d929b42.webp",
+      "width": 480,
+      "height": 600
+    },
+    {
+      "file": "478d9e7c8edf574b.webp",
+      "width": 720,
+      "height": 900
+    }
+  ],
+  "img/obras-do-fidalgo/behind.jpg": [
+    {
+      "file": "4d8cf458fe3db1fd.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/obras-do-fidalgo/carving.jpg": [
+    {
+      "file": "4c40d52604fb58d8.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/obras-do-fidalgo/corridor.jpg": [
+    {
+      "file": "f0eb3d5ab837db89.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/obras-do-fidalgo/cover.jpg": [
+    {
+      "file": "3f6df56050a3851c.webp",
+      "width": 720,
+      "height": 441
+    }
+  ],
+  "img/obras-do-fidalgo/front.jpg": [
+    {
+      "file": "2e6523f07f7f89f0.webp",
+      "width": 720,
+      "height": 439
+    }
+  ],
+  "img/obras-do-fidalgo/path.jpg": [
+    {
+      "file": "2c5dabe366c345bd.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/obras-do-fidalgo/vineyard.jpg": [
+    {
+      "file": "01e5e6e06173d550.webp",
+      "width": 720,
+      "height": 455
+    }
+  ],
+  "img/obras-do-fidalgo/walk.jpg": [
+    {
+      "file": "4360a2975a092aee.webp",
+      "width": 405,
+      "height": 720
+    },
+    {
+      "file": "87e52e799bb993c4.webp",
+      "width": 608,
+      "height": 1080
     }
   ],
   "img/oirase.jpg": [
@@ -8615,6 +8681,23 @@
       "file": "380166f719dca2b7.webp",
       "width": 1139,
       "height": 854
+    }
+  ],
+  "cover:img/obras-do-fidalgo/cover.jpg": [
+    {
+      "file": "68e8559743b3b7b5.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "81ad1cd25c4682d9.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "ad22bc366ddc2f72.webp",
+      "width": 1600,
+      "height": 1200
     }
   ],
   "cover:img/oslo-people/cover.jpg": [
