@@ -229,7 +229,7 @@ POST_DETAIL['lofoten-e10'] = {
     ],
     [
       "挪威公路管理局｜Hålogalandsvegen 設計指引（Lofast 通車）",
-      "https://www.vegvesen.no/globalassets/vegprosjekter/utbygging/halogalandsvegen/vedlegg/formingsveileder-halogalandsvegen-e10-rv83-rv85-liten.pdf",
+      "https://web.archive.org/web/20240901130942/https://www.vegvesen.no/globalassets/vegprosjekter/utbygging/halogalandsvegen/vedlegg/formingsveileder-halogalandsvegen-e10-rv83-rv85-liten.pdf",
       "查閱日期 2026-11-30"
     ]
   ]

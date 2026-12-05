@@ -6042,7 +6042,7 @@ A：可以，官網註明歡迎帶狗。
 # 植田正治寫真美術館：高松伸用清水模框住大山，鳥取攝影巨匠的「植田調」
 
 網址：https://nomowho.com/stories/ueda-shoji-museum/
-地點：植田正治寫真美術館，鳥取，日本　分類：ART　發佈：2024-10-06　更新：2026-11-26　作者：Nomo
+地點：植田正治寫真美術館，鳥取，日本　分類：ART　發佈：2024-10-06　更新：2026-12-06　作者：Nomo
 
 植田正治寫真美術館在鳥取縣伯耆町的大山山腳，1995 年開館，由建築師高松伸設計。清水模的高牆把有「伯耆富士」之稱的大山框成一幅畫，水池倒映著山影。館內收藏攝影家植田正治約 12,000 件作品，他在沙丘上讓人物像擺設一樣站位的獨特風格，被稱為「植田調」。
 
@@ -6101,7 +6101,7 @@ A：收藏植田正治約 12,000 件作品，展覽會輪流展出。
 
 ## 資料來源
 
-- 動區／數位時代｜植田正治回顧展登台（2020.1.18–3.1、約 140 件家屬珍藏作品）：https://www.shoppingdesign.com.tw/post/view/4871
+- 動區／數位時代｜植田正治回顧展登台（2020.1.18–3.1、約 140 件家屬珍藏作品）：https://web.archive.org/web/20211023024120/https://www.shoppingdesign.com.tw/post/view/4871
 - GLTJP｜Shoji Ueda Museum of Photography（1995 年開館、高松伸、約 12,000 件）：https://www.gltjp.com/en/directory/item/18617/
 - Japan Experience｜Shoji Ueda Museum of Photography（伯耆町、米子東南約 10 公里）：https://www.japan-experience.com/all-about-japan/tottori/museums-and-galleries/shoji-ueda-museum-of-photography
 - Japan Travel（日本國家旅遊局）｜Immerse Yourself in Photography in Rural Tottori（世界最大相機鏡頭）：https://www.japan.travel/en/experiences-in-japan/155/
@@ -6625,7 +6625,7 @@ A：保持距離、尊重肖像權，拍特寫前先詢問對方，不要把鏡�
 # 挪威自駕兩條海上公路：羅浮敦 E10 國王之路與大西洋之路
 
 網址：https://nomowho.com/stories/lofoten-e10/
-地點：國王之路與大西洋之路，Lofoten／西岸，挪威　分類：NATURE　發佈：2024-07-20　更新：2026-11-30　作者：Nomo
+地點：國王之路與大西洋之路，Lofoten／西岸，挪威　分類：NATURE　發佈：2024-07-20　更新：2026-12-06　作者：Nomo
 
 羅浮敦 E10 國王之路穿過北挪威的尖峰與漁村，大西洋之路則在挪威西岸，以跨越礁島的弧形橋聞名。這是兩個不同地區的自駕路段：前者往西通到 Å，後者位於 Kristiansund、Molde 一帶，不能當成同一段連續的羅浮敦行程。
 
@@ -6695,7 +6695,7 @@ A：E10 是主要幹道，但 Henningsvær 等村落需要轉進支線。
 - 挪威國家景觀公路｜Lofoten：https://www.nasjonaleturistveger.no/en/routes/lofoten/
 - 挪威國家景觀公路｜Atlanterhavsvegen：https://www.nasjonaleturistveger.no/en/routes/atlanterhavsvegen/
 - Store norske leksikon｜Kong Olavs vei：https://snl.no/Kong_Olavs_vei
-- 挪威公路管理局｜Hålogalandsvegen 設計指引（Lofast 通車）：https://www.vegvesen.no/globalassets/vegprosjekter/utbygging/halogalandsvegen/vedlegg/formingsveileder-halogalandsvegen-e10-rv83-rv85-liten.pdf
+- 挪威公路管理局｜Hålogalandsvegen 設計指引（Lofast 通車）：https://web.archive.org/web/20240901130942/https://www.vegvesen.no/globalassets/vegprosjekter/utbygging/halogalandsvegen/vedlegg/formingsveileder-halogalandsvegen-e10-rv83-rv85-liten.pdf
 
 
 ---

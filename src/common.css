@@ -108,7 +108,7 @@ footer{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
   .hero .arr{display:none}
   .track{gap:12px}
   .slide .cap{padding-top:12px}
-  .slide .cap h2{font-size:17px;line-height:1.5}
+  .slide .cap .ht{font-size:17px;line-height:1.5}
   .pager{margin-top:16px}
   .pick{margin-top:56px;padding:0 20px;gap:40px}
   .pick .band{margin:0 -20px;padding:32px 20px 36px}
@@ -872,3 +872,7 @@ html{overflow-x:clip;max-width:100%;overscroll-behavior-x:none}body{overflow-x:c
 img[src*="img/kaneja."]{object-position:50% 100%!important}
 /* 狄奧尼修斯之耳縮圖：直式裁切時保留右邊完整藍色頭像（Nomo 11-25） */
 img[src*="img/ear-of-dionysius."]{object-position:75% 50%!important}
+
+/* 2026-12-06 健檢：觸控區撐到 44px，外觀不變（選單鈕原本寬 20px、麵包屑高 20px） */
+#menuBtn{min-width:44px;min-height:44px}
+.crumb a{padding:12px 0;margin:-12px 0}

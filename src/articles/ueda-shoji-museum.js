@@ -56,7 +56,7 @@ POST_DETAIL['ueda-shoji-museum'] = {
     ['植田正治寫真美術館收藏多少作品？','收藏植田正治約 12,000 件作品，展覽會輪流展出。'],
   ],
   sources:[
-    ['動區／數位時代｜植田正治回顧展登台（2020.1.18–3.1、約 140 件家屬珍藏作品）','https://www.shoppingdesign.com.tw/post/view/4871','查閱日期 2026-11-26；展覽地點與「西五館」另見 Nomo 現場看板照片'],
+    ['動區／數位時代｜植田正治回顧展登台（2020.1.18–3.1、約 140 件家屬珍藏作品）','https://web.archive.org/web/20211023024120/https://www.shoppingdesign.com.tw/post/view/4871','查閱日期 2026-11-26；展覽地點與「西五館」另見 Nomo 現場看板照片'],
     ['GLTJP｜Shoji Ueda Museum of Photography（1995 年開館、高松伸、約 12,000 件）','https://www.gltjp.com/en/directory/item/18617/','查閱日期 2026-11-20'],
     ['Japan Experience｜Shoji Ueda Museum of Photography（伯耆町、米子東南約 10 公里）','https://www.japan-experience.com/all-about-japan/tottori/museums-and-galleries/shoji-ueda-museum-of-photography','查閱日期 2026-11-20'],
     ['Japan Travel（日本國家旅遊局）｜Immerse Yourself in Photography in Rural Tottori（世界最大相機鏡頭）','https://www.japan.travel/en/experiences-in-japan/155/','查閱日期 2026-11-20'],

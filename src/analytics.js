@@ -3,6 +3,12 @@
   'use strict';
   var tag = document.currentScript, id = tag && tag.dataset.measurement;
   if (!id || !/^G-[A-Z0-9]+$/.test(id) || location.hostname !== 'nomowho.com' || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  // Nomo 自己的瀏覽器：網址加 ?me=1 一次就永久不送 GA4（?me=0 取消）。2026-12-06 健檢：/stories/ 230 次瀏覽只有 5 人，自己的編輯流量汙染報表。
+  try {
+    var me = new URLSearchParams(location.search).get('me');
+    if (me === '0') localStorage.removeItem('oaa_no_track'); else if (me !== null) localStorage.setItem('oaa_no_track', '1');
+    if (localStorage.getItem('oaa_no_track') === '1') return;
+  } catch (_) {}
   // Editor previews must never inflate the public site's audience.
   if (new URL(location.origin + location.pathname + (location.search || '')).searchParams.has('preview')) return;
   window.dataLayer = window.dataLayer || [];

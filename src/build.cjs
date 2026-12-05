@@ -640,7 +640,7 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
       .map(f => `/${f.replace(/\.jpg$/, '.webp')} ${dims(f).w}w`).join(', ');
     if (webp) sources.push(`<source type="image/webp" srcset="${webp}" sizes="${heroSizes}">`);
     if (sources.length) photo = `<picture>${sources.join('')}${photo}</picture>`;
-    return `<a class="slide" href="${url.post(p.id)}" data-i="${i}"><figure>${i === 0 ? photo : photo.replace(' fetchpriority="high"', '').replace(/ (src|srcset)="/g, ' data-$1="')}${i ? `<noscript>${photo.replace(' fetchpriority="high"', ' loading="lazy"')}</noscript>` : ''}</figure><div class="cap"><div class="meta"><span class="cat">${p.cat}</span><time datetime="${iso(p.date)}">${p.date}</time></div><h2>${p.title}</h2></div></a>`;
+    return `<a class="slide" href="${url.post(p.id)}" data-i="${i}"><figure>${i === 0 ? photo : photo.replace(' fetchpriority="high"', '').replace(/ (src|srcset)="/g, ' data-$1="')}${i ? `<noscript>${photo.replace(' fetchpriority="high"', ' loading="lazy"')}</noscript>` : ''}</figure><div class="cap"><div class="meta"><span class="cat">${p.cat}</span><time datetime="${iso(p.date)}">${p.date}</time></div><p class="ht">${p.title}</p></div></a>`;
   }).join('');
   const main = `
 <h1 class="vh">我出去一下就回來｜Out and About：Nomo（nomowho）的旅行雜誌</h1>
@@ -852,9 +852,11 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
     const base = '/news/archive/', size = 20, totalPages = Math.ceil(newsAll.length / size);
     for (let number = 1; number <= totalPages; number++) {
       const list = newsAll.slice((number - 1) * size, number * size), u = pagedUrl(base, number);
-      const desc = '所有已刊登的世界旅遊新訊，依發布日期排列；報導內容以發布當時與原文為準。';
+      const desc = `所有已刊登的世界旅遊新訊，依發布日期排列${number > 1 ? `（第 ${number} 頁，共 ${totalPages} 頁）` : ''}；報導內容以發布當時與原文為準，每篇附原始媒體與原文連結。`;
       const main = `<section class="top jtop"><div class="box"><nav class="crumb" aria-label="位置"><a href="/">TOP</a>›<a href="/news/">NEWS</a>›<span>新聞存檔</span></nav><div class="label">NEWS ARCHIVE</div><h1>新聞存檔</h1><p>${desc}</p></div></section><section class="list box newslist"><div class="grid">${list.map((n, i) => newsCard(n, i === 0)).join('')}</div>${pagination(base, number, totalPages)}</section>`;
-      page({ file: u.slice(1) + 'index.html', title: `新聞存檔${number > 1 ? '｜第 ' + number + ' 頁' : ''}｜Out and About`, desc, canonical: u, image: ogImg(postsNew[0]), style: 'category', nav: 'NEWS', main });
+      page({ file: u.slice(1) + 'index.html', title: `新聞存檔${number > 1 ? '｜第 ' + number + ' 頁' : ''}｜Out and About`, desc, canonical: u, image: ogImg(postsNew[0]), style: 'category', nav: 'NEWS', main,
+        ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': abs(u), name: '新聞存檔' + (number > 1 ? '｜第 ' + number + ' 頁' : ''), description: desc, inLanguage: 'zh-Hant-TW', isPartOf: { '@id': abs('/#website') },
+          mainEntity: listLd('新聞存檔', list.map(n => ({ u: url.news(n.id), n: n.title }))) }, crumbLd([['Out and About', '/'], ['NEWS', '/news/'], ['新聞存檔', base]])] });
       sitemap.push({ loc: u, lastmod: iso(list[0].date), images: [] });
     }
   }
