@@ -28,7 +28,6 @@ POST_DETAIL['obras-do-fidalgo'] = {
     { t:'h', id:'why', text:'Obras do Fidalgo 沒有蓋完的原因' },
     { t:'p', text:'有趣的是，沒有人能給出確定的答案。有人說是錢燒完了，蓋到一半資金斷掉；也有人說是政治或家族的因素，讓工程不得不放棄。兩百多年來，它就這樣一直保持著「蓋到一半」的樣子。有人說它如果真的蓋完，可能會是全葡萄牙最大的宅邸之一。' },
     { t:'img', size:'wide', src:'img/obras-do-fidalgo/path.jpg', cap:'沿著土路走到門前，才知道這道牆有多大。' },
-    { t:'img', size:'tall', src:'img/obras-do-fidalgo/walk.jpg', cap:'天藍得很乾淨，把石頭上的雕飾襯得更清楚。' },
     { t:'h', id:'visit', text:'Obras do Fidalgo 的參觀' },
     { t:'p', text:'只能從路邊看。立面後方是私人土地，現場有立牌提醒不要擅自進入。我繞到立面的另一側看了一下，那一面很清幽、甚至有點陰森，加上警告牌，就很識相地快快離開了。' },
     { t:'img', size:'wide', src:'img/obras-do-fidalgo/behind.jpg', cap:'繞到背面，樹蔭和殘牆接手了這座房子。' },

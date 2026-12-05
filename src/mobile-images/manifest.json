@@ -1764,6 +1764,98 @@
       "height": 406
     }
   ],
+  "img/cortegaca.jpg": [
+    {
+      "file": "c71f9cb744ddaeb5.webp",
+      "width": 480,
+      "height": 600
+    },
+    {
+      "file": "8d4292ad04b88719.webp",
+      "width": 720,
+      "height": 900
+    }
+  ],
+  "img/cortegaca/chapel.jpg": [
+    {
+      "file": "21fc35416ce673b3.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/cortegaca/chapels.jpg": [
+    {
+      "file": "d99689bbc3a0df06.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/cortegaca/cover.jpg": [
+    {
+      "file": "2af3537244fc3dc0.webp",
+      "width": 432,
+      "height": 720
+    },
+    {
+      "file": "b3f3f721e56fcb6e.webp",
+      "width": 647,
+      "height": 1080
+    }
+  ],
+  "img/cortegaca/detail.jpg": [
+    {
+      "file": "4328aa7cb34f765d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/cortegaca/door.jpg": [
+    {
+      "file": "96df5995da2ca0f5.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/cortegaca/front.jpg": [
+    {
+      "file": "e4ef99ab3e3aeba1.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/cortegaca/side.jpg": [
+    {
+      "file": "bc4bd31fc4c148fe.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/cortegaca/stairs.jpg": [
+    {
+      "file": "d3dbc145b137a3c2.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "a100eef1cead4375.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/cortegaca/steps.jpg": [
+    {
+      "file": "d2194ad77915952d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/cortegaca/towers.jpg": [
+    {
+      "file": "b4e380e3c0daed08.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/dolomiti-winter/c02.jpg": [
     {
       "file": "3914688ce0c52de6.webp",
@@ -4629,18 +4721,6 @@
       "file": "01e5e6e06173d550.webp",
       "width": 720,
       "height": 455
-    }
-  ],
-  "img/obras-do-fidalgo/walk.jpg": [
-    {
-      "file": "c9edf0a4c7e1d220.webp",
-      "width": 540,
-      "height": 720
-    },
-    {
-      "file": "5703d87855073aa3.webp",
-      "width": 720,
-      "height": 960
     }
   ],
   "img/oirase.jpg": [
