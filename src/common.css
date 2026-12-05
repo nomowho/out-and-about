@@ -142,7 +142,7 @@ footer{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
   .ahead{padding:26px 20px 4px}
   .ahead .crumb{justify-content:flex-start;margin-bottom:14px}
   .ahead h1{font-size:25px;line-height:1.45;margin:12px 0 14px}
-  .ahead .dek{font-size:15.5px;line-height:1.9}
+  .ahead .dek{font-size:15.5px;line-height:1.9;letter-spacing:.01em}
   .by{flex-direction:column;gap:4px;margin-top:18px;padding-top:14px}
   .split{padding:0 20px;gap:22px}
   .split figure{margin:0 -20px;aspect-ratio:4/5}
@@ -313,7 +313,7 @@ p,dd,dt,li,figcaption,h1,h2,h3{text-wrap:pretty}
 .stories .bio{text-align:center;margin:4px auto 6px;max-width:300px;font-size:14px;line-height:1.75;color:#444}
 .stories .bio span[lang]{display:block;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:14px;line-height:1.55;color:#222;margin-bottom:6px}
 /* 內文左右對齊（Nomo 2026-11-18）：中文逐字撐開、英文長字可斷字；:where 讓特例（落款、置中段落）仍可覆寫 */
-:where(.body p,.body li,.qa dd,article > .dek,.split .dek){text-align:justify;text-justify:inter-character;hyphens:auto;-webkit-hyphens:auto}
+:where(.body p,.body li,.qa dd,article > .dek,.split .dek){text-align:left;text-justify:auto;hyphens:manual;-webkit-hyphens:manual}   /* 2026-12-06 Nomo：前言與正文一律靠左、不撐滿，字距固定 */
 /* 文章頁往下讀時收起分類列（site.js 加 .navoff），進度條留著 */
 .head .nav{max-height:64px;transition:max-height .3s ease,padding .3s ease,opacity .2s ease}
 .head.navoff .nav{max-height:0;padding-top:0;padding-bottom:0;opacity:0;overflow:hidden;pointer-events:none}
