@@ -1144,6 +1144,95 @@
       "height": 432
     }
   ],
+  "img/bom-jesus.jpg": [
+    {
+      "file": "0807d8f4defebcd6.webp",
+      "width": 480,
+      "height": 852
+    },
+    {
+      "file": "3d5e34f445c136c1.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/bom-jesus/aisle.jpg": [
+    {
+      "file": "530a91fe2f606590.webp",
+      "width": 720,
+      "height": 1208
+    }
+  ],
+  "img/bom-jesus/cover.jpg": [
+    {
+      "file": "8264ed2babb0c3c5.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/bom-jesus/detail.jpg": [
+    {
+      "file": "92f02e7e6171d257.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/bom-jesus/door.jpg": [
+    {
+      "file": "96d43429f56a48d7.webp",
+      "width": 720,
+      "height": 1138
+    }
+  ],
+  "img/bom-jesus/fountain.jpg": [
+    {
+      "file": "829bfe57d49bd5ed.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/bom-jesus/gate.jpg": [
+    {
+      "file": "44803945a72f6661.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/bom-jesus/guests.jpg": [
+    {
+      "file": "43aa40511c9c1ee7.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/bom-jesus/stairs.jpg": [
+    {
+      "file": "79b1ee1e69edbe2b.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/bom-jesus/statue.jpg": [
+    {
+      "file": "868d6116f3b20afe.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/bom-jesus/view.jpg": [
+    {
+      "file": "3011cbce151a8ec5.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/bom-jesus/wedding.jpg": [
+    {
+      "file": "0e2326670444351f.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
   "img/borghese.jpg": [
     {
       "file": "a38ad074fe79c635.webp",
@@ -5690,6 +5779,32 @@
   "img/salzburg/window.jpg": [
     {
       "file": "1a38ec3efc2afc25.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/santa-marta.jpg": [
+    {
+      "file": "ffd67f9e46abfe52.webp",
+      "width": 480,
+      "height": 852
+    },
+    {
+      "file": "f835dc7b1a6f1753.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/santa-marta/alley.jpg": [
+    {
+      "file": "f0e975a105a6598c.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/santa-marta/cover.jpg": [
+    {
+      "file": "7f429ce2a06dcd71.webp",
       "width": 720,
       "height": 1278
     }

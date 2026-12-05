@@ -85,6 +85,7 @@ const EN_NAMES = {
   'champalimaud': ['Champalimaud Centre for the Unknown', 'Lisbon', 'Portugal'],
   'livraria-lello': ['Livraria Lello', 'Porto', 'Portugal'],
   'bom-jesus': ['Bom Jesus do Monte', 'Braga', 'Portugal'],
+  'santa-marta': ['Capela de Santa Marta do Leão', 'Braga', 'Portugal'],
   'obras-do-fidalgo': ['Obras do Fidalgo', 'Marco de Canaveses', 'Portugal'],
   'paiva-arouca': ['Paiva Walkways & Arouca 516', 'Arouca', 'Portugal'],
   'cortegaca': ['Igreja de Santa Marinha de Cortegaça', 'Ovar', 'Portugal'],

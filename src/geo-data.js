@@ -66,7 +66,7 @@ const CITIES = [
   { id:'lisboa', zh:'里斯本', en:'Lisbon', region:'Portugal', lat:38.716, lng:-9.14, posts:['pasteis-de-belem','tram-28','maat','champalimaud'] },
   { id:'sintra', zh:'辛特拉', en:'Sintra', region:'Portugal', lat:38.797, lng:-9.39, posts:['monserrate','regaleira'] },
   { id:'porto', zh:'波多', en:'Porto', region:'Portugal', lat:41.147, lng:-8.611, posts:['livraria-lello'] },
-  { id:'braga', zh:'布拉加', en:'Braga', region:'Portugal', lat:41.554, lng:-8.377, posts:['bom-jesus'] },
+  { id:'braga', zh:'布拉加', en:'Braga', region:'Portugal', lat:41.554, lng:-8.377, posts:['bom-jesus','santa-marta'] },
   { id:'marco-de-canaveses', zh:'Marco de Canaveses', en:'Marco de Canaveses', region:'Portugal', lat:41.185, lng:-8.15, posts:['obras-do-fidalgo'] },
   { id:'arouca', zh:'阿羅卡', en:'Arouca', region:'Portugal', lat:40.929, lng:-8.247, posts:['paiva-arouca'] },
   { id:'ovar', zh:'奧瓦爾', en:'Ovar', region:'Portugal', lat:40.88, lng:-8.64, posts:['cortegaca'] },
