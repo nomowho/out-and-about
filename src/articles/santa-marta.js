@@ -1,4 +1,4 @@
-// Capela de Santa Marta do Leão｜Nomo 2026-12-05 提供 IG 文字與照片（DSC09430、DSC09431，EXIF 2022-10-07）
+// Capela de Santa Marta do Leão｜Nomo 2026-12-05 提供 IG 文字與照片（DSC09430 首圖、DSC09431 橫式、DSC09386 直式縮圖（12-05 Nomo 指定），EXIF 2022-10-07）
 // 查證（2026-12-05）：葡維基＋Montalvo 部落格：Falperra、Santa Maria Madalena 聖所內；1917 年（部落格稱「重建」）；Júlio d'Amorim Lima 出資；
 //   祭壇、講道台來自 1911 年拆除的 Convento dos Remédios；「do Leão」來自旁邊的獅子噴泉；7 月 29 日 romaria。行政區：維基列 Guimarães 的 Longos
 //   外觀比對 Wikimedia Commons「Capela de Santa Marta (4).JPG」吻合；勿與附近的 Santa Marta das Cortiças 混淆
