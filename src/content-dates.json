@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "081d4de9a516af891bbb67eaae0a0ca2ca119f9d2a055d5020cdcf69fc93a0ec",
-    "date": "2026-12-04"
+    "hash": "0fe22101b195fd1bda53e1b414e65ee7683cd770483a0e3f40fa0b46ed38499e",
+    "date": "2026-12-05"
   },
   "/stories/dolomiti-winter/": {
     "hash": "ded7c9dceb761f7aea24254989100e66b84d580cd61062bf77996f35780c85e1",
@@ -464,16 +464,16 @@
     "date": "2026-11-24"
   },
   "/news/rapa-nui/": {
-    "hash": "93c5a025f01cf49d3d79efe980ed09a5114d4d82ba05b8d330f1ec43674eeef9",
-    "date": "2026-12-03"
+    "hash": "313471a61b2cb00d4539b18e7efbced41edf259a1d862a38df3777ba499c3869",
+    "date": "2026-12-05"
   },
   "/news/chiricahua/": {
-    "hash": "63df77fde86270f25a7cf3d6616bdc27454c22b2c49daf9ef5f06e327172894a",
-    "date": "2026-12-04"
+    "hash": "8eced9f4d8f52e406a3f652eef2534a5fe225b489972a927de2ef07c2f72b88d",
+    "date": "2026-12-05"
   },
   "/news/beautiful-shops/": {
-    "hash": "01cafed6ca9e0025842b46ffe2a3d946f9da725feffa47301bf892f51284cfbc",
-    "date": "2026-12-04"
+    "hash": "6190cb24c13f0161c400c0562f801ab4137b98f9dd1a44a1f643dcd2a3a2285d",
+    "date": "2026-12-05"
   },
   "/category/architecture/": {
     "hash": "75b62a72e7089da5a888417e023b3b008fd7d9a397567034f32cbec41e30ccad",
@@ -604,12 +604,12 @@
     "date": "2026-12-03"
   },
   "/news/": {
-    "hash": "604b6a27a18163ba3a17ecc8c8443132dbd54911435f603c369f937448b03b40",
-    "date": "2026-12-04"
+    "hash": "97e8bd6e16b2136843bc5102883a5b7b4c39d71a8cbfe7df513bd1eb89d66ab2",
+    "date": "2026-12-05"
   },
   "/news/archive/": {
-    "hash": "c48e494e2657e84c41d1fd0e0a8f4201d5546e66af0e6374c5487f606188d0b6",
-    "date": "2026-12-04"
+    "hash": "a8c3495ee4f23fc3ec2cfade9f5cf1c89aef0b022be40485e189510b1dc7288b",
+    "date": "2026-12-05"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-04"
   },
   "/news/archive/page/2/": {
-    "hash": "6bb69ea5948bac47f24931caaf69af66f7f771ab98c6960e8bc1800464957be1",
-    "date": "2026-12-04"
+    "hash": "fd077b1c5ea5cee281ddd28bf27bb068154ad11710574bc808409a5cb80fc4c3",
+    "date": "2026-12-05"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1350,5 +1350,13 @@
   "/news/finnish-lapland-sled-dog-welfare-2026/": {
     "hash": "643932506243e58e1a7d4e388e0ba4c87452d04cec905a9e4ac576fa3c9fe192",
     "date": "2026-12-04"
+  },
+  "news:monza-themon-listening-bar-2026": {
+    "hash": "ff6d8e2dcea65472a5c0c895f07b8c3120002045b5b8349193ee1c3302e48682",
+    "date": "2026-12-03"
+  },
+  "/news/monza-themon-listening-bar-2026/": {
+    "hash": "640dac15cda23ab4c5deb1c3bfd901716d5af1d40fe6ae4535289962381d5416",
+    "date": "2026-12-05"
   }
 }
