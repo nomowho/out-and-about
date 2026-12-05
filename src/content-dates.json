@@ -344,7 +344,7 @@
     "date": "2026-12-01"
   },
   "/stories/paiva-arouca/": {
-    "hash": "5e06ff29d2b7838590f03c022c56b5eacdfac483ce319f525b08ad28205e4fdf",
+    "hash": "a5cb4de76985e4146e9678620a6cd5fabdf9f10e7e746734e3ed31abd378b068",
     "date": "2026-12-05"
   },
   "/stories/cortegaca/": {
@@ -352,7 +352,7 @@
     "date": "2026-12-05"
   },
   "/stories/nazare/": {
-    "hash": "2ff6bbc3ea1391e766490b03db5e523e59063ef8948e176672876df44e2c2431",
+    "hash": "fea6d76ca0df45083282483cf14472589011dba9fedf9c795fa49fd5b9d7db21",
     "date": "2026-12-05"
   },
   "/stories/tomar/": {
@@ -360,7 +360,7 @@
     "date": "2026-12-03"
   },
   "/stories/marvao/": {
-    "hash": "affd231eda87f901a021b1dd972115f1f1a55e8beea93e6f95048c5a8212169e",
+    "hash": "33967d046aae84771a13eb518a2a4a922b805e1d670f1e4943db88270072418e",
     "date": "2026-12-05"
   },
   "/stories/evora/": {
@@ -484,11 +484,11 @@
     "date": "2026-12-05"
   },
   "/category/history/": {
-    "hash": "7345b4c82411b2964e52e9b14942f4a8eaf934334fc015111237fe611407fce1",
+    "hash": "8389bda2632b2156b30bda6c34fcff58550d1b24c2de72380a50e0f3415a6c23",
     "date": "2026-12-05"
   },
   "/category/nature/": {
-    "hash": "4285748564f7c675b8739297b9ecaa42edec47f6c35f872f63e6c1390e23c155",
+    "hash": "6a78abaa7cdc641e1eba29b1cf8b63c5e49a913e83c36c23cef7bdadbe029981",
     "date": "2026-12-05"
   },
   "/category/food/": {
@@ -496,7 +496,7 @@
     "date": "2026-12-05"
   },
   "/category/guide/": {
-    "hash": "9737afd0be995447ff4af43e6f0d8a452e225afba6559902d49e46b03b0e18fc",
+    "hash": "31e587332b46924fbe97346ba3220cf05abfd12732681b10ccff040b825e5a9e",
     "date": "2026-12-05"
   },
   "/series/japan/": {
@@ -508,7 +508,7 @@
     "date": "2026-12-05"
   },
   "/series/portugal/": {
-    "hash": "5515c055a351ea166bcf125b3be081895b332dbc30c7b6f07f99039977651902",
+    "hash": "ac27e0b2df0cf725ac9b672976f7823680600faa90ba14ef8786b0f61a898217",
     "date": "2026-12-05"
   },
   "/series/norway/": {
@@ -552,7 +552,7 @@
     "date": "2026-12-05"
   },
   "/destinations/portugal/": {
-    "hash": "386f3519521ea96b72e86de946c3bd42ddc01771c9efdc21b992758d5eed0835",
+    "hash": "c5fa958c82b8944e3c2ce638cd3d7e6a6dea7b757c8f7a9fa5f68a5e22400d18",
     "date": "2026-12-05"
   },
   "/destinations/austria/": {
@@ -592,7 +592,7 @@
     "date": "2026-12-05"
   },
   "/destinations/": {
-    "hash": "9176da65fd0b371fd0dd0b3ab833c8f711cbff014a651e966ea6d8b90eb56941",
+    "hash": "77f02e896e5fc3bd77a040ab6c5145e4bf1ff969c58e0eb8623745ed166742ef",
     "date": "2026-12-05"
   },
   "/about/": {
@@ -600,7 +600,7 @@
     "date": "2026-11-23"
   },
   "/stories/": {
-    "hash": "594f1e8ebb133a3275fc6f73416e75b9061e066ac9160e2ba3b8219bff76380f",
+    "hash": "a84d78d844195b8b3186552755e1c63f278e7df6da4014735d1138c99ffbca2e",
     "date": "2026-12-05"
   },
   "/news/": {
@@ -1060,8 +1060,8 @@
     "date": "2026-11-25"
   },
   "article:nazare": {
-    "hash": "7499cbccd67aa6ad9c6b415e0066c53aece5e6128179cef52776402ebad607da",
-    "date": "2026-11-25"
+    "hash": "92fdb463b019705e3edca086cf4a1750a159dd2239604755b70dbbe2d1664871",
+    "date": "2026-12-05"
   },
   "article:tomar": {
     "hash": "191c2ace58c8480feac270d6605dd40ffd44d297e3c565c38541b3f112c087d0",

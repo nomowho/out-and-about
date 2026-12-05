@@ -4453,6 +4453,130 @@
       "height": 1279
     }
   ],
+  "img/nazare.jpg": [
+    {
+      "file": "0cd8885acc709a54.webp",
+      "width": 480,
+      "height": 602
+    },
+    {
+      "file": "c1fcb9dfddfef736.webp",
+      "width": 682,
+      "height": 854
+    }
+  ],
+  "img/nazare/arch-v.jpg": [
+    {
+      "file": "710c6872056946dd.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/nazare/arch.jpg": [
+    {
+      "file": "3784a64c84089f75.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nazare/birds.jpg": [
+    {
+      "file": "f2c70711a3efd47d.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nazare/boards.jpg": [
+    {
+      "file": "01ef94a4d3459a84.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nazare/cliff.jpg": [
+    {
+      "file": "63bb97effb5728d4.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nazare/diagram.jpg": [
+    {
+      "file": "f03b8edaaababfb6.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nazare/fort-door.jpg": [
+    {
+      "file": "2ffd30b0a7a91a29.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/nazare/fort.jpg": [
+    {
+      "file": "013caf2de3176452.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nazare/giant.jpg": [
+    {
+      "file": "cda48e8bc5a1ba5c.webp",
+      "width": 720,
+      "height": 480
+    }
+  ],
+  "img/nazare/lighthouse-v.jpg": [
+    {
+      "file": "81c2a6c331691ce6.webp",
+      "width": 720,
+      "height": 1278
+    }
+  ],
+  "img/nazare/lighthouse.jpg": [
+    {
+      "file": "ea491b5f24d03b14.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nazare/north-beach.jpg": [
+    {
+      "file": "f1cccdd39fcbba85.webp",
+      "width": 720,
+      "height": 412
+    }
+  ],
+  "img/nazare/panel.jpg": [
+    {
+      "file": "ef1eb95acee10860.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nazare/sign.jpg": [
+    {
+      "file": "2abe3fdfa5e1be55.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nazare/town.jpg": [
+    {
+      "file": "343b7f57592c55b2.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/nazare/veado.jpg": [
+    {
+      "file": "2dd63adbc30052cc.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
   "img/oirase.jpg": [
     {
       "file": "73d92812e0f42241.webp",
@@ -8479,6 +8603,18 @@
       "file": "44768e758ced8523.webp",
       "width": 1600,
       "height": 1200
+    }
+  ],
+  "cover:img/nazare/giant.jpg": [
+    {
+      "file": "a20a52e0df9fc0de.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "380166f719dca2b7.webp",
+      "width": 1139,
+      "height": 854
     }
   ],
   "cover:img/oslo-people/cover.jpg": [
