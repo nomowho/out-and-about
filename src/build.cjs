@@ -324,7 +324,7 @@ function block(b) {
   }
   if (b.t === 'pair') {
     const caps = (b.cap || '').split(/右：/);
-    const alts = caps.length === 2 ? [caps[0].replace(/^左：/, '').replace(/[。\s]+$/, ''), caps[1].replace(/[。\s]+$/, '')] : [b.cap || '', b.cap || ''];
+    const alts = Array.isArray(b.alts) ? b.alts : caps.length === 2 ?   /* 12-06：alts 只給 alt、不顯示圖說（托馬爾） */ [caps[0].replace(/^左：/, '').replace(/[。\s]+$/, ''), caps[1].replace(/[。\s]+$/, '')] : [b.cap || '', b.cap || ''];
     // imgs 裡的某一格可以是陣列：那一格改成上下兩張疊放
     const cell = (s, i) => Array.isArray(s)
       ? `<div class="stack">${s.map(x => img(x, alts[i], { sizes: '(max-width:700px) 50vw, 490px' })).join('')}</div>`

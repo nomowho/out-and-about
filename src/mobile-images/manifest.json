@@ -7305,6 +7305,231 @@
       "height": 1552
     }
   ],
+  "img/tomar.jpg": [
+    {
+      "file": "3cc8ed8ad8a6d8a4.webp",
+      "width": 480,
+      "height": 600
+    },
+    {
+      "file": "72f8abb2b5fc7a65.webp",
+      "width": 720,
+      "height": 900
+    }
+  ],
+  "img/tomar/ceiling.jpg": [
+    {
+      "file": "859f3517166e6ba7.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/cemetery.jpg": [
+    {
+      "file": "50caa9ea6d976ac4.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/charola.jpg": [
+    {
+      "file": "792a165dba4a174f.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "ae60c6485caaeb5f.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/christ.jpg": [
+    {
+      "file": "3181daeb2dbc2138.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/cloister.jpg": [
+    {
+      "file": "cb325574ad0f397d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/corridor.jpg": [
+    {
+      "file": "4abb047db1c8f90e.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "6e7c99323dc5c645.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/courtyard.jpg": [
+    {
+      "file": "3add62ce641f111b.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/cover.jpg": [
+    {
+      "file": "5873806e5857a554.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/dormitory.jpg": [
+    {
+      "file": "c13ac7a3d96b24f3.webp",
+      "width": 720,
+      "height": 451
+    }
+  ],
+  "img/tomar/exterior.jpg": [
+    {
+      "file": "8416f875b8276c1d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/fountain.jpg": [
+    {
+      "file": "35fb52c51c85afe9.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "357d5a238140a48a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/gallery.jpg": [
+    {
+      "file": "f520ac7b4fb84688.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/hall.jpg": [
+    {
+      "file": "4ce7c31f4eaf5fce.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "67e530bc5484d1cc.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/octagon.jpg": [
+    {
+      "file": "df42c053faba02d1.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/refectory-v.jpg": [
+    {
+      "file": "e111dbde5c92722f.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "0b5372c9246d5411.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/refectory.jpg": [
+    {
+      "file": "ef782abd853ee092.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/room.jpg": [
+    {
+      "file": "83f325171ffe2c70.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/rotunda.jpg": [
+    {
+      "file": "122263e1e7558e6c.webp",
+      "width": 720,
+      "height": 440
+    }
+  ],
+  "img/tomar/ruins.jpg": [
+    {
+      "file": "98fa39e9f7cc4056.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/tomar/stair.jpg": [
+    {
+      "file": "f44f0428fd09f71c.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "36c4dfb24b18da14.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/tiles.jpg": [
+    {
+      "file": "05506b19c61e49c4.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "484b72f72497cc1f.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/tomb.jpg": [
+    {
+      "file": "89b24d3f81cadc3e.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "edf5b8591ed7ed4d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/vault.jpg": [
+    {
+      "file": "f22642f6c625df80.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "507c50784a3be860.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/tomar/vaults.jpg": [
+    {
+      "file": "46a92e8764edc482.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/tottori-dunes.jpg": [
     {
       "file": "e41da17cb060c6e5.webp",
@@ -8999,6 +9224,23 @@
     },
     {
       "file": "42cffe3d79c10aa9.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/tomar/cover.jpg": [
+    {
+      "file": "85e7eaa182d7095d.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "54d0acb6091eec89.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "fb289fc53d7f8544.webp",
       "width": 1600,
       "height": 1200
     }
