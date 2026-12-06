@@ -4980,6 +4980,167 @@
       "height": 960
     }
   ],
+  "img/paiva-arouca.jpg": [
+    {
+      "file": "8930d6222efa85ea.webp",
+      "width": 480,
+      "height": 600
+    },
+    {
+      "file": "d82d715c89ac0d06.webp",
+      "width": 720,
+      "height": 900
+    }
+  ],
+  "img/paiva-arouca/below.jpg": [
+    {
+      "file": "87a1f26d7748aac7.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/paiva-arouca/booth.jpg": [
+    {
+      "file": "402828f582152387.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/paiva-arouca/canyon.jpg": [
+    {
+      "file": "94390e85d6effc0d.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "ad4774b37af9f277.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/paiva-arouca/cardh.jpg": [
+    {
+      "file": "3b1791c140d2ea8d.webp",
+      "width": 720,
+      "height": 460
+    }
+  ],
+  "img/paiva-arouca/cover.jpg": [
+    {
+      "file": "c62738918c672843.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/paiva-arouca/deck.jpg": [
+    {
+      "file": "bf472d686a127e31.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/paiva-arouca/far.jpg": [
+    {
+      "file": "ed2f7c6abfde910b.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/paiva-arouca/forest.jpg": [
+    {
+      "file": "af31d004961b03a4.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "0660da8c7b3f49bc.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/paiva-arouca/lunch.jpg": [
+    {
+      "file": "98f56f30557ce50d.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "867ac67d4212f6ef.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/paiva-arouca/oak.jpg": [
+    {
+      "file": "261e3de4cff793b4.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/paiva-arouca/pool.jpg": [
+    {
+      "file": "d143e69e55751f9e.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/paiva-arouca/pylon.jpg": [
+    {
+      "file": "f081124943c6fc72.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "9f31eb997af45e72.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/paiva-arouca/span.jpg": [
+    {
+      "file": "416d453d81777220.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/paiva-arouca/steps.jpg": [
+    {
+      "file": "7a25a970f44fe31e.webp",
+      "width": 720,
+      "height": 460
+    }
+  ],
+  "img/paiva-arouca/switchback.jpg": [
+    {
+      "file": "e6b199c9711c21a9.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/paiva-arouca/under.jpg": [
+    {
+      "file": "7d6652075e40f08a.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "208ae5d84197f1cd.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/paiva-arouca/zigzag.jpg": [
+    {
+      "file": "1b35916040b4278d.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "a18b282a600259d0.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/pasteis-de-belem.jpg": [
     {
       "file": "b6b3cf1c1c1a34c3.webp",
@@ -9018,6 +9179,23 @@
     },
     {
       "file": "eb617508c41d905f.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/paiva-arouca/cover.jpg": [
+    {
+      "file": "983dd5c0821f74d7.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "be8ed4a05f370b8d.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "60d53290ced2de62.webp",
       "width": 1600,
       "height": 1200
     }
