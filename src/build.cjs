@@ -344,7 +344,7 @@ function placeLd(p, d) {
   if (pl.geo) o.geo = { '@type': 'GeoCoordinates', latitude: pl.geo[0], longitude: pl.geo[1] };
   return o;
 }
-const authorBox = hasSrc => `<aside class="author" aria-label="關於作者"><b>文・攝影｜Nomo</b><p>旅遊內容創作者，經營 Instagram @nomowho「我出去一下就回來」。文章由親自走訪的紀錄改寫${hasSrc ? '，年代、數字與開放資訊的出處列在上方「資料來源」' : ''}。</p><a href="/about/">關於 Out and About ›</a></aside>`;
+const authorBox = hasSrc => `<aside class="author" aria-label="關於作者"><b>文・攝影｜Nomo</b><p>旅遊內容創作者，經營 Instagram @nomowho「我出去一下就回來」</p><a href="/about/">關於 Out and About ›</a></aside>`;
 const modOf = (p, d) => {
   const key = 'article:' + p.id;
   const fallback = d.updated || (iso(p.date) > WEB_LAUNCH ? iso(p.date) : WEB_LAUNCH);

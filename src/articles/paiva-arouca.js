@@ -1,6 +1,6 @@
 // 帕伊瓦步道與 Arouca 516｜由 IG 貼文 CsgFNuUPOLh（2023-05-21，146 讚）改寫；無圖卡文字
 // 查證（2026-11-20）：Arouca 516 長 516 公尺、懸在帕伊瓦河上方約 175 公尺，2021 年春天開放，當時各媒體稱超越瑞士 494 公尺的 Charles Kuonen 吊橋、成為世界最長行人吊橋（Wikipedia、Dezeen、NPR、516arouca.pt）
-// 查證（2026-12-06，Nomo 要求擴寫並放 17 張照片）：
+// 查證（2026-12-06，Nomo 要求擴寫並放 18 張照片）：
 //   ・官方 FAQ（passadicosdopaiva.pt/Info/en/faqs.html）：步道全長 8,700 公尺、線性路線、兩個入口 Areinho 與 Espiunca、中段 Vau 為休憩區；順流約 2.5 小時、逆流約兩倍；
 //     難度「高」；必須事先預約；有每日入場上限；火災、惡劣天氣等會關閉；Areinho 有河灘。官方沒給階梯總數。
 //   ・516 Arouca 官網（516arouca.pt/en/、/about/、/faqs/）：橋長 516 公尺、寬 1.20 公尺、離河面 175 公尺、橋塔約 35 公尺、127 片金屬格柵板；
@@ -16,7 +16,7 @@
 //     正文改寫成「我去的時候已是世界第二」。尼泊爾 Baglung Parbat（Time 稱 567 公尺）等前任紀錄歸屬有爭議，正文不寫。
 // 造訪時間：2022-10-06（照片 EXIF），同一趟葡萄牙蜜月旅行 → 10 月
 // 2026-12-06 Nomo 指定：主圖 DSC08875；直式縮圖 IMG_8876（img/paiva-arouca.jpg 裁 4:5，cardV）；橫式縮圖 DSC09007（cardh.jpg）
-// 照片（output/photos/_待補照片/05_葡萄牙/paiva-arouca_帕伊瓦步道與 Arouca 516，17 張）；不放圖說，只寫 alt；沒用：DSC09001（與 09004 同景）、DSC09038（解析度小）、DSC09074（近景有路人）、羊皮紙地圖插圖 png
+// 照片（output/photos/_待補照片/05_葡萄牙/paiva-arouca_帕伊瓦步道與 Arouca 516，18 張）；不放圖說，只寫 alt；沒用：DSC09001（與 09004 同景）、DSC09038（解析度小）、DSC09074（近景有路人）、羊皮紙地圖插圖 png
 //   ⚠️ 照片辨識：booth（DSC08820）是售票／入口小屋，招牌寫 Passadiços do Paiva，不確定是哪一端入口，正文沒指認；pool（DSC09078）、lunch（IMG_8903）拍攝地點不確定，正文不指認是 Vau 或哪家店
 POST_DETAIL['paiva-arouca'] = {
   seoTitle:'葡萄牙 Arouca：8.7 公里帕伊瓦木棧道，加一座懸在 175 公尺高空的 516 吊橋',
@@ -49,6 +49,7 @@ POST_DETAIL['paiva-arouca'] = {
     { t:'img', size:'wide', src:'img/paiva-arouca/oak.jpg', alt:'步道旁一棵斜伸向河谷的老橡樹，下方是石頭間流過的帕伊瓦河' },
     { t:'p', text:'官方把帕伊瓦河形容為歐洲最野性的河流之一，河道裡滿是被水磨圓的大石塊，有些地方水流很急，有些地方積成安靜的水潭。路線上有幾處可以下到河邊，夏天有人在這裡游泳，走到一半的 Vau 有廁所和休憩區，Areinho 那一端也有一處河灘，適合野餐。' },
     { t:'img', size:'wide', src:'img/paiva-arouca/pool.jpg', alt:'樹蔭下的河邊小灘，水面平靜，幾個人在岸邊休息' },
+    { t:'img', size:'wide', src:'img/paiva-arouca/swim.jpg', alt:'樹蔭下的帕伊瓦河水潭，水面映著樹影，岸邊有人準備下水' },
     { t:'p', text:'走累了就找個地方坐下來吃東西。這天的午餐是烤熱狗三明治和芝士漢堡，旁邊擺著三瓶醬料，吃飽了才有力氣繼續爬階梯。' },
     { t:'img', size:'tall', src:'img/paiva-arouca/lunch.jpg', alt:'桌上的烤熱狗三明治和芝士漢堡，旁邊是三瓶番茄醬、芥末與美乃滋' },
 

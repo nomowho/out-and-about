@@ -1423,6 +1423,13 @@
       "height": 406
     }
   ],
+  "img/byrne-portugal/aerial.jpg": [
+    {
+      "file": "da68979846a4e4d7.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/byrne-portugal/cover.jpg": [
     {
       "file": "8066c33ff7c59e8d.webp",
@@ -3899,6 +3906,205 @@
       "height": 405
     }
   ],
+  "img/marvao.jpg": [
+    {
+      "file": "5fb48dffe120e621.webp",
+      "width": 480,
+      "height": 600
+    },
+    {
+      "file": "c51bad322c55d1ec.webp",
+      "width": 720,
+      "height": 900
+    }
+  ],
+  "img/marvao/aerial.jpg": [
+    {
+      "file": "158d650e7b195149.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/marvao/alley-v.jpg": [
+    {
+      "file": "fc9ea303b3b969af.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "7b6d9f221f2f9110.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/marvao/arch.jpg": [
+    {
+      "file": "2460eae2e925d5de.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/marvao/balcony.jpg": [
+    {
+      "file": "9135ebfa51da1cf8.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "48fb00f8d3b97d26.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/marvao/bread.jpg": [
+    {
+      "file": "c1620426ead3a22b.webp",
+      "width": 720,
+      "height": 435
+    }
+  ],
+  "img/marvao/cat.jpg": [
+    {
+      "file": "e5ba9f7868d06db2.webp",
+      "width": 720,
+      "height": 427
+    }
+  ],
+  "img/marvao/cover.jpg": [
+    {
+      "file": "f3de09e74e0ad440.webp",
+      "width": 720,
+      "height": 469
+    }
+  ],
+  "img/marvao/dawn.jpg": [
+    {
+      "file": "365d6c6c5a2156e0.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/marvao/dinner.jpg": [
+    {
+      "file": "47d79ccaafef440f.webp",
+      "width": 720,
+      "height": 531
+    }
+  ],
+  "img/marvao/gate.jpg": [
+    {
+      "file": "6728816bc87e0368.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/marvao/house.jpg": [
+    {
+      "file": "ae79498aad68c215.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/marvao/keep.jpg": [
+    {
+      "file": "602f7f664aef61fd.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/marvao/lane-v.jpg": [
+    {
+      "file": "bfc18086f48b2394.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "fd76286ce5b5e96a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/marvao/passage.jpg": [
+    {
+      "file": "cc8ca9c6a63bd3bf.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "ab0972cbc12f90f7.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/marvao/soup1.jpg": [
+    {
+      "file": "824edcf6bd20ebab.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "4273412d83936c0b.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/marvao/soup2.jpg": [
+    {
+      "file": "286055692b68f202.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "5547eb0ab0a7fd26.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/marvao/street.jpg": [
+    {
+      "file": "5e786630380c1c8c.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/marvao/sunrise.jpg": [
+    {
+      "file": "5ff4461a41de736f.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "155c3706226bbcec.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/marvao/terrace.jpg": [
+    {
+      "file": "7d026e4d6af41920.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/marvao/walls.jpg": [
+    {
+      "file": "98e178e43729b5fe.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/marvao/window.jpg": [
+    {
+      "file": "c9f02646a45cfba8.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "1df09c985ee14e34.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/matera.jpg": [
     {
       "file": "7cdad45da8cc2178.webp",
@@ -5108,6 +5314,13 @@
       "file": "7a25a970f44fe31e.webp",
       "width": 720,
       "height": 460
+    }
+  ],
+  "img/paiva-arouca/swim.jpg": [
+    {
+      "file": "c0a2b389c747d3ba.webp",
+      "width": 720,
+      "height": 405
     }
   ],
   "img/paiva-arouca/switchback.jpg": [
