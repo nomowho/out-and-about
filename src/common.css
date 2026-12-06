@@ -314,6 +314,7 @@ p,dd,dt,li,figcaption,h1,h2,h3{text-wrap:pretty}
 .stories .bio span[lang]{display:block;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:14px;line-height:1.55;color:#222;margin-bottom:6px}
 /* 內文左右對齊（Nomo 2026-11-18）：中文逐字撐開、英文長字可斷字；:where 讓特例（落款、置中段落）仍可覆寫 */
 html :is(.body p,.body li,.qa dd,.ahead .dek,.split .dek){text-align:justify;text-justify:inter-character;hyphens:manual;-webkit-hyphens:manual}   /* 2026-12-06 Nomo 改回：前言與正文左右對齊撐滿，桌機字級大一級 */
+html .body p.signoff,html .body blockquote p{text-align:center}
 @media(min-width:701px){html .body>p,html .body li{font-size:17.5px}html .ahead .dek,html .split .dek{font-size:17px}html .qa dd{font-size:16.5px}}
 /* 文章頁往下讀時收起分類列（site.js 加 .navoff），進度條留著 */
 .head .nav{max-height:64px;transition:max-height .3s ease,padding .3s ease,opacity .2s ease}
