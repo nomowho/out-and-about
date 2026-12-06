@@ -24,6 +24,7 @@ POST_DETAIL['marvao'] = {
   cover:'img/marvao/cover.jpg',
   cardH:'img/marvao/cover.jpg',
   cardV:true,
+  coverPos:'50% 60%',  // 首圖上移 10%（Nomo 12-06）
   place:{
     alt:['Marvão','Castelo de Marvão','Marvão Castle','馬爾旺','馬爾翁'],
     url:'https://www.visitportugal.com/en/node/135349',
