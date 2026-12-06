@@ -4589,7 +4589,7 @@
     {
       "file": "63bb97effb5728d4.webp",
       "width": 720,
-      "height": 406
+      "height": 405
     }
   ],
   "img/nazare/diagram.jpg": [
@@ -9101,6 +9101,18 @@
       "file": "75046f573616c6b3.webp",
       "width": 1600,
       "height": 1200
+    }
+  ],
+  "cover:img/marvao/cover.jpg": [
+    {
+      "file": "6f09efcc6e793647.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "778ea547555448d8.webp",
+      "width": 1200,
+      "height": 900
     }
   ],
   "cover:img/matera/cover.jpg": [
