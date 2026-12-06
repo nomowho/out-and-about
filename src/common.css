@@ -639,7 +639,7 @@ a.morebtn{display:flex;flex-direction:column;align-items:center;text-decoration:
   #all .ini{display:block;grid-area:i;font-family:'Bodoni Moda',Georgia,serif;font-style:italic;font-weight:700;font-size:44px;line-height:1;color:#fff;-webkit-text-stroke:1px #111;padding:0 10px 0 2px;margin:0}
   #all>.card .cat{grid-area:c;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;font-size:14px;letter-spacing:.02em;color:#111;align-self:start;padding-top:4px;margin:0}
   #all>.card :is(h2,h3){grid-area:h;font-size:16px;line-height:1.6;font-weight:700;margin:10px 0 0}
-  #all>.card.big{grid-template-columns:auto 1fr;grid-template-rows:auto auto 1fr;grid-template-areas:"f f" "i c" "i h";margin-bottom:40px}
+  #all>.card.big{grid-template-columns:auto 1fr;grid-template-rows:auto auto 1fr;grid-template-areas:"f f" "i c" "h h";margin-bottom:40px}
   #all>.card.big figure{width:100vw;margin:0 0 22px calc(50% - 50vw);aspect-ratio:4/5!important}
   #all>.card.big .ini{font-size:84px;padding:0 18px 0 6px}
   #all>.card.big .cat{font-size:16px;padding-top:6px}
@@ -693,7 +693,7 @@ a.morebtn{display:flex;flex-direction:column;align-items:center;text-decoration:
    左下斜體空心大首字＋斜體分類名，標題縮排對齊分類名；日期、地點不顯示（手機版維持原樣） */
 @media(min-width:701px){
   #all{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 32px;grid-auto-flow:row}
-  #all>.card,#all>.card.land,#all>.card.port{grid-column:auto;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto 1fr;grid-template-areas:"f f" "i c" "i h";align-content:start;margin:0}
+  #all>.card,#all>.card.land,#all>.card.port{grid-column:auto;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto 1fr;grid-template-areas:"f f" "i c" "h h";align-content:start;margin:0}
   #all>.card figure,#all>.card.land figure,#all>.card.port figure{grid-area:f;aspect-ratio:4/5;margin:0 0 22px;overflow:hidden}
   #all>.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
   #all>.card:hover figure img{transform:scale(1.03)}
