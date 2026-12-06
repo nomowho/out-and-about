@@ -344,7 +344,7 @@ function placeLd(p, d) {
   if (pl.geo) o.geo = { '@type': 'GeoCoordinates', latitude: pl.geo[0], longitude: pl.geo[1] };
   return o;
 }
-const authorBox = hasSrc => `<aside class="author" aria-label="關於作者"><b>文・攝影｜Nomo</b><p>旅遊內容創作者，經營 Instagram @nomowho「我出去一下就回來」</p><a href="/about/">關於 Out and About ›</a></aside>`;
+const authorBox = hasSrc => `<aside class="author" aria-label="關於作者"><b>文・攝影｜Nomo</b><p>旅遊內容創作者，經營 Instagram <a href="https://www.instagram.com/nomowho/" rel="me noopener" target="_blank">@nomowho</a>「我出去一下就回來」</p><a href="/about/">關於 Out and About ›</a></aside>`;
 const modOf = (p, d) => {
   const key = 'article:' + p.id;
   const fallback = d.updated || (iso(p.date) > WEB_LAUNCH ? iso(p.date) : WEB_LAUNCH);
@@ -444,7 +444,7 @@ newsAll.forEach(n => {
         ${n.faq && n.faq.length ? `<section class="qa" aria-labelledby="qa-h"><h2 id="qa-h"><span class="en">Q&amp;A</span><span>常見問題</span></h2><dl>${n.faq.map(([q, a]) => `<dt>${q}</dt><dd>${a}</dd>`).join('')}</dl></section>` : ''}
         ${n.also ? `<div class="also"><b>ALSO</b>${n.also}</div>` : ''}
         <div class="source">
-          新聞內容由 Nomo 依下列報導編譯，旅行安排另參考上列資料，票務與營運依各單位最新公告。Nomo 是旅遊內容創作者，經營 Instagram @nomowho「我出去一下就回來」。<br>
+          新聞內容由 Nomo 依下列報導編譯，旅行安排另參考上列資料，票務與營運依各單位最新公告。Nomo 是旅遊內容創作者，經營 Instagram <a href="https://www.instagram.com/nomowho/" rel="me noopener" target="_blank">@nomowho</a>「我出去一下就回來」。<br>
           原文：<b>${n.src}</b>〈${n.srcTitle}〉${n.srcAuthor ? `，${n.srcAuthor}` : ''}，${n.date}　<a href="${n.url}" target="_blank" rel="noopener nofollow">原文出處</a>
         </div>
       </div>
