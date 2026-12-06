@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "ce6649881d8499c25e9c927009b9c7d6c72f1c03b7212970387ae3f89a84abba",
-    "date": "2026-12-05"
+    "hash": "c503f2309502a83c32644578e9046ed05c6fff87435910da6720969f92f0d388",
+    "date": "2026-12-06"
   },
   "/stories/dolomiti-winter/": {
     "hash": "ded7c9dceb761f7aea24254989100e66b84d580cd61062bf77996f35780c85e1",
@@ -464,16 +464,16 @@
     "date": "2026-12-06"
   },
   "/news/rapa-nui/": {
-    "hash": "313471a61b2cb00d4539b18e7efbced41edf259a1d862a38df3777ba499c3869",
-    "date": "2026-12-05"
+    "hash": "4a245bf59b99ec7669240a63bfcc6ec20b172d0eede6242cbdd7b33aea43f5d1",
+    "date": "2026-12-06"
   },
   "/news/chiricahua/": {
-    "hash": "8eced9f4d8f52e406a3f652eef2534a5fe225b489972a927de2ef07c2f72b88d",
-    "date": "2026-12-05"
+    "hash": "e1d4e2dc77a63e869109a14444863871f1aaa7c28a20c960681ef8d0bf5feccc",
+    "date": "2026-12-06"
   },
   "/news/beautiful-shops/": {
-    "hash": "6190cb24c13f0161c400c0562f801ab4137b98f9dd1a44a1f643dcd2a3a2285d",
-    "date": "2026-12-05"
+    "hash": "afc968fb6d2cc2a68991b02a21412c5de0bc269d8c8b12e5ae9f82c879ad9c5d",
+    "date": "2026-12-06"
   },
   "/category/architecture/": {
     "hash": "7f44096e9e932b8b11c2b1e4009c01555d56f42075f13a28fd76abb8c5310acb",
@@ -604,11 +604,11 @@
     "date": "2026-12-06"
   },
   "/news/": {
-    "hash": "97e8bd6e16b2136843bc5102883a5b7b4c39d71a8cbfe7df513bd1eb89d66ab2",
-    "date": "2026-12-05"
+    "hash": "97aee7ce092afe57020fa36d44717d4dd65e3e89e0ff88ebb3451ac64059e6cc",
+    "date": "2026-12-06"
   },
   "/news/archive/": {
-    "hash": "eac0b26dfeafaf35e20a4a65eca0823ca66fde644ffe92243bce4cb8de2bf1c5",
+    "hash": "2f8b98730cb3c9de21208c9d3f82a18b4fb6b63b8687fff6b3461cb213bd5ac4",
     "date": "2026-12-06"
   },
   "/journal/": {
@@ -1340,7 +1340,7 @@
     "date": "2026-12-04"
   },
   "/news/archive/page/2/": {
-    "hash": "bef0e8527f5a9c34efc484d957d9efc2bcc116bf37893c590f640b2f1e5a385d",
+    "hash": "01967bf90559318b5c21a60892e749e578a786c4645eedebef269da6d08eedce",
     "date": "2026-12-06"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
@@ -1366,5 +1366,13 @@
   "/stories/santa-marta/": {
     "hash": "afa14702aec92ff8c9228bc17d74ffa540f9f45d8eb8fe3b29e8e210e42c71ff",
     "date": "2026-12-05"
+  },
+  "news:copenhagen-kai-water-culture-house-2026": {
+    "hash": "b34f131293a1b432c9aa49847befdc56e17beb9f237c64cc9d605256b418179d",
+    "date": "2026-12-05"
+  },
+  "/news/copenhagen-kai-water-culture-house-2026/": {
+    "hash": "ca263c65ef43d53e07a7c97959150c0cc27436db303951a190a2943d5ec4936c",
+    "date": "2026-12-06"
   }
 }
