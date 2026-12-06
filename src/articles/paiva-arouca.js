@@ -23,6 +23,7 @@ POST_DETAIL['paiva-arouca'] = {
   dek:'帕伊瓦步道（Passadiços do Paiva）在葡萄牙北部的阿羅卡（Arouca），2015 年啟用，沿著帕伊瓦河谷架了 8.7 公里的木棧道，順流走完約 2 個半小時。步道旁的 Arouca 516 是一座長 516 公尺、離河面 175 公尺高的行人吊橋，2021 年開幕時被稱為世界最長，隔年被捷克的 721 公尺吊橋超越。一張橋票同時包含同日的步道，要事先預約。',
   updated:'2026-12-06',
   cover:'img/paiva-arouca/cover.jpg',
+  coverPos:'50% 60%',  // 首圖上移 10%（Nomo 12-06）
   cardH:'img/paiva-arouca/cardh.jpg',
   cardV:true,
   place:{
