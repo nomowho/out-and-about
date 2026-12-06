@@ -3,7 +3,8 @@
 //   曼努埃爾式大窗由建築師 Diogo de Arruda 設計，雕於 1510–1513 年（portugalvisitor、turismo.cm-tomar.pt、Lonely Planet）
 // ⚠️ IG 原文更正：「四座頂級修道院只有三座入選世界遺產」錯誤：熱羅尼莫斯修道院同樣是世界遺產，網站版改寫；
 //   「聖殿騎士 1307 年 10 月 13 日星期五在法國被判異端、火刑屠殺，成為黑色星期五由來」：1307-10-13 法王下令逮捕屬實，但「十三號星期五迷信由此而來」沒有根據，網站版明說；
-//   「發現台灣 Formosa 的航程從 Tomar 出發」查無出處（2026-12-06 再查 en／pt Wikipedia、History of the Order of Christ 皆無），不寫；
+//   「發現台灣 Formosa 的航程從 Tomar 出發」：托馬爾在內陸無港口，船從里斯本出航；2026-12-06 Nomo 要求補上 → 改寫成「帆上掛著托馬爾騎士團十字的葡萄牙船隊，把 Ilha Formosa 畫上地圖」；
+//     Formosa 最早可靠紀錄＝1554 年 Lopo Homem 世界地圖（portuguese.asia）；水手驚呼命名的故事與年份（1542／1544）有爭議，也有學者認為指的是沖繩，正文寫「一般認為」；
 //   改寫成基督騎士團資助大航海（亨利王子 1420 年起任騎士團總管，騎士團十字畫在船帆上）
 // 查證（2026-12-06，Nomo 要求擴寫歷史、建築、秘密與故事、磁磚）：
 //   ・en.wikipedia Convent of Christ (Tomar)：1190 年抵擋穆瓦希德哈里發 Abu Yusuf al-Mansur 圍攻；Charola 外部 16 邊、內部八角形核心，仿耶路撒冷聖墓教堂／岩石圓頂；
@@ -63,6 +64,7 @@ POST_DETAIL['tomar'] = {
     { t:'img', size:'wide', src:'img/tomar/cemetery.jpg', alt:'托馬爾基督修道院的哥德式迴廊，尖拱環繞的中庭裡種著柑橘樹' },
     { t:'img', size:'wide', src:'img/tomar/gallery.jpg', alt:'托馬爾基督修道院兩層的哥德式迴廊，雙柱尖拱與牆腳的藍白磁磚' },
     { t:'p', text:'騎士團的財富，從這時候開始轉向海洋。亨利王子用騎士團的資金支持一次又一次的遠洋探險，葡萄牙船隻的白帆上，畫的就是基督騎士團的紅色十字，跟著船隊去了非洲、印度、巴西和日本。' },
+    { t:'p', text:'這條航線也經過了台灣。十六世紀中葉，葡萄牙船隊航行在中國和日本之間，在航海圖上記下一座「Ilha Formosa」，意思是「美麗之島」；1554 年 Lopo Homem 繪製的世界地圖上就標著這個名字，一般認為指的就是台灣，「福爾摩沙」也從這裡而來。那些船從里斯本出航，帆上掛的，正是從托馬爾這座城堡出發的基督騎士團紅十字。' },
     { t:'img', size:'tall', src:'img/tomar/tomb.jpg', alt:'托馬爾基督修道院壁龕裡的三角形石墓，圓框裡刻著頭盔與家族紋章' },
 
     { t:'h', id:'azulejo', text:'迴廊裡的磁磚' },
@@ -112,6 +114,7 @@ POST_DETAIL['tomar'] = {
     ['圓形教堂 Charola 是什麼？','是聖殿騎士在十二世紀下半葉蓋的圓形教堂，外部十六邊形、中央是八角形聖壇，仿照耶路撒冷聖墓教堂。牆上的壁畫和雕像是 1499 年起曼努埃爾一世整修時加上的。'],
     ['聖殿騎士真的騎馬進教堂望彌撒嗎？','這是流傳很廣的傳說，說圓形迴廊能讓騎士騎馬繞著聖壇望彌撒，但沒有中世紀文獻可以證明。'],
     ['基督騎士團和聖殿騎士團是什麼關係？','聖殿騎士團 1307 年在法國被捕、1312 年被教宗解散後，葡萄牙國王迪尼斯爭取在 1319 年成立基督騎士團，接收聖殿騎士在葡萄牙的成員與財產，等於讓騎士團換個名字留了下來。'],
+    ['托馬爾和台灣「福爾摩沙」有什麼關係？','以托馬爾為總部的基督騎士團資助了葡萄牙的大航海，船帆上畫著騎士團的紅十字。十六世紀中葉航行到東亞的葡萄牙船隊，在航海圖上記下「Ilha Formosa（美麗之島）」，1554 年的 Lopo Homem 世界地圖已有這個名字，一般認為就是台灣。船是從里斯本出航，托馬爾本身在內陸。'],
     ['十三號星期五是因為聖殿騎士被捕而來的嗎？','1307 年 10 月 13 日星期五法王確實下令逮捕聖殿騎士，但「十三號星期五不吉利」源自這天的說法沒有可靠根據。'],
   ],
   sources:[
@@ -121,6 +124,7 @@ POST_DETAIL['tomar'] = {
     ['Wikipedia｜Convent of Christ (Tomar)（1190 年圍城、Charola 形制與整修、迴廊、大窗、若昂三世迴廊、1581 年托馬爾議會）','https://en.wikipedia.org/wiki/Convent_of_Christ_(Tomar)','查閱日期 2026-12-06'],
     ['Wikipédia｜Convento de Cristo（亨利王子 1420 年、迴廊形制、Charola 修復 2013 年完成、引水道、1834 年修會解散）','https://pt.wikipedia.org/wiki/Convento_de_Cristo','葡萄牙文，查閱日期 2026-12-06'],
     ['Wikipedia｜History of the Order of Christ（1319 年成立、Castro Marim、1357 年遷托馬爾、船帆上的十字）','https://en.wikipedia.org/wiki/History_of_the_Order_of_Christ','查閱日期 2026-12-06'],
+    ['Portuguese.asia｜Formosa: Taiwan’s other name from the Portuguese（1554 年 Lopo Homem 世界地圖上的 Ilha Formosa）','https://www.portuguese.asia/post/formosa-taiwan-s-other-name-from-the-portuguese','查閱日期 2026-12-06'],
     ['Google Arts & Culture｜Claustro do Cemitério - painel de azulejo padrão（墓園迴廊花樣磚，館藏卡年代標示不一）','https://artsandculture.google.com/asset/cemetery-cloister-azulejo-panel/TgHqDmqoXa527Q?hl=pt-pt','查閱日期 2026-12-06'],
   ]
 };
