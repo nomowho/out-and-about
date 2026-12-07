@@ -2204,6 +2204,217 @@
       "height": 1278
     }
   ],
+  "img/evora.jpg": [
+    {
+      "file": "f2908b7acf204e67.webp",
+      "width": 480,
+      "height": 600
+    },
+    {
+      "file": "d7179f8bf835afcf.webp",
+      "width": 720,
+      "height": 900
+    }
+  ],
+  "img/evora/cloister-v.jpg": [
+    {
+      "file": "ced1cde36e42a914.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "1beba243529a9d5a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/cover.jpg": [
+    {
+      "file": "1a40f69c70f1293c.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/graca-v.jpg": [
+    {
+      "file": "7c52f49c515efffa.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "25210d0e71a73490.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/lane.jpg": [
+    {
+      "file": "b5a398f4b6236406.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/nave-v.jpg": [
+    {
+      "file": "1e90ca43b49172e8.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "82e1e8805b3460d8.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/ossos-altar.jpg": [
+    {
+      "file": "62adad60a27bad31.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/ossos-col1-v.jpg": [
+    {
+      "file": "0bb7298547c57e0b.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "b9f39ef4d31983bb.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/ossos-col2-v.jpg": [
+    {
+      "file": "044f477e26e9e940.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "94dc33ad6614a721.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/ossos-door.jpg": [
+    {
+      "file": "c17c8c2685c39724.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/ossos-wall.jpg": [
+    {
+      "file": "1affa702c41377f4.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/roofs.jpg": [
+    {
+      "file": "bdbb526c2b8eceee.webp",
+      "width": 720,
+      "height": 537
+    }
+  ],
+  "img/evora/rose.jpg": [
+    {
+      "file": "38a528b11b99ed47.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/scooter-v.jpg": [
+    {
+      "file": "3ce1ccf093bb95a3.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "abf14cd9c7538bd1.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/se-front-v.jpg": [
+    {
+      "file": "37fef2ea36aca920.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "3fc7f20060287688.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/se-roof.jpg": [
+    {
+      "file": "644deadc8c543d28.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/se-tower-v.jpg": [
+    {
+      "file": "7d85ac927f30b68a.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "5a627a64b24631de.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/se-urns.jpg": [
+    {
+      "file": "72e919762eb08f9e.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/street-v.jpg": [
+    {
+      "file": "29f6788df894129f.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "fc1350cb7f8465d0.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/evora/supper.jpg": [
+    {
+      "file": "7fc4a064447841b6.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/temple-cols.jpg": [
+    {
+      "file": "46705fbfb66f6e09.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/evora/temple.jpg": [
+    {
+      "file": "2b975cb8953a7c73.webp",
+      "width": 720,
+      "height": 477
+    }
+  ],
+  "img/evora/view.jpg": [
+    {
+      "file": "aa6350643b675313.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/geibikei.jpg": [
     {
       "file": "f56053e418dc8b1b.webp",
@@ -9191,6 +9402,23 @@
     },
     {
       "file": "8dad10b4bbbcf926.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/evora/cover.jpg": [
+    {
+      "file": "11a8e208783cd4f2.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "e74340517285314d.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "5d6efb948d136a0c.webp",
       "width": 1600,
       "height": 1200
     }
