@@ -396,8 +396,8 @@
     "date": "2026-12-06"
   },
   "/stories/urban-rigger/": {
-    "hash": "ddc2e256108c1b6964e6252b93df9d1d82419f1b32e2e41a3643ba08683df971",
-    "date": "2026-12-06"
+    "hash": "5a5061dc01ebdd92adecb3ce4420cec8351fa85163f111d7062b6041d938c328",
+    "date": "2026-12-07"
   },
   "/stories/faroe-winter/": {
     "hash": "cf814763a5371661c33543f40440e4e026b13a5754cb6513f99c61ba36aceb36",
@@ -460,7 +460,7 @@
     "date": "2026-12-06"
   },
   "/news/boracay/": {
-    "hash": "5ea2e73b361a9702eb8272b260e578cdd7bade9927993ff8f69a4fc91e10b643",
+    "hash": "f48d5b8c7463e55fd051da4fbd082ddf10e90986e02df1b361879f4e412caace",
     "date": "2026-12-07"
   },
   "/news/rapa-nui/": {
@@ -476,7 +476,7 @@
     "date": "2026-12-07"
   },
   "/category/architecture/": {
-    "hash": "8fb65dcd208d9f2126b00f6229c208f62bc3e48ee2b97da609e48d7d66c14d36",
+    "hash": "3acfbe88d6a21bee9af2a64b493743c8e55d7e4ccf6e8fd54bab434589dc58d2",
     "date": "2026-12-07"
   },
   "/category/art/": {
@@ -516,7 +516,7 @@
     "date": "2026-12-05"
   },
   "/series/architecture-walk/": {
-    "hash": "5a027dd6bc6535d0801f7e0c49145cdbfffb899392b06cb4c7c51329ba96086a",
+    "hash": "105aaf1ba3a0b529781702f6d310d5b4a063a2b1215b7706a73d5dcb929d0d74",
     "date": "2026-12-07"
   },
   "/series/art-wander/": {
@@ -576,8 +576,8 @@
     "date": "2026-12-05"
   },
   "/destinations/denmark/": {
-    "hash": "9217066fd098ee9e5585a01d1c8abc9c6df41b660b0f22280289cd9bc001049d",
-    "date": "2026-12-05"
+    "hash": "5fad20b680e2cdd5906d4c29f0767d837be0e139b435faddbcae2c8b8430cc36",
+    "date": "2026-12-07"
   },
   "/destinations/faroe/": {
     "hash": "acde629e29d8727f795060149f97ea3d4d57a6919730ffa6b3616822b5088824",
@@ -592,7 +592,7 @@
     "date": "2026-12-05"
   },
   "/destinations/": {
-    "hash": "f5286fbff3bab6547bb25f0b8bf8b8b46b60a606fcc524c642646dc528bc249a",
+    "hash": "cd4da48b34c54e1f37c8c678997a109c700301252269d2067ea19f054ba7e59c",
     "date": "2026-12-07"
   },
   "/about/": {
@@ -600,7 +600,7 @@
     "date": "2026-11-23"
   },
   "/stories/": {
-    "hash": "084f55fb2f26783653071fb7ed1f23e0b964021d1a54e8cbfa0a2cc2fd5ad316",
+    "hash": "7ccfd681b208893eae432287028ac2fe729ccd87b84887db8388885b7f5b8fb4",
     "date": "2026-12-07"
   },
   "/news/": {
@@ -1104,8 +1104,8 @@
     "date": "2026-11-25"
   },
   "article:urban-rigger": {
-    "hash": "8e8c24a2fad0af5c4f424501db5a05d6145dde9a56818cbad541332715a767c5",
-    "date": "2026-11-25"
+    "hash": "8c0c122ccb9705742204ca4074efab381ed0d8123aa86d95858235b8f1c11639",
+    "date": "2026-12-07"
   },
   "article:faroe-winter": {
     "hash": "0b03ef71811b2b7045926a296b8c2b0b85636c284f0b774884b4b659afdd49a2",
@@ -1372,7 +1372,7 @@
     "date": "2026-12-05"
   },
   "/news/copenhagen-kai-water-culture-house-2026/": {
-    "hash": "fb18f63c4f0a612fcfd42f7c2350527c4cabfc5adad28bcd42a548ce5a96e9b1",
+    "hash": "f19b6b805c41f83cd8c8df781d391d2b1690f7e3e2a48178c41c9027b70b1d2d",
     "date": "2026-12-07"
   },
   "news:amaala-saudi-wellness-destination-2026": {

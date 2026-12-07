@@ -8860,6 +8860,60 @@
       "height": 405
     }
   ],
+  "img/urban-rigger.jpg": [
+    {
+      "file": "c609c41075437742.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "a0a38ab06f50f8e5.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/urban-rigger/cover.jpg": [
+    {
+      "file": "c4ca0ab5ec8e7df7.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/urban-rigger/green.jpg": [
+    {
+      "file": "77081ee8abe52908.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/urban-rigger/grey.jpg": [
+    {
+      "file": "0ee9a172fef9df0d.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/urban-rigger/pier.jpg": [
+    {
+      "file": "12d8b5e651e9bdf5.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/urban-rigger/sign.jpg": [
+    {
+      "file": "05ed0c1d5226783e.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/urban-rigger/swans.jpg": [
+    {
+      "file": "ad9dbd0de327877d.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
   "img/vienna-christmas.jpg": [
     {
       "file": "41f288afd71420e9.webp",
@@ -9915,6 +9969,23 @@
       "file": "023f68a5e0b6d690.webp",
       "width": 1200,
       "height": 900
+    }
+  ],
+  "cover:img/urban-rigger/cover.jpg": [
+    {
+      "file": "bfd74049b8ba9a43.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "4d9f0c8cf9f50677.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "b16725666c090e73.webp",
+      "width": 1600,
+      "height": 1200
     }
   ],
   "cover:img/vienna-christmas/night.jpg": [

@@ -101,7 +101,7 @@ const POSTS = [
   { id:'malmo',              ig:'B7De5W1nOhY', likes:65,  photo:false, cat:'ARCHITECTURE', extraCats:['ART','HISTORY','GUIDE'], date:'2020.01.08', region:'Sweden', area:'Malmö', zh:'馬爾默', title:'用光寫成的日曆：馬爾默市立圖書館，和石板路上的銅像樂隊' },
   { id:'anonymouse',         ig:'CXyqaSRPyiC', likes:53,  photo:false, cat:'ART',          date:'2021.12.22', region:'Sweden', area:'Malmö', zh:'老鼠商店街', title:'蹲下來才看得到：馬爾默牆角的老鼠商店街 Anonymouse' },
   { id:'forgotten-giants',   ig:'B7yuELnnRyc', likes:57,  photo:false, cat:'ART', extraCats:['NATURE','GUIDE'],          date:'2020.01.26', region:'Denmark', area:'Copenhagen', zh:'六個被遺忘的巨人', title:'走了四萬步只找到三個：哥本哈根森林裡被遺忘的木頭巨人' },
-  { id:'urban-rigger',       ig:'CpWzB4jP8K2', likes:126, photo:false, cat:'ARCHITECTURE', date:'2023.03.04', region:'Denmark', area:'Copenhagen', zh:'Urban Rigger', title:'住在港口上的海景房：BIG 用貨櫃蓋的漂浮學生宿舍' },
+  { id:'urban-rigger',       ig:'CpWzB4jP8K2', likes:126, cat:'ARCHITECTURE', date:'2023.03.04', region:'Denmark', area:'Copenhagen', zh:'Urban Rigger', title:'住在港口上的海景房：BIG 用貨櫃蓋的漂浮學生宿舍' },
   { id:'faroe-winter',       ig:'B8fOgh1HN48', likes:77,  photo:false, cat:'NATURE', extraCats:['GUIDE'],       date:'2020.02.13', region:'Faroe', area:'Faroe Islands', zh:'法羅群島', title:'下午三點天就黑：冬天的法羅群島、跨年信號彈與直落大海的瀑布' },
   { id:'st-basil',           ig:'B_uOCtHHo1i', likes:45,  photo:false, cat:'HISTORY', extraCats:['ARCHITECTURE','ART'],      date:'2020.05.03', region:'Russia', area:'Moscow', zh:'聖巴西爾大教堂', title:'恐怖伊凡弄瞎建築師？聖巴西爾大教堂九個洋蔥頂背後的傳說' },
   { id:'yehliu',             ig:'CdJJDAiPp44', likes:38,  photo:false, cat:'NATURE', extraCats:['HISTORY'],       date:'2022.05.04', region:'Taiwan', area:'新北', zh:'野柳', title:'野柳「魔鬼岬」的地名故事：上千萬年的砂岩與女王頭' },
