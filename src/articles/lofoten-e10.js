@@ -57,7 +57,7 @@ POST_DETAIL['lofoten-e10'] = {
     },
     {
       "t": "p",
-      "text": "2007 年 12 月，Lofast 道路通車，把羅浮敦與挪威本島的陸路接通。從本島循 E10 開進群島，不必再走舊路線上的 Melbu–Fiskebøl 渡輪。若從其他方向出發，搭渡輪仍是另一種行程選擇；「有陸路可走」不代表所有旅人都必須繞陸路。"
+      "text": "2007 年 12 月，Lofast 道路通車，把羅浮敦與挪威本島的陸路接通。從本島循 E10 開進群島，不必再走舊路線上的 Melbu–Fiskebøl 渡輪。若從其他方向出發，搭渡輪仍是另一種行程選擇。"
     },
     {
       "t": "img",
@@ -122,7 +122,7 @@ POST_DETAIL['lofoten-e10'] = {
     },
     {
       "t": "p",
-      "text": "大西洋之路 Atlanterhavsvegen 位於 Møre og Romsdal，靠近 Kristiansund 與 Molde，和北方的羅浮敦是不同地區。國家景觀公路的完整路線從 Kårvåg 到 Bud，長 36 公里；大家熟悉的海上橋群，是其中最醒目的一段。安排旅程時，要把它當成西岸的另一站，不能接在羅浮敦景點後面當成順路的小繞道。"
+      "text": "大西洋之路 Atlanterhavsvegen 位於 Møre og Romsdal，靠近 Kristiansund 與 Molde，和北方的羅浮敦是不同地區。國家景觀公路的完整路線從 Kårvåg 到 Bud，長 36 公里；大家熟悉的海上橋群，是其中最醒目的一段。"
     },
     {
       "t": "img",

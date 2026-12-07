@@ -26,13 +26,13 @@ POST_DETAIL['pasteis-de-belem'] = {
     { t:'img', size:'wide', fit:'natural', src:'img/pasteis-de-belem/interior.jpg', cap:'貝倫老店裡的藍白磁磚與拱門，連買蛋塔的空間都很有葡萄牙味。' },
 
     { t:'h', id:'secret', text:'Pastéis de Belém 的祕密配方' },
-    { t:'p', text:'這份配方至今沒有公開。店內有一間「祕密工坊」（Oficina do Segredo），師傅每天在裡頭準備內餡與酥皮，再依傳統方法製作。知道完整配方的只有少數師傅；確切人數沒有一致、可持續核對的公開資料。' },
+    { t:'p', text:'這份配方至今沒有公開。店內有一間「祕密工坊」（Oficina do Segredo），師傅每天在裡頭準備內餡與酥皮，再依傳統方法製作。知道完整配方的只有少數師傅。' },
     { t:'p', text:'在葡萄牙，常見的葡式蛋塔叫 pastel de nata，複數是 pastéis de nata；Pastéis de Belém 則是這家老店註冊的名稱。走進其他麵包店也買得到蛋塔，但貝倫這份祕方，要到這裡吃。' },
     { t:'img', size:'wide', fit:'natural', src:'img/pasteis-de-belem/batch.jpg', cap:'一整盤貝倫蛋塔排開，每顆表面的焦斑都不太一樣。' },
 
     { t:'h', id:'taste', text:'吃了近三十顆，第一名還是它' },
     { t:'p', text:'我最想念的，就是那種酥脆、滑香在口中翻滾融合的感覺。這趟吃了那麼多間，貝倫依然是我心中的第一名。桌上的肉桂粉與糖粉可以依喜好加，想先吃原味，也完全沒問題。' },
-    { t:'p', text:'照片裡的蛋塔放在印著店名的紙套上，兩顆就能帶走。抬頭再看看店裡，櫃檯後面一盤接著一盤，藍白磁磚牆前還擺著其他糕點，這裡也有蛋塔以外的選擇。' },
+    { t:'p', text:'蛋塔放在印著店名的紙套上，可以外帶。抬頭再看看店裡，櫃檯後面一盤接著一盤，藍白磁磚牆前還擺著其他糕點，這裡也有蛋塔以外的選擇。' },
     { t:'img', size:'wide', fit:'natural', src:'img/pasteis-de-belem/counter.jpg', cap:'貝倫老店除了蛋塔，也有其他葡式糕點。' },
 
     { t:'h', id:'tips', text:'貝倫蛋塔怎麼買？內用、外帶與營業時間' },
@@ -46,9 +46,9 @@ POST_DETAIL['pasteis-de-belem'] = {
     { t:'p', text:'如果想去 Chiado 首店，地址是 Rua do Loreto 2，官網目前列營業時間 08:00–00:00。其他分店的位置與時間可以查<a href="https://manteigaria.com/as-nossas-fabricas/" target="_blank" rel="noopener">Manteigaria 官網</a>。' },
 
     { t:'h', id:'fabrica-da-nata', text:'Fábrica da Nata：看著師傅做蛋塔' },
-    { t:'p', text:'Fábrica da Nata 也是這趟吃到的店。它在 2016 年於里斯本光復廣場（Praça dos Restauradores）開出第一家店，現在里斯本、波多與辛特拉都有分店，店內能看到蛋塔的製作過程。我的照片裡，烤盤架就在工作檯旁邊，買完蛋塔也能看看師傅忙什麼。' },
+    { t:'p', text:'Fábrica da Nata 也是這趟吃到的店。它在 2016 年於里斯本光復廣場（Praça dos Restauradores）開出第一家店，現在里斯本、波多與辛特拉都有分店，店內能看到蛋塔的製作過程。烤盤架就在工作檯旁邊，買完蛋塔也能看看師傅忙什麼。' },
     { t:'img', size:'wide', fit:'natural', src:'img/pasteis-de-belem/fabrica-workshop.jpg', cap:'Fábrica da Nata 把製作區留在看得見的地方，吃之前還可以先看師傅做。' },
-    { t:'p', text:'這裡除了單顆蛋塔，也有搭配飲品的選擇。照片中有單吃的版本，也有上面加了一球冰淇淋的吃法；若想把蛋塔當成一份下午茶，可以看看當天的菜單。' },
+    { t:'p', text:'這裡除了單顆蛋塔，也有搭配飲品的選擇。除了單吃，也有加一球冰淇淋的吃法；若想把蛋塔當成一份下午茶，可以看看當天的菜單。' },
     { t:'img', size:'side', fit:'natural', src:'img/pasteis-de-belem/fabrica-plate.jpg', cap:'Fábrica da Nata 也能坐下來吃，蛋塔配一杯飲品就是下午茶。' },
     { t:'img', size:'wide', fit:'natural', src:'img/pasteis-de-belem/fabrica-tray.jpg', cap:'蛋塔上再加一球冰淇淋，這份下午茶很難不吃太飽。' },
 
@@ -71,7 +71,7 @@ POST_DETAIL['pasteis-de-belem'] = {
   faq:[
     ['貝倫蛋塔是哪一家？','Pastéis de Belém，位於里斯本 Rua de Belém 84–92、熱羅尼莫斯修道院旁，1837 年開始依修道院配方製作。'],
     ['Pastéis de Belém 和 pastel de nata 有什麼不同？','Pastel de nata 是一般葡式蛋塔的名稱；Pastéis de Belém 是貝倫老店註冊的名稱，店家沿用自己的祕密配方。'],
-    ['貝倫蛋塔的配方有幾個人知道？','店家只說由少數師傅在祕密工坊傳承與製作，沒有可持續核對的確切人數。'],
+    ['貝倫蛋塔的配方有幾個人知道？','店家官網沒有列出確切人數，只介紹師傅在「祕密工坊」製作的過程。'],
     ['葡式蛋塔是因為修道院用蛋白漿衣服才發明的嗎？','這是廣為流傳的故事，不能直接當成蛋塔起源已獲證實的歷史。'],
     ['貝倫蛋塔內用比較快嗎？','店裡可內用也能外帶，但哪種比較快要看當天人潮，排隊前先確認隊伍用途。'],
     ['除了貝倫蛋塔，還推薦哪一家？','我另外推薦 Manteigaria，里斯本和波多都有分店。這趟也吃了 Fábrica da Nata 與 Padaria Ribeiro。'],

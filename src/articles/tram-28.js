@@ -65,7 +65,7 @@ POST_DETAIL['tram-28'] = {
     { t:'h', id:'bica', text:'Calhariz 站旁的 Bica 纜車' },
     { t:'p', text:'28 號電車在 Bica 一帶設有 Calhariz（Bica）站，就在 Ascensor da Bica 的上站附近。這部纜車 1892 年 6 月 28 日啟用，由 Carris 營運，全長 245 公尺，坡度 11.8%，從 Rua de São Paulo 一路爬到 Largo do Calhariz。' },
     { t:'img', size:'wide', src:'img/tram-28/bica.jpg', cap:'黃色的小車廂爬在陡坡上，坡道盡頭就是河。' },
-    { t:'p', text:'要提醒的是，這張不是電車，是纜車。2025 年 9 月 3 日 Glória 纜車發生事故後，Carris 預防性地暫停了 Bica 和 Lavra 兩部纜車與 Santa Justa 電梯的營運；官方進度頁（2026 年 12 月查閱）顯示 Bica 仍在暫停，出發前請先看 Carris 的歷史設施進度頁，再決定要不要排進行程。' },
+    { t:'p', text:'2025 年 9 月 3 日 Glória 纜車發生事故後，Carris 預防性地暫停了 Bica 和 Lavra 兩部纜車與 Santa Justa 電梯的營運；官方進度頁（2026 年 12 月查閱）顯示 Bica 仍在暫停，出發前請先看 Carris 的歷史設施進度頁，再決定要不要排進行程。' },
     { t:'p', text:'→ 同在里斯本：<a href="/stories/pasteis-de-belem/">貝倫蛋塔</a>、<a href="/stories/maat/">MAAT 博物館</a>' },
   ],
   info:[
@@ -75,7 +75,7 @@ POST_DETAIL['tram-28'] = {
     ['營運','Carris（里斯本電車路網 6 條線、約 31 公里）'],
     ['車輛','Remodelado：45 輛老電車 1995–1996 年現代化改造，車號 541–585'],
     ['班次','白天約每 10 分鐘一班（官網假日時刻表，2026 年 12 月查閱），以官網為準'],
-    ['小提醒','起點上車才有座位；上車前先買好票；避開中午人潮；注意扒手；路線可能臨時調整'],
+    ['小提醒','從起點上車較有機會坐到座位；上車前先買好票；避開中午人潮；注意扒手；路線可能臨時調整'],
     ['造訪時間','10 月'],
   ],
   faq:[

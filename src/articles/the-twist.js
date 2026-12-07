@@ -79,7 +79,7 @@ POST_DETAIL['the-twist'] = {
     },
     {
       "t": "p",
-      "text": "2019 年落成的 The Twist，被 Bjarke Ingels 稱作「可以進入使用的橋」。它能過河、能看展，站在岸邊看過去，本身也像一件大型雕塑。圖卡裡那句「型隨機能的誕生」，用在這裡很貼切，造型和怎麼使用它，是一起想出來的。"
+      "text": "2019 年落成的 The Twist，被 Bjarke Ingels 稱作「可以進入使用的橋」。它能過河、能看展，站在岸邊看過去，本身也像一件大型雕塑。造型和怎麼使用它，是一起想出來的。"
     },
     {
       "t": "h",
@@ -135,7 +135,7 @@ POST_DETAIL['the-twist'] = {
     },
     {
       "t": "p",
-      "text": "到 Panorama Gallery，視線就往外走了。玻璃外面是河水、樹和對岸，室內作品旁邊同時有一整片風景。圖卡說「扭轉你的視野」，在這裡可以很具體地理解：從看牆上的畫，變成看建築，再看到外面的森林。"
+      "text": "到 Panorama Gallery，視線就往外走了。玻璃外面是河水、樹和對岸，室內作品旁邊同時有一整片風景。"
     },
     {
       "t": "img",
@@ -214,11 +214,11 @@ POST_DETAIL['the-twist'] = {
     },
     {
       "t": "p",
-      "text": "要分清楚的是「進 The Twist 看展」和「進雕塑公園散步」。展館有年度開放季節；雕塑公園在正常營業時間與展季之外，官網仍列有另外購買園區票的入園方式。冬天想來，先確認你要看的展館是否開門，不能只買了園區票，就以為也能進到橋裡。"
+      "text": "要分清楚的是「進 The Twist 看展」和「進雕塑公園散步」。展館有年度開放季節；雕塑公園在正常營業時間與展季之外，官網仍列有另外購買園區票的入園方式。冬天想進 The Twist 看展，需另外確認展館是否開放。"
     },
     {
       "t": "p",
-      "text": "行程日期與展覽請看 <a href=\"https://www.kistefosmuseum.com/visit-kistefos/frequently-asked-questions\" target=\"_blank\" rel=\"noopener\">館方參觀說明</a>。這裡值得把時間留給建築，也留給建築外面的那片森林。"
+      "text": "行程日期與展覽請看 <a href=\"https://www.kistefosmuseum.com/visit-kistefos/frequently-asked-questions\" target=\"_blank\" rel=\"noopener\">館方參觀說明</a>。"
     },
     {
       "t": "p",

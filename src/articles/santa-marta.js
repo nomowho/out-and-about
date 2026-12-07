@@ -9,7 +9,7 @@ POST_DETAIL['santa-marta'] = {
   dek:'Capela de Santa Marta do Leão 是藏在布拉加近郊 Falperra 山林裡的小教堂，現貌來自 1917 年，白牆配花崗岩邊框和一座鐘塔。我是開車迷路時遇見它的，離山上仁慈耶穌朝聖所直線約 4 公里，很適合順遊；當時得知只有每年 5 到 10 月的週日對外開放。',
   updated:'2026-12-05',
   cover:'img/santa-marta/cover.jpg',
-  coverCap:'路的盡頭露出一座鐘塔，腳步自動放輕。',
+  coverCap:'林蔭道的盡頭，就是 Santa Marta 小教堂。',
   cardH:'img/santa-marta/alley.jpg',
   place:{
     alt:['Capela de Santa Marta do Leão','Capela de Santa Marta','聖瑪爾大小教堂'],

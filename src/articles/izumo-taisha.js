@@ -21,7 +21,7 @@ POST_DETAIL['izumo-taisha'] = {
     address:{ streetAddress:'杵築東195', addressLocality:'出雲市大社町', addressRegion:'島根縣', addressCountry:'JP' }
   },
   body:[
-    { t:'p', text:'神樂殿前的大注連繩，光看照片就能感覺到它的分量。粗大的草繩橫跨入口，底下垂著三束草穗，屋簷的陰影讓稻草的紋理更清楚。出雲大社最有名的畫面就在這裡，但再往境內走，還有高出圍牆的本殿、藏在樹蔭裡的小社，和朝著神殿合掌的兔子。' },
+    { t:'p', text:'神樂殿前，粗大的注連繩橫跨入口，底下垂著三束草穗，屋簷的陰影讓稻草的紋理更清楚。出雲大社最有名的畫面就在這裡，但再往境內走，還有高出圍牆的本殿、藏在樹蔭裡的小社，和朝著神殿合掌的兔子。' },
     { t:'img', size:'wide', fit:'natural', src:'img/izumo-taisha/shimenawa.jpg', cap:'神樂殿的大注連繩長 13.6 公尺，近看才看得清一層層纏繞的稻草。' },
 
     { t:'h', id:'origin', text:'出雲大社的年紀，寫在國讓神話裡' },

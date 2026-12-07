@@ -31,7 +31,7 @@ POST_DETAIL['champalimaud'] = {
     address:{ streetAddress:'Avenida Brasília', addressLocality:'Lisboa', addressCountry:'PT' }
   },
   body:[
-    { t:'p', text:'這棟建築不在任何旅遊清單上，是我沿著里斯本（Lisbon）的海岸線亂逛時遇到的。河邊有人在沙灘上下水，旁邊是一片面向河口的白色現代建築，完全看不出來，這裡是一間醫院。' },
+    { t:'p', text:'這棟建築是我沿著里斯本（Lisbon）的海岸線亂逛時遇到的。河邊有人在沙灘上下水，旁邊是一片面向河口的白色現代建築，完全看不出來，這裡是一間醫院。' },
     { t:'img', size:'wide', src:'img/champalimaud/beach.jpg', cap:'河邊的小沙灘，有人已經下水了。' },
     { t:'img', size:'wide', src:'img/champalimaud/promenade.jpg', cap:'河岸步道貼著水邊，一路延伸到松樹林裡。' },
 

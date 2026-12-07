@@ -18,7 +18,7 @@ POST_DETAIL['livraria-lello'] = {
     address:{ streetAddress:'Rua das Carmelitas 144', addressLocality:'Porto', addressCountry:'PT' }
   },
   body:[
-    { t:'p', text:'早上還沒開門，書店前面的人龍已經轉過了街角。等到終於擠進門，抬頭第一眼就看到那座樓梯：紅色的階梯從中間分成兩道，像兩條緞帶一樣往上捲，兩邊是一整面深色木雕的書牆。說實話，在這裡人比書多，門票大概也比書好賺。' },
+    { t:'p', text:'一早門還沒開，書店前面的人龍已經轉過了街角。等到終於擠進門，抬頭第一眼就看到那座浮誇的蛇行樓梯：紅色的階梯從中間分成兩道，像兩條緞帶一樣往上捲，兩邊是一整面深色木雕的書牆。說實話，在這裡人比書多，門票大概也比書好賺。' },
     { t:'pair', imgs:['img/livraria-lello/facade.jpg','img/livraria-lello/crowd.jpg'], cap:'左：抬頭看見白色立面，才知道排的就是這一間。右：進了門，人潮一路跟到書架前。' },
     { t:'h', id:'history', text:'萊羅書店的歷史' },
     { t:'p', text:'萊羅書店（Livraria Lello）的故事從 1881 年開始，Lello 兄弟在波多（Porto）開了第一家書店，1906 年搬到現在這棟建築。外觀是新哥德式的白色立面，裡面則是極盡繁複的裝飾：木雕的書架、雕花的天花板，正中央是一片彩繪玻璃天窗，光線從上面灑下來，照在那座旋轉樓梯上。' },
@@ -40,7 +40,7 @@ POST_DETAIL['livraria-lello'] = {
     { t:'p', text:'不過羅琳本人後來說過，她從來沒有去過這間書店。所以比較準確的說法是：這座樓梯長得很像霍格華茲，大家也很希望它是，但它不是官方認證的靈感來源。' },
     { t:'img', size:'wide', src:'img/livraria-lello/floor.jpg', cap:'從樓上往下看，木地板的花紋和書桌一樣好看。' },
     { t:'h', id:'ticket', text:'萊羅書店的門票' },
-    { t:'p', text:'要。進門要先買 Ticket-Voucher，就算只是想買書也一樣，票面金額可以折抵購書。2026 年 12 月查閱官網，基本票是 15.95 歐元，折抵書店自家出版（Livraria Lello Editions）的書；票種和價格調整過好幾次，出發前再看一次官網。我的建議是：可來也可不來；要來，就一早來，開門前先排隊，才有機會拍到沒有人的樓梯。' },
+    { t:'p', text:'進門要先買 Ticket-Voucher，就算只是想買書也一樣，票面金額可以折抵購書。2026 年 12 月查閱官網，基本票是 15.95 歐元，折抵書店自家出版（Livraria Lello Editions）的書；票種和價格調整過好幾次，出發前再看一次官網。我的建議是：可來也可不來；要來，就一早來，開門前先排隊，才有機會拍到沒有人的樓梯。' },
     { t:'img', size:'wide', src:'img/livraria-lello/door.jpg', cap:'往門口一看，後面的人還在一波一波進來。' },
     { t:'img', size:'wide', src:'img/livraria-lello/backlit.jpg', cap:'逆光的大門前，滿屋子都是來朝聖的人。' },
     { t:'p', text:'聽說它被列為世界前三美的書店，但對我來說，它更像一個可以走進去的舞台佈景：華麗、浮誇、有點不真實，很適合在波多的雨天待上一會兒。' },

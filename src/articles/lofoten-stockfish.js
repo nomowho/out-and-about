@@ -34,7 +34,7 @@ POST_DETAIL['lofoten-stockfish'] = {
     {
       "t": "h",
       "id": "why",
-      "text": "只有羅浮敦做得出來"
+      "text": "羅浮敦適合風乾鱈魚的氣候"
     },
     {
       "t": "p",

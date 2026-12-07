@@ -50,7 +50,7 @@ POST_DETAIL['dolomiti-winter'] = {
 
     { t:'h', id:'saeben', text:'Säben（Sabiona）：被叫作聖山的岩丘' },
     { t:'p', text:'車開進 Klausen（Chiusa），抬頭就會看到修道院站在岩丘頂上。新石器時代這裡就有人生活，6 世紀到大約 960 年是主教座所在地，之後才遷到 Brixen。1687 年本篤會修女進駐，一住三百多年，最後一批修女到 2021 年才離開。' },
-    { t:'img', size:'wide', src:'img/dolomiti-winter/csab.jpg', cap:"Säben 修道院蓋在岩丘高處，從這裡開始換成歷史的風景。" },
+    { t:'img', size:'wide', src:'img/dolomiti-winter/csab.jpg', cap:"Säben 修道院蓋在 Klausen 上方的岩丘，最後一批本篤會修女在 2021 年離開。" },
 
     { t:'h', id:'ski', text:'Dolomiti Superski：世界最大的滑雪區' },
     { t:'p', text:'Dolomiti Superski 成立於 1974 年，一張通行證通用 12 個雪區、1,246 公里雪道，分布在約三千平方公里的範圍裡，是全世界最大的滑雪區域。這裡也常辦高山滑雪世界盃，2026 年米蘭－科爾蒂納冬季奧運的高山滑雪項目，就在 Cortina d\'Ampezzo 舉行。' },

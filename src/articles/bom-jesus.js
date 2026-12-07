@@ -29,7 +29,7 @@ POST_DETAIL['bom-jesus'] = {
     { t:'img', size:'wide', src:'img/bom-jesus/detail.jpg', cap:'石頭刻得這麼繁複，藍天只好負責留白。' },
     { t:'h', id:'top', text:'爬到山上仁慈耶穌朝聖所頂端' },
     { t:'p', text:'頂著豔陽爬到朝聖所，除了喘，真的有一種心靈被淨化的感覺，像是替心找到了依歸。回頭一看，整個布拉加市區都在腳下。' },
-    { t:'img', size:'wide', src:'img/bom-jesus/statue.jpg', cap:'雕像天天看這片風景，難怪站得那麼穩。' },
+    { t:'img', size:'wide', src:'img/bom-jesus/statue.jpg', cap:'雕像們的上班風景也美。' },
     { t:'img', size:'wide', src:'img/bom-jesus/view.jpg', cap:'原來剛剛爬了這麼高。' },
     { t:'h', id:'wedding', text:'巧遇一場婚禮' },
     { t:'p', text:'更驚喜的是，教堂裡正在舉行婚禮。門口站滿盛裝的賓客，我們便偷偷潛入，沐浴在神聖又幸福的氛圍裡。' },
