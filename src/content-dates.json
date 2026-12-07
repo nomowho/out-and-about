@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "c503f2309502a83c32644578e9046ed05c6fff87435910da6720969f92f0d388",
-    "date": "2026-12-06"
+    "hash": "32c8b1e0cbc79f5e78307308210ac73833daa9565facc28148d3b572d1021dae",
+    "date": "2026-12-07"
   },
   "/stories/dolomiti-winter/": {
     "hash": "b811d9ba36d0c7f7e720e3db05fd82c5508e9cd8316cdf476eee81ed878b66e4",
@@ -468,12 +468,12 @@
     "date": "2026-12-06"
   },
   "/news/chiricahua/": {
-    "hash": "19dac8180a99afb7ad25b7b7015fec0dabe0ba8825532434e482ba989bc681c9",
-    "date": "2026-12-06"
+    "hash": "fb8144b371696c27f0d3e33fd13cae6d2a0b2d7b9c0b9d6e8c619d7bc55047fb",
+    "date": "2026-12-07"
   },
   "/news/beautiful-shops/": {
-    "hash": "c491974753817c27863794083ed8f96165fdba25e48c1d69690bb2ae81376e69",
-    "date": "2026-12-06"
+    "hash": "4906654d534c78ceaa9eeb60a80ab3fce1ecc61d0762f3ee9c1c296c4e8868dd",
+    "date": "2026-12-07"
   },
   "/category/architecture/": {
     "hash": "a36cdeb3778b28fc0379d9fb6ceef36121ceab73b9c1c13a338ff4272b02780d",
@@ -604,12 +604,12 @@
     "date": "2026-12-06"
   },
   "/news/": {
-    "hash": "97aee7ce092afe57020fa36d44717d4dd65e3e89e0ff88ebb3451ac64059e6cc",
-    "date": "2026-12-06"
+    "hash": "40c10e6400b94b82ece05aa36699ab0dae54817c6e90a141a428652f2f19acae",
+    "date": "2026-12-07"
   },
   "/news/archive/": {
-    "hash": "2f8b98730cb3c9de21208c9d3f82a18b4fb6b63b8687fff6b3461cb213bd5ac4",
-    "date": "2026-12-06"
+    "hash": "afa3eba0647108eac3e42bb65bd34b29f879a56a95882f637547ba1826230743",
+    "date": "2026-12-07"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "01967bf90559318b5c21a60892e749e578a786c4645eedebef269da6d08eedce",
-    "date": "2026-12-06"
+    "hash": "bea52b7e1319dda33b9222b22cd6d15d6958f698cd4f59cb56b5e5ba5e6e1d53",
+    "date": "2026-12-07"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1372,7 +1372,15 @@
     "date": "2026-12-05"
   },
   "/news/copenhagen-kai-water-culture-house-2026/": {
-    "hash": "7a40d2d896c6cb4f5ee4f60afc10147bdb2bcf5c42e14b55f28933dc53a28a07",
-    "date": "2026-12-06"
+    "hash": "fb18f63c4f0a612fcfd42f7c2350527c4cabfc5adad28bcd42a548ce5a96e9b1",
+    "date": "2026-12-07"
+  },
+  "news:amaala-saudi-wellness-destination-2026": {
+    "hash": "3827febe100bfd2b74f7125c6bf7c549c6097494871117724ba52609efc7ea57",
+    "date": "2026-12-03"
+  },
+  "/news/amaala-saudi-wellness-destination-2026/": {
+    "hash": "cd99800e4f627d71a98c0b9256a685ea1946acaf67204b8e6a76ff90893d39df",
+    "date": "2026-12-07"
   }
 }

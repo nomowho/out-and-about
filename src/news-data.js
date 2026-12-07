@@ -2,6 +2,40 @@
 // 數字、日期皆對照原文；date＝原文發佈日
 // ⚠️ img 直接引用原站照片，只供本機試作；正式上線要換成有授權的圖（官方新聞圖庫／Unsplash）
 const NEWS = [
+// 來源已查證：2026-12-07
+{
+  id:'amaala-saudi-wellness-destination-2026', region:'SAUDI ARABIA', date:'2026.12.03', place:'塔布克，沙烏地阿拉伯',
+  src:'Wallpaper*', srcTitle:'How Amaala is set to redefine wellness travel', srcAuthor:'Lauren Ho',
+  url:'https://www.wallpaper.com/travel/hotels/how-amaala-is-set-to-redefine-wellness-travel',
+  title:'沙烏地 Amaala 2026 紅海養生新地標：4,200 平方公里海岸、8 間奢華度假村，Six Senses 與 Rosewood 率先登場',
+  dek:'沙烏地阿拉伯紅海沿岸的 Amaala 是一座佔地 4,200 平方公里的養生與長壽主題目的地，位於吉達以北約 700 公里。第一期 Triple Bay 規劃 8 間奢華度假村，Rosewood、Four Seasons、Six Senses、Equinox 等品牌已陸續開幕，Foster + Partners 也參與設計。',
+  body:[
+    { h:'Amaala 在哪裡，想做什麼？', p:[
+      '根據《Wallpaper*》12月3日報導，Amaala 位於吉達以北約 700 公里處，是塔布克（Tabuk）地區崎嶇山脈與紅海碧藍海水交會的一段海岸線。開發商是 Red Sea Global，屬於沙烏地「2030 願景」計畫的一環。',
+      '它是紅海計畫（The Red Sea）的姊妹案，後者已有 Nujuma（麗思卡爾頓保留地）與 Shebara 等度假村。兩者都強調再生式旅遊與自然環境，Amaala 則把目標放在成為全球養生與長壽目的地，讓奢華住宿、預防醫學、戶外活動與海洋保育並存。'] },
+    { h:'第一期 Triple Bay 有什麼內容？', p:[
+      '第一期叫 Triple Bay，沿著一連串有遮蔽的海灣展開，規劃 8 間奢華度假村、住宅社區、碼頭、遊艇俱樂部與濱水小鎮。參與的建築名字包括 Foster + Partners、HKS 與 Antonio Citterio Patricia Viel，整個開發案本身就是一個設計目的地。',
+      '報導也提到，整個開發區預計以再生能源運轉。'] },
+    { h:'哪些飯店已經開幕？', p:[
+      'Rosewood 佔地 40 公頃，海岸線大致維持原貌，外圍有珊瑚礁環繞，度假村在岸邊鑿出兩座天然海水岩石池，並設有品牌的 Asaya 養生中心。Four Seasons 則有花園、5 座游泳池、6 間餐廳與 900 公尺可游泳的沙灘。',
+      'Nammos 是該品牌在希臘以外的第一間飯店，室內由 Lázaro Rosa-Violán Studio 與 Elastic Architects 操刀，附 Nammos 餐廳與海灘俱樂部，把米克諾斯島的海灘派對風格帶到紅海。紐約健身品牌 Equinox 的第二間飯店也在這裡，有屋頂鎂離子泳池，客房以睡眠為導向設計，配有晝夜節律燈光、隔音與感溫寢具。'] },
+    { h:'想認真做養生，有哪些選擇？', p:[
+      'Jayasom 是泰國 Chiva-som 的姊妹品牌，推出針對壓力管理、睡眠、減重與長壽的客製課程，結合現代醫學與傳統阿拉伯療法。瑞士的 Clinique La Prairie 則預計從一座由 John Heah 設計的度假村，推出以科學為基礎的預防醫學服務。',
+      'Six Senses 是視覺上最吸睛的開幕之一：低矮的石造建築融入海岸地景，中心矗立一座被風化懸崖與岩穴雕刻的平頂石灰岩。設計團隊是 U+A Architects，室內由 Studio Carter 負責，靈感來自沙烏地傳統海岸村落。'] },
+    { h:'Six Senses 的住宿與水療長什麼樣？', p:[
+      '這間度假村共有 100 間套房與別墅，分布在海灘、山坡與紅樹林潟湖三種環境。室內用天然木材、有質感的表面與層次織物。水療空間的靈感來自沙烏地的沙漠山谷，傾斜高聳的牆面圍出一座有棕櫚、水池與瀑布的綠洲，設施包括蒸氣浴（hammam）、活力池、戶外 Watsu 水療池與生物駭客休息室，另有專屬的長壽中心。'] },
+    { h:'編者按', p:[
+      '原文沒有提供房價、簽證或航班資訊，也沒有說明各度假村的完整開幕時程，出發前請查詢官方最新消息。這座目的地還包括可停靠大型超級遊艇的碼頭、曲線造型的遊艇俱樂部，以及 Foster + Partners 設計的海洋生物研究機構 Corallium，裡面會有一座 900 萬公升的珊瑚礁展示池。對想看中東如何用建築與養生重新包裝旅遊的人，這是值得持續追蹤的一處。'] }
+  ],
+  faq:[
+    ["Amaala 在沙烏地阿拉伯哪裡？", "位於吉達以北約 700 公里的塔布克地區紅海沿岸，是山脈與海水交會的一段海岸線，總面積約 4,200 平方公里，由 Red Sea Global 開發。"],
+    ["Amaala 是什麼樣的度假目的地？", "它定位為全球養生與長壽目的地，結合奢華住宿、預防醫學、戶外活動與海洋保育，屬於沙烏地 2030 願景計畫的一部分。"],
+    ["Amaala 第一期有哪些飯店？", "第一期 Triple Bay 規劃 8 間奢華度假村，已開幕或報導提到的包括 Rosewood、Four Seasons、Nammos、Equinox、Jayasom 與 Six Senses。"],
+    ["Amaala 的 Six Senses 有多少客房？", "共有 100 間套房與別墅，分布在海灘、山坡和紅樹林潟湖，水療區設有蒸氣浴、活力池、戶外 Watsu 水療池與長壽中心。"],
+    ["Corallium 是什麼？", "是 Foster + Partners 設計的海洋生物研究機構，造型取自珊瑚礁，內有實驗室、珊瑚培育區與容量 900 萬公升的珊瑚礁展示池。"]
+  ],
+  facts:[['地點','沙烏地阿拉伯塔布克地區，吉達以北約 700 公里'],['規模','約 4,200 平方公里'],['開發商','Red Sea Global（2030 願景計畫）'],['第一期','Triple Bay，規劃 8 間奢華度假村'],['已報導飯店','Rosewood、Four Seasons、Nammos、Equinox、Six Senses']]
+},
 // 來源已查證：2026-12-06
 {
   id:'copenhagen-kai-water-culture-house-2026', region:'DENMARK', date:'2026.12.05', place:'哥本哈根，丹麥',
