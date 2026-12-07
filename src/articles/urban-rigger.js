@@ -11,12 +11,13 @@
 // 造訪時間：1 月（Nomo 2026-11-20 確認）
 // 照片（2026-12-07 Nomo 提供，無 EXIF，6 張全用）：首圖＝D941952A（淺藍那座正面）；直式縮圖同一張裁 3:4（img/urban-rigger.jpg，cardV）；
 //   橫式縮圖同首圖（不另設 cardH）。pier＝BEB2D6AB、grey＝0269269D、sign＝77BB963A、green＝B9895477（4:3）、swans＝5DE2809D
-//   依托馬爾做法不放圖說，只寫 alt
+//   依托馬爾做法不放圖說，只寫 alt；grey／sign 原本並排被裁 3:4，Nomo 12-07 要求不裁、改兩張橫式滿版
 POST_DETAIL['urban-rigger'] = {
   seoTitle:'哥本哈根 Urban Rigger：BIG 用貨櫃蓋的漂浮學生宿舍，住在港口上的平價海景房',
   dek:'Urban Rigger 是丹麥建築師 Bjarke Ingels 和他的事務所 BIG 設計的漂浮學生宿舍，2016 年第一座進駐哥本哈根港，現在 Refshaleøen 水岸已有 6 座、住了約 100 名學生。每座用 9 個貨櫃排成一圈、疊成兩層，中間圍出共享花園，屋頂有太陽能板和露台，從海水取熱供暖。它用港口閒置的水面，讓學生用合理的租金住進看得到海的房間。',
   updated:'2026-12-07',
   cover:'img/urban-rigger/cover.jpg',
+  coverPos:'50% 65%',  // 主圖往上移 15%、多露水面（Nomo 12-07）
   cardV:true,
   place:{
     alt:['Urban Rigger','BIG Urban Rigger','Bjarke Ingels floating housing','漂浮學生宿舍'],
@@ -29,7 +30,8 @@ POST_DETAIL['urban-rigger'] = {
     { t:'h', id:'why', text:'為什麼要把宿舍蓋在水上' },
     { t:'p', text:'Urban Rigger 源於居住正義的初衷。哥本哈根和很多歐洲大城市一樣，學生宿舍一位難求，房租又貴得嚇人。城市裡的土地很貴，港口卻有大片閒置的水面，如果把房子蓋在水上，就能用合理的價格，讓學生住進舒服的地方，而且還留在市中心附近。' },
     { t:'p', text:'2016 年，第一座全尺寸的 Urban Rigger 進駐哥本哈根港。學生反應熱烈，原型後來擴大成一整個水上社區，落腳在舊造船廠所在的 Refshaleøen 水岸。現在共有 6 座 Rigger，每座 12 間套房，住了大約 100 名學生。' },
-    { t:'pair', imgs:['img/urban-rigger/grey.jpg','img/urban-rigger/sign.jpg'], alts:['Urban Rigger 灰藍色貨櫃模組，上層側面漆著六角形標誌，下層有通往入口的金屬棧橋','Urban Rigger 旁的出租招牌寫著 STUDENT APARTMENTS FOR RENT，後面是疊成兩層的灰藍色貨櫃'] },
+    { t:'img', size:'wide', src:'img/urban-rigger/grey.jpg', alt:'Urban Rigger 灰藍色貨櫃模組，上層側面漆著六角形標誌，下層有通往入口的金屬棧橋' },
+    { t:'img', size:'wide', src:'img/urban-rigger/sign.jpg', alt:'Urban Rigger 旁的出租招牌寫著 STUDENT APARTMENTS FOR RENT，後面是疊成兩層的灰藍色貨櫃' },
     { t:'h', id:'design', text:'九個貨櫃排成一圈' },
     { t:'p', text:'設計它的是丹麥建築師 Bjarke Ingels 和他的事務所 BIG。建築本體是廢棄的貨櫃，每座用 9 個貨櫃上下錯開、排成一圈，疊成兩層，中間自然圍出一個天井，變成住戶共享的花園。每間套房都有自己的臥室、浴室和廚房，一整面落地大窗負責採光、通風，也負責看無敵海景。' },
     { t:'p', text:'這幾座 Rigger 漆成不同的顏色，淺藍、灰藍、深綠並排在港邊，保留貨櫃原本的瓦楞鐵皮。為了不讓隔熱層吃掉室內空間，貨櫃內側貼的是 NASA 開發的超薄氣凝膠。' },
