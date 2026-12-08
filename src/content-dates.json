@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "32c8b1e0cbc79f5e78307308210ac73833daa9565facc28148d3b572d1021dae",
-    "date": "2026-12-07"
+    "hash": "596498855e36a35d31afd7f8fbdfe311f50cb81902be4c50e8cdb5c2222128bd",
+    "date": "2026-12-08"
   },
   "/stories/dolomiti-winter/": {
     "hash": "299a374d15d6c2896ec0b4f3bb3c343b2c9eb9edc5b4c12d7ddfa5914ea33255",
@@ -464,16 +464,16 @@
     "date": "2026-12-07"
   },
   "/news/rapa-nui/": {
-    "hash": "fbbd451459d123ac1d58d3d1fb1931f82e138c715a48b486460a9c0591bb7e17",
-    "date": "2026-12-06"
+    "hash": "6ad67b1db17f7aae0b89f90993a43d47efe4c62c97620fa120175aeae68f0eca",
+    "date": "2026-12-08"
   },
   "/news/chiricahua/": {
-    "hash": "fb8144b371696c27f0d3e33fd13cae6d2a0b2d7b9c0b9d6e8c619d7bc55047fb",
-    "date": "2026-12-07"
+    "hash": "5160962275967e98c8efa1ca8ec6b4fbbdf49a9308d50812bcde0e4f18a5b793",
+    "date": "2026-12-08"
   },
   "/news/beautiful-shops/": {
-    "hash": "222ef43ebafc11720a8ddba5aab7898ea8de400632c41ecf0dc048e1931e2d76",
-    "date": "2026-12-07"
+    "hash": "21a0219bbb7ec6b6fe450b16764eeb7281748246296ded490a250b7043d6292c",
+    "date": "2026-12-08"
   },
   "/category/architecture/": {
     "hash": "8a2b333252e5dfca2a883078bf135990f584f08ec8cfbb4c5f0e9a9200948dde",
@@ -604,12 +604,12 @@
     "date": "2026-12-07"
   },
   "/news/": {
-    "hash": "40c10e6400b94b82ece05aa36699ab0dae54817c6e90a141a428652f2f19acae",
-    "date": "2026-12-07"
+    "hash": "b35ba7a64c68bf98129d07efa14229c999dc70009b42b5f74f5dd2ced2f288bc",
+    "date": "2026-12-08"
   },
   "/news/archive/": {
-    "hash": "afa3eba0647108eac3e42bb65bd34b29f879a56a95882f637547ba1826230743",
-    "date": "2026-12-07"
+    "hash": "ee4776736c0789e88afaa95c95c9b3a80d55950d5c68a722fb1cf5bc3fbf0d19",
+    "date": "2026-12-08"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "bea52b7e1319dda33b9222b22cd6d15d6958f698cd4f59cb56b5e5ba5e6e1d53",
-    "date": "2026-12-07"
+    "hash": "9272bb88ca45ce60fb4d94f257630c84135a74f7620ead15d1c8a3d408d3f608",
+    "date": "2026-12-08"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1382,5 +1382,13 @@
   "/news/amaala-saudi-wellness-destination-2026/": {
     "hash": "cd99800e4f627d71a98c0b9256a685ea1946acaf67204b8e6a76ff90893d39df",
     "date": "2026-12-07"
+  },
+  "news:cortina-le-graal-hotel-2026": {
+    "hash": "6982b4d580f657ea189307ff2ff3922c928967b715ff711ca41010df11325bf1",
+    "date": "2026-12-07"
+  },
+  "/news/cortina-le-graal-hotel-2026/": {
+    "hash": "269c1bd7a4c35a0c39cf18cfda5a4cb8ba21900c091a153f19adf7f1d87f232f",
+    "date": "2026-12-08"
   }
 }
