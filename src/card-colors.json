@@ -1,0 +1,1322 @@
+{
+ "dolomiti-winter": {
+  "side": {
+   "file": "img/dolomiti-winter.jpg",
+   "stamp": "229885:1794980857784",
+   "L": 75.4,
+   "a": 1.7,
+   "b": -8.2,
+   "C": 8.8,
+   "busy": 6.1
+  }
+ },
+ "aomori-top10": {
+  "side": {
+   "file": "img/aomori-top10.jpg",
+   "stamp": "224209:1794850754589",
+   "L": 68.6,
+   "a": 6.7,
+   "b": 0.7,
+   "C": 12.5,
+   "busy": 14.6
+  }
+ },
+ "geibikei": {
+  "side": {
+   "file": "img/geibikei.jpg",
+   "stamp": "1645292:1794850755065",
+   "L": 33.3,
+   "a": 1.2,
+   "b": -9.3,
+   "C": 13,
+   "busy": 12.3
+  }
+ },
+ "aomori-museum": {
+  "side": {
+   "file": "img/aomori-museum.jpg",
+   "stamp": "150944:1794850755561",
+   "L": 53.9,
+   "a": -0.6,
+   "b": -2.2,
+   "C": 4.7,
+   "busy": 5.1
+  },
+  "big": {
+   "file": "img/aomori-museum/cover-01.jpg",
+   "stamp": "166787:1794850753882",
+   "L": 59.3,
+   "a": -0.7,
+   "b": -2.8,
+   "C": 5.3,
+   "busy": 5.9
+  }
+ },
+ "seiryuji": {
+  "side": {
+   "file": "img/seiryuji.jpg",
+   "stamp": "571012:1794850755270",
+   "L": 53.8,
+   "a": 1.3,
+   "b": -3.8,
+   "C": 4.1,
+   "busy": 1
+  },
+  "big": {
+   "file": "img/seiryuji/cover.jpg",
+   "stamp": "2311902:1794850755540",
+   "L": 53.7,
+   "a": 1.4,
+   "b": -4.6,
+   "C": 4.9,
+   "busy": 2.1
+  }
+ },
+ "hoshino-oirase": {
+  "side": {
+   "file": "img/hoshino-oirase.jpg",
+   "stamp": "602302:1794850755555",
+   "L": 41.7,
+   "a": 3,
+   "b": -3,
+   "C": 22.6,
+   "busy": 25
+  }
+ },
+ "towada": {
+  "side": {
+   "file": "img/towada.jpg",
+   "stamp": "999910:1794850755567",
+   "L": 34.5,
+   "a": 0.6,
+   "b": 1.1,
+   "C": 4.9,
+   "busy": 5.9
+  },
+  "big": {
+   "file": "img/towada/cover-02.jpg",
+   "stamp": "1009801:1794850755369",
+   "L": 27.1,
+   "a": -1.3,
+   "b": 1.3,
+   "C": 5.8,
+   "busy": 6.7
+  }
+ },
+ "oirase": {
+  "side": {
+   "file": "img/oirase.jpg",
+   "stamp": "1249184:1794850755290",
+   "L": 52,
+   "a": 0.3,
+   "b": -3.4,
+   "C": 4,
+   "busy": 2.9
+  }
+ },
+ "tohoku-luxun": {
+  "side": {
+   "file": "img/tohoku-luxun.jpg",
+   "stamp": "1214571:1794850755546",
+   "L": 38,
+   "a": 3.4,
+   "b": -3.4,
+   "C": 10.4,
+   "busy": 11.3
+  }
+ },
+ "kaneja": {
+  "side": {
+   "file": "img/kaneja.jpg",
+   "stamp": "399006:1795589864752",
+   "L": 72.5,
+   "a": 1,
+   "b": -2.8,
+   "C": 4,
+   "busy": 5.8
+  },
+  "big": {
+   "file": "img/kaneja/cover-03.jpg",
+   "stamp": "872982:1794850755042",
+   "L": 41.4,
+   "a": 10.8,
+   "b": 8.2,
+   "C": 16,
+   "busy": 17.2
+  }
+ },
+ "yamadera": {
+  "side": {
+   "file": "img/yamadera.jpg",
+   "stamp": "688145:1794850755305",
+   "L": 71,
+   "a": 1.2,
+   "b": 1.5,
+   "C": 3.3,
+   "busy": 4.6
+  },
+  "big": {
+   "file": "img/yamadera/cover3.jpg",
+   "stamp": "348319:1794850754776",
+   "L": 70.4,
+   "a": 0.9,
+   "b": 1.6,
+   "C": 3.5,
+   "busy": 5
+  }
+ },
+ "sagrada-familia-2": {
+  "side": {
+   "file": "img/sagrada-familia-2.jpg",
+   "stamp": "322875:1794850755385",
+   "L": 36.2,
+   "a": -1,
+   "b": 0.7,
+   "C": 6.7,
+   "busy": 8.6
+  }
+ },
+ "sagrada-familia": {
+  "side": {
+   "file": "img/sagrada-familia.jpg",
+   "stamp": "587050:1794850755296",
+   "L": 57.2,
+   "a": 8,
+   "b": 15.9,
+   "C": 19.2,
+   "busy": 16.4
+  },
+  "big": {
+   "file": "img/sagrada-familia.jpg",
+   "stamp": "587050:1794850755296",
+   "L": 56.5,
+   "a": 7.4,
+   "b": 14,
+   "C": 18.6,
+   "busy": 18.2
+  }
+ },
+ "nagoya-zokei": {
+  "side": {
+   "file": "img/nagoya-zokei.jpg",
+   "stamp": "480863:1794850755551",
+   "L": 32.7,
+   "a": 0,
+   "b": -0.1,
+   "C": 0.3,
+   "busy": 0.5
+  }
+ },
+ "hotei-daibutsu": {
+  "side": {
+   "file": "img/hotei-daibutsu.jpg",
+   "stamp": "293181:1794850755444",
+   "L": 41.4,
+   "a": -2.6,
+   "b": -3.7,
+   "C": 12.9,
+   "busy": 14.1
+  },
+  "big": {
+   "file": "img/hotei-daibutsu/cover.jpg",
+   "stamp": "316205:1794850754429",
+   "L": 38.3,
+   "a": -2.5,
+   "b": -5.6,
+   "C": 13.9,
+   "busy": 14.9
+  }
+ },
+ "nagoya-morning": {
+  "side": {
+   "file": "img/nagoya-morning.jpg",
+   "stamp": "214929:1794850755571",
+   "L": 48.5,
+   "a": 11.2,
+   "b": 26.6,
+   "C": 31.5,
+   "busy": 22.4
+  }
+ },
+ "tokyo-kaminarimon": {
+  "side": {
+   "file": "img/tokyo-kaminarimon.jpg",
+   "stamp": "263867:1794850755575",
+   "L": 42.3,
+   "a": 6,
+   "b": 2.3,
+   "C": 9.4,
+   "busy": 11.2
+  },
+  "big": {
+   "file": "img/tokyo-kaminarimon/cover.jpg",
+   "stamp": "310724:1794850754214",
+   "L": 37.3,
+   "a": 6.1,
+   "b": 2.8,
+   "C": 9.4,
+   "busy": 10.8
+  }
+ },
+ "tokyo-tower": {
+  "side": {
+   "file": "img/tokyo-tower.jpg",
+   "stamp": "149300:1794850755284",
+   "L": 4.2,
+   "a": 2.8,
+   "b": 1.3,
+   "C": 5.5,
+   "busy": 13.6
+  },
+  "big": {
+   "file": "img/tokyo-tower/01.jpg",
+   "stamp": "222207:1794850754236",
+   "L": 3.6,
+   "a": 2.9,
+   "b": 1.9,
+   "C": 5.2,
+   "busy": 13.5
+  }
+ },
+ "izu": {
+  "side": {
+   "file": "img/izu.jpg",
+   "stamp": "870384:1794850755208",
+   "L": 28,
+   "a": 4.5,
+   "b": 19.1,
+   "C": 21.2,
+   "busy": 13.5
+  }
+ },
+ "terme-di-caracalla": {
+  "side": {
+   "file": "img/terme-di-caracalla.jpg",
+   "stamp": "443927:1794850755056",
+   "L": 41.1,
+   "a": 3.9,
+   "b": 3.9,
+   "C": 13.5,
+   "busy": 14.4
+  }
+ },
+ "porta-santa": {
+  "side": {
+   "file": "img/porta-santa.jpg",
+   "stamp": "247712:1795079992801",
+   "L": 58.9,
+   "a": 1.3,
+   "b": 2.4,
+   "C": 21.2,
+   "busy": 22.7
+  },
+  "big": {
+   "file": "img/porta-santa/cover.jpg",
+   "stamp": "431485:1794850754799",
+   "L": 36.1,
+   "a": 2.8,
+   "b": -1.4,
+   "C": 6.6,
+   "busy": 7.8
+  }
+ },
+ "alberobello": {
+  "side": {
+   "file": "img/alberobello.jpg",
+   "stamp": "397713:1794998735843",
+   "L": 42.6,
+   "a": 1.6,
+   "b": -8.9,
+   "C": 10,
+   "busy": 7.1
+  },
+  "big": {
+   "file": "img/alberobello/cover-v.jpg",
+   "stamp": "1056367:1794887993808",
+   "L": 50.5,
+   "a": 1.2,
+   "b": -6.3,
+   "C": 7.5,
+   "busy": 7.2
+  }
+ },
+ "matera": {
+  "side": {
+   "file": "img/matera.jpg",
+   "stamp": "247633:1794850755280",
+   "L": 47.8,
+   "a": 10.3,
+   "b": 5.3,
+   "C": 14.7,
+   "busy": 11.3
+  },
+  "big": {
+   "file": "img/matera/hero-desktop.jpg",
+   "stamp": "509156:1795414695428",
+   "L": 47.9,
+   "a": 8.1,
+   "b": 5,
+   "C": 12.3,
+   "busy": 9.8
+  }
+ },
+ "taormina": {
+  "side": {
+   "file": "img/taormina/portrait-evening.jpg",
+   "stamp": "874500:1795412575270",
+   "L": 50.8,
+   "a": 2.6,
+   "b": 11.5,
+   "C": 13.3,
+   "busy": 11.2
+  }
+ },
+ "siracusa": {
+  "side": {
+   "file": "img/siracusa/portrait-sea-alley.jpg",
+   "stamp": "817426:1795412856574",
+   "L": 44.1,
+   "a": 1.8,
+   "b": 6.8,
+   "C": 9.5,
+   "busy": 10.1
+  }
+ },
+ "ear-of-dionysius": {
+  "side": {
+   "file": "img/ear-of-dionysius.jpg",
+   "stamp": "228367:1795593261857",
+   "L": 24.8,
+   "a": 1,
+   "b": -9.4,
+   "C": 12.6,
+   "busy": 17.4
+  },
+  "big": {
+   "file": "img/ear-of-dionysius/cover.jpg",
+   "stamp": "1916062:1794850754500",
+   "L": 53.5,
+   "a": -0.1,
+   "b": 3.7,
+   "C": 7.8,
+   "busy": 9.5
+  }
+ },
+ "etna": {
+  "side": {
+   "file": "img/etna.jpg",
+   "stamp": "335317:1794850754414",
+   "L": 43.9,
+   "a": 7.3,
+   "b": -27.6,
+   "C": 28.9,
+   "busy": 9.2
+  }
+ },
+ "catania": {
+  "side": {
+   "file": "img/catania.jpg",
+   "stamp": "433493:1794895166220",
+   "L": 39.1,
+   "a": 4.4,
+   "b": 13.2,
+   "C": 20,
+   "busy": 23.4
+  },
+  "big": {
+   "file": "img/catania/cover.jpg",
+   "stamp": "881052:1794895166060",
+   "L": 39.7,
+   "a": 3.4,
+   "b": 8.3,
+   "C": 19.7,
+   "busy": 25.4
+  }
+ },
+ "tivoli": {
+  "side": {
+   "file": "img/tivoli.jpg",
+   "stamp": "490430:1794850755300",
+   "L": 44.6,
+   "a": -2.2,
+   "b": -0.5,
+   "C": 8.8,
+   "busy": 10.9
+  },
+  "big": {
+   "file": "img/tivoli/hero-desktop.jpg",
+   "stamp": "866143:1795414695727",
+   "L": 47.2,
+   "a": -2.4,
+   "b": -1.5,
+   "C": 8.5,
+   "busy": 10
+  }
+ },
+ "scala-santa": {
+  "side": {
+   "file": "img/scala-santa.jpg",
+   "stamp": "318446:1794895939771",
+   "L": 44.6,
+   "a": 11,
+   "b": 33.7,
+   "C": 35.6,
+   "busy": 9.7
+  },
+  "big": {
+   "file": "img/scala-santa/cover.jpg",
+   "stamp": "623555:1794895936510",
+   "L": 48.1,
+   "a": 9.7,
+   "b": 31.2,
+   "C": 32.9,
+   "busy": 10.6
+  }
+ },
+ "borghese": {
+  "side": {
+   "file": "img/borghese.jpg",
+   "stamp": "174032:1794897469946",
+   "L": 29.2,
+   "a": 4,
+   "b": 9.9,
+   "C": 10.8,
+   "busy": 6.1
+  },
+  "big": {
+   "file": "img/borghese/cover.jpg",
+   "stamp": "358645:1794896910411",
+   "L": 24.3,
+   "a": 3.8,
+   "b": 8.8,
+   "C": 9.8,
+   "busy": 6.1
+  }
+ },
+ "moses": {
+  "side": {
+   "file": "img/moses.jpg",
+   "stamp": "201359:1794899188290",
+   "L": 34.3,
+   "a": 6.2,
+   "b": 12.1,
+   "C": 13.6,
+   "busy": 4.2
+  },
+  "big": {
+   "file": "img/moses/cover.jpg",
+   "stamp": "438339:1794899183597",
+   "L": 30.3,
+   "a": 5.8,
+   "b": 10.8,
+   "C": 12.4,
+   "busy": 4.5
+  }
+ },
+ "hengchun": {
+  "side": {
+   "file": "img/hengchun.jpg",
+   "stamp": "424850:1794915488940",
+   "L": 19.4,
+   "a": -4,
+   "b": 4.9,
+   "C": 8.3,
+   "busy": 9.3
+  }
+ },
+ "caravaggio": {
+  "side": {
+   "file": "img/caravaggio.jpg",
+   "stamp": "355984:1794916013674",
+   "L": 33.9,
+   "a": 11.2,
+   "b": 28.7,
+   "C": 32.2,
+   "busy": 19.2
+  }
+ },
+ "aoi-celestie": {
+  "side": {
+   "file": "img/aoi-celestie.jpg",
+   "stamp": "328265:1794918989011",
+   "L": 56.6,
+   "a": -1.6,
+   "b": 0.1,
+   "C": 6.1,
+   "busy": 11.4
+  },
+  "big": {
+   "file": "img/aoi-celestie/cover.jpg",
+   "stamp": "876732:1794918978128",
+   "L": 56.3,
+   "a": -1.1,
+   "b": 0.3,
+   "C": 4.2,
+   "busy": 9.3
+  }
+ },
+ "aventine": {
+  "side": {
+   "file": "img/aventine.jpg",
+   "stamp": "99064:1794916789389",
+   "L": 8.4,
+   "a": 0.2,
+   "b": 0,
+   "C": 2.2,
+   "busy": 5.8
+  },
+  "big": {
+   "file": "img/aventine/cover.jpg",
+   "stamp": "219062:1794916786441",
+   "L": 5.5,
+   "a": 0.1,
+   "b": 0,
+   "C": 1.5,
+   "busy": 4.6
+  }
+ },
+ "louvre-pyramid": {
+  "side": {
+   "file": "img/louvre-pyramid.jpg",
+   "stamp": "346441:1794932921966",
+   "L": 44,
+   "a": 0,
+   "b": 0,
+   "C": 0,
+   "busy": 0
+  },
+  "big": {
+   "file": "img/louvre-pyramid/cover.jpg",
+   "stamp": "608452:1794932921239",
+   "L": 52.3,
+   "a": 0,
+   "b": 0,
+   "C": 0,
+   "busy": 0
+  }
+ },
+ "byrne-portugal": {
+  "side": {
+   "file": "img/byrne-portugal.jpg",
+   "stamp": "264033:1794919305203",
+   "L": 54.2,
+   "a": 6.4,
+   "b": -6.3,
+   "C": 21.3,
+   "busy": 21.4
+  }
+ },
+ "berlengas": {
+  "side": {
+   "file": "img/berlengas.jpg",
+   "stamp": "336656:1794933885571",
+   "L": 48.4,
+   "a": 5.9,
+   "b": 7.5,
+   "C": 11.1,
+   "busy": 8.4
+  },
+  "big": {
+   "file": "img/berlengas/cover.jpg",
+   "stamp": "896100:1794933885136",
+   "L": 54.5,
+   "a": 4.4,
+   "b": 5.3,
+   "C": 9,
+   "busy": 8.8
+  }
+ },
+ "munch": {
+  "side": {
+   "file": "img/munch.jpg",
+   "stamp": "436033:1795248345715",
+   "L": 51.3,
+   "a": 0,
+   "b": 0,
+   "C": 0,
+   "busy": 0
+  },
+  "big": {
+   "file": "img/munch/cover.jpg",
+   "stamp": "436033:1795248345715",
+   "L": 49.3,
+   "a": 0,
+   "b": 0,
+   "C": 0,
+   "busy": 0
+  }
+ },
+ "the-twist": {
+  "side": {
+   "file": "img/the-twist.jpg",
+   "stamp": "1459114:1795270723467",
+   "L": 39.7,
+   "a": -6.3,
+   "b": 11.7,
+   "C": 15.2,
+   "busy": 13.8
+  }
+ },
+ "under": {
+  "side": {
+   "file": "img/under.jpg",
+   "stamp": "331921:1795265489654",
+   "L": 26.3,
+   "a": -7.6,
+   "b": -1.3,
+   "C": 16.6,
+   "busy": 19.7
+  }
+ },
+ "kunstsilo": {
+  "side": {
+   "file": "img/kunstsilo.jpg",
+   "stamp": "636806:1795253884941",
+   "L": 53.8,
+   "a": 8.4,
+   "b": -25.2,
+   "C": 28.7,
+   "busy": 28.8
+  },
+  "big": {
+   "file": "img/kunstsilo/cover-waterfront.jpg",
+   "stamp": "636806:1795253884934",
+   "L": 49.2,
+   "a": 10.4,
+   "b": -28,
+   "C": 31.8,
+   "busy": 30.8
+  }
+ },
+ "kilden": {
+  "side": {
+   "file": "img/kilden.jpg",
+   "stamp": "892569:1795274390518",
+   "L": 41.8,
+   "a": 8.8,
+   "b": 4.4,
+   "C": 24.6,
+   "busy": 24.8
+  }
+ },
+ "preikestolen": {
+  "side": {
+   "file": "img/preikestolen/portrait-tight.jpg",
+   "stamp": "595390:1795359124336",
+   "L": 50.4,
+   "a": 1.3,
+   "b": -3.8,
+   "C": 7.2,
+   "busy": 7.8
+  },
+  "big": {
+   "file": "img/preikestolen/summit-portrait.jpg",
+   "stamp": "599375:1795317937596",
+   "L": 64.9,
+   "a": 1,
+   "b": -4.4,
+   "C": 6.3,
+   "busy": 6.8
+  }
+ },
+ "stavanger": {
+  "side": {
+   "file": "img/stavanger.jpg",
+   "stamp": "767674:1795318726505",
+   "L": 49.3,
+   "a": 2.7,
+   "b": -22.3,
+   "C": 23,
+   "busy": 18
+  }
+ },
+ "bergen": {
+  "side": {
+   "file": "img/bergen/bryggen.jpg",
+   "stamp": "291251:1795359371234",
+   "L": 62.2,
+   "a": 7.9,
+   "b": 7.6,
+   "C": 13.4,
+   "busy": 16.5
+  }
+ },
+ "lofoten-stockfish": {
+  "side": {
+   "file": "img/lofoten-stockfish.jpg",
+   "stamp": "1006193:1795339843703",
+   "L": 47.8,
+   "a": 2.4,
+   "b": 3.7,
+   "C": 12.5,
+   "busy": 13.5
+  }
+ },
+ "volandstind": {
+  "side": {
+   "file": "img/volandstind.jpg",
+   "stamp": "773574:1795339653648",
+   "L": 43.5,
+   "a": -0.3,
+   "b": -19.9,
+   "C": 22.4,
+   "busy": 16.7
+  },
+  "big": {
+   "file": "img/volandstind/cover.jpg",
+   "stamp": "773574:1795339650717",
+   "L": 43.1,
+   "a": 0.1,
+   "b": -24.6,
+   "C": 26.4,
+   "busy": 17
+  }
+ },
+ "reinebringen": {
+  "side": {
+   "file": "img/reinebringen.jpg",
+   "stamp": "784155:1795360144692",
+   "L": 34.4,
+   "a": 1.2,
+   "b": -18.4,
+   "C": 24.5,
+   "busy": 20.1
+  }
+ },
+ "trevarefabrikken": {
+  "side": {
+   "file": "img/trevarefabrikken/rock-sauna.jpg",
+   "stamp": "926568:1795360846831",
+   "L": 47.2,
+   "a": 0.8,
+   "b": 3.9,
+   "C": 8.5,
+   "busy": 8.9
+  }
+ },
+ "salzburg": {
+  "side": {
+   "file": "img/salzburg.jpg",
+   "stamp": "543957:1795503608431",
+   "L": 57.7,
+   "a": 1.1,
+   "b": -1.2,
+   "C": 6.2,
+   "busy": 7.6
+  }
+ },
+ "hallstatt": {
+  "side": {
+   "file": "img/hallstatt.jpg",
+   "stamp": "470829:1795518509345",
+   "L": 57.5,
+   "a": 2.6,
+   "b": -6.3,
+   "C": 7.9,
+   "busy": 6.3
+  }
+ },
+ "vienna-christmas": {
+  "side": {
+   "file": "img/vienna-christmas.jpg",
+   "stamp": "363365:1795185899195",
+   "L": 26.7,
+   "a": 5.3,
+   "b": 14.9,
+   "C": 17.2,
+   "busy": 16.9
+  }
+ },
+ "koenigssee": {
+  "side": {
+   "file": "img/koenigssee.jpg",
+   "stamp": "380882:1795604715856",
+   "L": 39.2,
+   "a": -2.2,
+   "b": 0.7,
+   "C": 4.3,
+   "busy": 4.2
+  }
+ },
+ "eiskapelle": {
+  "side": {
+   "file": "img/eiskapelle.jpg",
+   "stamp": "528552:1795601608919",
+   "L": 37.3,
+   "a": 2.9,
+   "b": -7,
+   "C": 8.1,
+   "busy": 5.5
+  }
+ },
+ "como-christmas": {
+  "side": {
+   "file": "img/como-christmas.jpg",
+   "stamp": "303054:1795597495576",
+   "L": 31.8,
+   "a": 8.3,
+   "b": -11.7,
+   "C": 19.3,
+   "busy": 28.6
+  }
+ },
+ "budapest-parliament": {
+  "side": {
+   "file": "img/budapest-parliament.jpg",
+   "stamp": "287665:1795755277651",
+   "L": 45.8,
+   "a": 2.8,
+   "b": -4.7,
+   "C": 9.1,
+   "busy": 10
+  }
+ },
+ "szentendre": {
+  "side": {
+   "file": "img/szentendre.jpg",
+   "stamp": "405939:1795764782266",
+   "L": 31.8,
+   "a": 2.4,
+   "b": -9.6,
+   "C": 13.1,
+   "busy": 16
+  }
+ },
+ "vienna-library": {
+  "side": {
+   "file": "img/vienna-library.jpg",
+   "stamp": "572919:1795773808941",
+   "L": 38.4,
+   "a": 6.6,
+   "b": 20.7,
+   "C": 22.6,
+   "busy": 9.8
+  },
+  "big": {
+   "file": "img/vienna-library/cover.jpg",
+   "stamp": "687431:1795773808496",
+   "L": 41.4,
+   "a": 5.8,
+   "b": 17.4,
+   "C": 19.7,
+   "busy": 11.1
+  }
+ },
+ "secession": {
+  "side": {
+   "file": "img/secession.jpg",
+   "stamp": "231964:1795796882716",
+   "L": 73.5,
+   "a": -0.3,
+   "b": 4.3,
+   "C": 6.1,
+   "busy": 9.9
+  }
+ },
+ "hundertwasser": {
+  "side": {
+   "file": "img/hundertwasser.jpg",
+   "stamp": "477761:1795800452930",
+   "L": 61.8,
+   "a": 1.4,
+   "b": -1.5,
+   "C": 10.9,
+   "busy": 13.5
+  }
+ },
+ "belvedere": {
+  "side": {
+   "file": "img/belvedere.jpg",
+   "stamp": "400794:1795941154176",
+   "L": 64.2,
+   "a": -0.2,
+   "b": -0.5,
+   "C": 4,
+   "busy": 4.8
+  }
+ },
+ "belvedere-klimt": {
+  "side": {
+   "file": "img/belvedere-klimt.jpg",
+   "stamp": "255450:1795946153933",
+   "L": 56.4,
+   "a": -0.6,
+   "b": 26,
+   "C": 26.6,
+   "busy": 11.3
+  }
+ },
+ "aufzug-cafe": {
+  "side": {
+   "file": "img/aufzug-cafe.jpg",
+   "stamp": "237493:1795863172415",
+   "L": 46.4,
+   "a": 3.8,
+   "b": 12.2,
+   "C": 19.1,
+   "busy": 21.2
+  }
+ },
+ "ueda-shoji-museum": {
+  "side": {
+   "file": "img/ueda-shoji-museum.jpg",
+   "stamp": "229465:1795673639094",
+   "L": 71.5,
+   "a": -11.4,
+   "b": 1.6,
+   "C": 19.6,
+   "busy": 19.4
+  },
+  "big": {
+   "file": "img/ueda-shoji-museum/cover.jpg",
+   "stamp": "281435:1795673638828",
+   "L": 72.5,
+   "a": -9.6,
+   "b": -3.1,
+   "C": 18.1,
+   "busy": 18
+  }
+ },
+ "izumo-taisha": {
+  "side": {
+   "file": "img/izumo-taisha.jpg",
+   "stamp": "343995:1796024644115",
+   "L": 22.3,
+   "a": 1,
+   "b": 0.8,
+   "C": 3.5,
+   "busy": 4.2
+  }
+ },
+ "adachi-museum": {
+  "side": {
+   "file": "img/adachi-museum.jpg",
+   "stamp": "523113:1795677456763",
+   "L": 46.1,
+   "a": -7.6,
+   "b": 15.6,
+   "C": 17.9,
+   "busy": 13.8
+  }
+ },
+ "tottori-dunes": {
+  "side": {
+   "file": "img/tottori-dunes.jpg",
+   "stamp": "283774:1795689391845",
+   "L": 54.7,
+   "a": 1.1,
+   "b": 10,
+   "C": 16.9,
+   "busy": 14.8
+  }
+ },
+ "nageiredo": {
+  "side": {
+   "file": "img/nageiredo.jpg",
+   "stamp": "678980:1795890272748",
+   "L": 38.7,
+   "a": -2.8,
+   "b": 8.2,
+   "C": 9.5,
+   "busy": 10.5
+  }
+ },
+ "oslo-people": {
+  "side": {
+   "file": "img/oslo-people.jpg",
+   "stamp": "250940:1795953557033",
+   "L": 71.4,
+   "a": -1.5,
+   "b": -5.7,
+   "C": 7.4,
+   "busy": 5.6
+  }
+ },
+ "lofoten-e10": {
+  "side": {
+   "file": "img/lofoten-e10.jpg",
+   "stamp": "372228:1796034405011",
+   "L": 46.5,
+   "a": -2,
+   "b": -21.2,
+   "C": 23.1,
+   "busy": 14.6
+  }
+ },
+ "a-lofoten": {
+  "side": {
+   "file": "img/a-lofoten.jpg",
+   "stamp": "248289:1795952865379",
+   "L": 52.3,
+   "a": 2.2,
+   "b": -8.7,
+   "C": 17.3,
+   "busy": 18.7
+  }
+ },
+ "reine": {
+  "side": {
+   "file": "img/reine.jpg",
+   "stamp": "494361:1795971654807",
+   "L": 48.1,
+   "a": 0.9,
+   "b": -0.2,
+   "C": 1.4,
+   "busy": 3.7
+  }
+ },
+ "henningsvaer": {
+  "side": {
+   "file": "img/henningsvaer.jpg",
+   "stamp": "468073:1796093590005",
+   "L": 54.2,
+   "a": -1.1,
+   "b": -1.9,
+   "C": 13.2,
+   "busy": 16.1
+  }
+ },
+ "pasteis-de-belem": {
+  "side": {
+   "file": "img/pasteis-de-belem.jpg",
+   "stamp": "1090131:1796123302943",
+   "L": 65.4,
+   "a": 5,
+   "b": -2.7,
+   "C": 14.6,
+   "busy": 16.9
+  }
+ },
+ "tram-28": {
+  "side": {
+   "file": "img/tram-28.jpg",
+   "stamp": "575888:1796131374298",
+   "L": 55.6,
+   "a": 1.2,
+   "b": 12.2,
+   "C": 13.4,
+   "busy": 12.3
+  }
+ },
+ "monserrate": {
+  "side": {
+   "file": "img/monserrate.jpg",
+   "stamp": "399677:1796112586782",
+   "L": 51.5,
+   "a": 3.2,
+   "b": 3,
+   "C": 15,
+   "busy": 18.3
+  },
+  "big": {
+   "file": "img/monserrate/cover.jpg",
+   "stamp": "858818:1796112587046",
+   "L": 43.3,
+   "a": 2.2,
+   "b": -10.7,
+   "C": 20.1,
+   "busy": 22.7
+  }
+ },
+ "regaleira": {
+  "side": {
+   "file": "img/regaleira.jpg",
+   "stamp": "412828:1796133776930",
+   "L": 32.3,
+   "a": -0.8,
+   "b": 0.6,
+   "C": 5.4,
+   "busy": 7.1
+  }
+ },
+ "maat": {
+  "side": {
+   "file": "img/maat.jpg",
+   "stamp": "236885:1796190711252",
+   "L": 65.8,
+   "a": 0,
+   "b": 4.3,
+   "C": 5.5,
+   "busy": 6.9
+  }
+ },
+ "champalimaud": {
+  "side": {
+   "file": "img/champalimaud.jpg",
+   "stamp": "246092:1796196929129",
+   "L": 70.2,
+   "a": 1.3,
+   "b": -12.7,
+   "C": 15.6,
+   "busy": 15.2
+  }
+ },
+ "livraria-lello": {
+  "side": {
+   "file": "img/livraria-lello.jpg",
+   "stamp": "426957:1796293318628",
+   "L": 42.9,
+   "a": 7.6,
+   "b": 14.4,
+   "C": 17.4,
+   "busy": 11.8
+  },
+  "big": {
+   "file": "img/livraria-lello/cover.jpg",
+   "stamp": "426957:1796293307181",
+   "L": 45.2,
+   "a": 7.3,
+   "b": 14.8,
+   "C": 18.8,
+   "busy": 14.8
+  }
+ },
+ "bom-jesus": {
+  "side": {
+   "file": "img/bom-jesus.jpg",
+   "stamp": "429015:1796444697388",
+   "L": 52.7,
+   "a": 0.4,
+   "b": -5.9,
+   "C": 10.5,
+   "busy": 14.5
+  },
+  "big": {
+   "file": "img/bom-jesus/cover.jpg",
+   "stamp": "770262:1796444687774",
+   "L": 51.7,
+   "a": 0.9,
+   "b": -8.1,
+   "C": 13.3,
+   "busy": 16.6
+  }
+ },
+ "santa-marta": {
+  "side": {
+   "file": "img/santa-marta.jpg",
+   "stamp": "727950:1796449752241",
+   "L": 34.1,
+   "a": -8.6,
+   "b": 17.8,
+   "C": 20.1,
+   "busy": 14.8
+  }
+ },
+ "obras-do-fidalgo": {
+  "side": {
+   "file": "img/obras-do-fidalgo.jpg",
+   "stamp": "555564:1796485443605",
+   "L": 59.6,
+   "a": 0.2,
+   "b": -1.6,
+   "C": 18.7,
+   "busy": 22.9
+  }
+ },
+ "paiva-arouca": {
+  "side": {
+   "file": "img/paiva-arouca.jpg",
+   "stamp": "805495:1796552893170",
+   "L": 48.3,
+   "a": -2.9,
+   "b": 3.9,
+   "C": 11.8,
+   "busy": 14.2
+  }
+ },
+ "cortegaca": {
+  "side": {
+   "file": "img/cortegaca.jpg",
+   "stamp": "503071:1796488161561",
+   "L": 55.6,
+   "a": -1.1,
+   "b": -9.9,
+   "C": 11.3,
+   "busy": 8.7
+  },
+  "big": {
+   "file": "img/cortegaca/cover.jpg",
+   "stamp": "679633:1796488148784",
+   "L": 59.6,
+   "a": 1.4,
+   "b": -14.3,
+   "C": 15,
+   "busy": 10.6
+  }
+ },
+ "nazare": {
+  "side": {
+   "file": "img/nazare.jpg",
+   "stamp": "150426:1796482817958",
+   "L": 56.9,
+   "a": -0.6,
+   "b": -6,
+   "C": 8.5,
+   "busy": 7.5
+  }
+ },
+ "tomar": {
+  "side": {
+   "file": "img/tomar.jpg",
+   "stamp": "571503:1796550522810",
+   "L": 38.8,
+   "a": 2.5,
+   "b": 12.7,
+   "C": 16.6,
+   "busy": 14.2
+  }
+ },
+ "marvao": {
+  "side": {
+   "file": "img/marvao.jpg",
+   "stamp": "357873:1796568924738",
+   "L": 67.3,
+   "a": 2.1,
+   "b": 10.8,
+   "C": 18.8,
+   "busy": 16.8
+  }
+ },
+ "evora": {
+  "side": {
+   "file": "img/evora.jpg",
+   "stamp": "470423:1796645059140",
+   "L": 49,
+   "a": 1.6,
+   "b": 3.2,
+   "C": 5.9,
+   "busy": 6.8
+  }
+ },
+ "benagil": {
+  "side": {
+   "file": "img/benagil.jpg",
+   "stamp": "819293:1796707569618",
+   "L": 46.4,
+   "a": 3.1,
+   "b": 5,
+   "C": 19.9,
+   "busy": 22.3
+  },
+  "big": {
+   "file": "img/benagil/cover.jpg",
+   "stamp": "1882242:1796707561190",
+   "L": 44.8,
+   "a": 3.4,
+   "b": 3.4,
+   "C": 20.2,
+   "busy": 23.2
+  }
+ },
+ "urban-rigger": {
+  "side": {
+   "file": "img/urban-rigger.jpg",
+   "stamp": "379985:1796647675197",
+   "L": 62.2,
+   "a": -3.3,
+   "b": -8.3,
+   "C": 9.4,
+   "busy": 7.2
+  }
+ }
+}

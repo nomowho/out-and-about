@@ -4,6 +4,7 @@ set -e
 cd "$(dirname "$0")/.."
 node --check src/news-data.js
 node --check src/posts-data.js
+node src/card-colors.cjs || echo "card-colors: skipped (PICK UP keeps last colour data)"
 node src/build.cjs
 # 圖片在 Cloudflare R2（img.nomowho.com）：先把新增或變動的圖片傳上去，再推網頁，避免網頁先上線、圖片還沒到（2026-11-29）
 if grep -q '"imgBase": *"https' src/site.config.json; then node src/sync-images.cjs; fi

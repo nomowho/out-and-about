@@ -11,10 +11,10 @@ const abs = p => SITE + p;
 const read = f => fs.readFileSync(path.join(SRC, f), 'utf8');
 
 /* ── 載入資料 ── */
-const code = ['const POST_DETAIL = {};', read('posts-data.js'), read('news-data.js'), read('series-data.js'), read('stories-data.js'), read('geo-data.js'), read('reels-data.js'), read('english-names.js'), read('season-data.js'),
+const code = ['const POST_DETAIL = {};', read('posts-data.js'), read('news-data.js'), read('series-data.js'), read('stories-data.js'), read('geo-data.js'), read('reels-data.js'), read('english-names.js'), read('season-data.js'), read('pickup-data.js'),
   ...fs.readdirSync(path.join(SRC, 'articles')).filter(f => f.endsWith('.js')).map(f => read('articles/' + f)),
-  ';({ POSTS, NEWS, SERIES, POST_DETAIL, STORIES, CITIES, REELS, EN_NAMES, EN_ENABLED, SEASON })'].join('\n');
-const { POSTS, NEWS, SERIES, POST_DETAIL, STORIES, CITIES, REELS, EN_NAMES, EN_ENABLED, SEASON } = vm.runInNewContext(code);
+  ';({ POSTS, NEWS, SERIES, POST_DETAIL, STORIES, CITIES, REELS, EN_NAMES, EN_ENABLED, SEASON, PICK_CENTER })'].join('\n');
+const { POSTS, NEWS, SERIES, POST_DETAIL, STORIES, CITIES, REELS, EN_NAMES, EN_ENABLED, SEASON, PICK_CENTER } = vm.runInNewContext(code);
 // 旅行資訊最上面加一列「英文名稱」（景點｜城市, 國家；Nomo 2026-11-25）
 for (const p of POSTS) { const d = POST_DETAIL[p.id], e = EN_NAMES[p.id]; if (EN_ENABLED && d && e) { const [spot, city, country] = e; const place = [city, country].filter((x, i, a) => x && a.indexOf(x) === i).join(', '); d.info = [['英文名稱', spot + '｜' + place], ...(d.info || [])]; } }
 function hasCat(p, cat) { return p.cat === cat || (p.extraCats || []).includes(cat); }
@@ -679,18 +679,28 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
 
 <section class="latest box" aria-label="編輯精選">
   <div class="sh"><h2>PICK UP</h2></div>
-  ${(() => { /* PICK UP 隨機（Nomo 12-08）：從有照片、且不在當月 IN SEASON 的文章裡抽；中間大圖只抽封面是直式的。建置時先抽一組寫進 HTML，另附候選池給 site.js 每次開頁重抽 */
-    const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-    const pool = shuffle(POSTS.filter(p => p.photo !== false && !SEASON_IDS.has(p.id)));
-    const port = p => { const c = coverOf(p), d = c && dims(c); return !!(d && d.h > d.w * 1.1); };
-    const fixed = CFG.pickCenter && pool.find(p => p.id === CFG.pickCenter);   /* site.config.json 的 pickCenter 可固定中間那篇 */
-    const bigs = fixed ? [fixed] : pool.filter(port).slice(0, 8);
-    if (!bigs.length) throw new Error('PICK UP: no portrait-cover article for the center card');
-    const sides = pool.slice(0, 20);
-    const big = p => postCard(p, { cls: 'pk-big', cover: true }), side = p => postCard(p, { cls: 'pk-side' });
-    const first = [big(bigs[0]), ...sides.filter(p => p !== bigs[0]).slice(0, FIRST - 1).map(side)].join('');
-    return `<div class="grid" id="picks">${first}</div>
-  <template id="picksPool"><div data-k="big">${bigs.map(big).join('')}</div><div data-k="side">${sides.map(side).join('')}</div></template>`;
+  ${(() => { /* PICK UP 色系配組（Nomo 12-08）：中間大圖只用 pickup-data.js 的主題文章，每張大圖配 4 張平均色最接近的小卡（同組不同地區、顏色太雜的圖不當小卡），
+       由色差最小的組開始收、組與組不重複，最多 8 組；每次建置加一點隨機讓組合輪替。建置時放第 1 組，其餘放 template 給 site.js 每次開頁隨機挑一組。顏色資料：src/card-colors.cjs → card-colors.json */
+    const COL = fs.existsSync(path.join(SRC, 'card-colors.json')) ? JSON.parse(read('card-colors.json')) : {};
+    const dist = (p, q) => Math.sqrt((p.L - q.L) ** 2 + 2.2 * (p.a - q.a) ** 2 + 2.2 * (p.b - q.b) ** 2 + 0.8 * (p.C - q.C) ** 2);
+    const items = POSTS.filter(p => p.photo !== false && !SEASON_IDS.has(p.id) && COL[p.id]);
+    const CEN = new Set(PICK_CENTER), bigs = items.filter(p => CEN.has(p.id) && COL[p.id].big);
+    const jit = new Map(items.map(p => [p.id, 1 + Math.random() * 0.25]));
+    const sides = items.filter(p => COL[p.id].side.busy <= 22);
+    const trial = (c, used) => { const cf = COL[c.id].big, pick = [], areas = new Set([c.area]);
+      for (const x of sides.filter(x => x !== c && !used.has(x.id)).map(x => [x, dist(COL[x.id].side, cf) * jit.get(x.id) + (CEN.has(x.id) ? 6 : 0)]).sort((u, v) => u[1] - v[1]).map(u => u[0])) {
+        if (areas.has(x.area)) continue; pick.push(x); areas.add(x.area); if (pick.length === FIRST - 1) break; }
+      return { c, pick, cost: pick.reduce((t, x) => t + dist(COL[x.id].side, cf), 0) / pick.length * jit.get(c.id) }; };
+    const used = new Set(), groups = [];
+    while (groups.length < 8) {
+      const g = bigs.filter(c => !used.has(c.id)).map(c => trial(c, used)).filter(g => g.pick.length === FIRST - 1).sort((u, v) => u.cost - v.cost)[0];
+      if (!g) break; groups.push(g); [g.c, ...g.pick].forEach(x => used.add(x.id));
+    }
+    if (!groups.length) throw new Error('PICK UP: no colour group could be formed (run node src/card-colors.cjs)');
+    for (let i = groups.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [groups[i], groups[j]] = [groups[j], groups[i]]; }
+    const html = g => [postCard(g.c, { cls: 'pk-big', cardImage: COL[g.c.id].big.file }), ...g.pick.map(x => postCard(x, { cls: 'pk-side' }))].join('');
+    return `<div class="grid" id="picks">${html(groups[0])}</div>
+  <template id="picksPool">${groups.map(g => `<div data-g>${html(g)}</div>`).join('')}</template>`;
   })()}
   <div class="morewrap"><a class="viewmore" href="/stories/">View More　›</a></div>
 </section>

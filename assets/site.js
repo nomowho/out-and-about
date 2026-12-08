@@ -318,15 +318,12 @@
     if ($('seasonNote')) $('seasonNote').textContent = seasonNext.dataset.note;
   }
 
-  /* PICK UP 隨機：每次開頁從候選池重抽 1 篇直式大圖＋4 篇小卡（不重複） */
+  /* PICK UP 色系配組：建置時已配好幾組色調接近的 1 大＋4 小，每次開頁隨機挑一組 */
   var picksPool = $('picksPool'), picksGrid = $('picks');
   if (picksPool && picksGrid) {
-    var shuffle = function (a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
-    var poolOf = function (k) { return shuffle([].slice.call(picksPool.content.querySelectorAll('[data-k="' + k + '"] > .card'))); };
-    var chosen = poolOf('big').slice(0, 1), used = {};
-    chosen.forEach(function (c) { used[c.getAttribute('href')] = 1; });
-    poolOf('side').forEach(function (c) { var h = c.getAttribute('href'); if (chosen.length < 5 && !used[h]) { used[h] = 1; chosen.push(c); } });
-    if (chosen.length === 5) { picksGrid.textContent = ''; chosen.forEach(function (c) { picksGrid.appendChild(document.importNode(c, true)); }); }
+    var groups = picksPool.content.querySelectorAll('[data-g]');
+    var g = groups[Math.floor(Math.random() * groups.length)];
+    if (g && g.children.length === 5) picksGrid.innerHTML = g.innerHTML;
   }
 
   /* PICK UP：預設 5 篇，MORE 每次多約 9 篇（不對稱編排：橫式跨兩欄、直式一欄）。
