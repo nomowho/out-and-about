@@ -892,6 +892,109 @@
       "height": 1278
     }
   ],
+  "img/benagil.jpg": [
+    {
+      "file": "05ac1ab1dfb423cb.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "b559f3472a50ebcd.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/benagil/above.jpg": [
+    {
+      "file": "c609e8a5207c92dc.webp",
+      "width": 720,
+      "height": 1280
+    }
+  ],
+  "img/benagil/arches.jpg": [
+    {
+      "file": "1b1dce85e89b43f0.webp",
+      "width": 720,
+      "height": 1008
+    }
+  ],
+  "img/benagil/boats.jpg": [
+    {
+      "file": "19c8f2de46f475ff.webp",
+      "width": 720,
+      "height": 1106
+    }
+  ],
+  "img/benagil/cliff-beach.jpg": [
+    {
+      "file": "530395008f0a19dc.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/benagil/cliffs.jpg": [
+    {
+      "file": "b8230cf7edb3442d.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/benagil/cover.jpg": [
+    {
+      "file": "870fafb9e51859e5.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/benagil/kayak.jpg": [
+    {
+      "file": "7ddf3b165d15c982.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/benagil/kayaks-above.jpg": [
+    {
+      "file": "6f9b6dc274fd95a4.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/benagil/marina.jpg": [
+    {
+      "file": "314e8a222e9e39e0.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/benagil/plateau.jpg": [
+    {
+      "file": "66c8f108ce584c1e.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/benagil/rim.jpg": [
+    {
+      "file": "d92e0c272ce69904.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/benagil/skylight.jpg": [
+    {
+      "file": "5cb763676ce9d537.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/benagil/village-beach.jpg": [
+    {
+      "file": "bb71ce387e1a48cf.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
   "img/bergen/avenue.jpg": [
     {
       "file": "d7e570c40724ef70.webp",
