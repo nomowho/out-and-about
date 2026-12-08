@@ -101,6 +101,7 @@ function img(src, alt, { lazy = true, sizes = '100vw', cls = '', small = false, 
   const variants = mobile && ((mobileKey && MOBILE_MEDIA[mobileKey]) || MOBILE_MEDIA[rel]);   // mobileKey：首圖用 4:3 裁切的大尺寸版本（optimize-mobile-images.py）
   return variants ? `<picture><source media="(max-width:700px)" type="image/webp" srcset="${variants.map(v => '/assets/mobile-images/' + v.file + ' ' + v.width + 'w').join(', ')}" sizes="${sizes}">${image}</picture>` : image;
 }
+const BIG_SIZES = '(max-width:560px) calc(100vw - 40px), (max-width:1000px) 100vw, 800px';   // PICK UP／IN SEASON 中間大圖：桌機格子約 600px 寬又是直式裁切，宣告 800px 讓瀏覽器載 1080px 以上版本（Nomo 12-08 嫌糊）
 const CARD_SIZES = '(max-width:560px) calc(100vw - 40px), (max-width:1000px) 50vw, 380px';   // 手機卡片左右各 20px 留白，標準確才會選 720px 縮圖（PageSpeed 11-18）
 const thumb = (p, lazy = true) => p.photo === false
   ? `<div class="ph"><span>${p.region.toUpperCase()} · ${p.area}</span><b>${p.zh}</b><i>照片整理中</i></div>`
@@ -671,7 +672,7 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
   </aside>
 </section>
 
-<section class="latest season box" aria-label="當季出發">${(() => { /* IN SEASON 當季出發（Nomo 12-08）：建置時放台北時間當月，另附下個月的版本給 site.js 跨月換上 */ const m = SEASON_M, n = m % 12 + 1; const note = k => `當季出發｜${k} 月・${esc(SEASON[k].note)}`; const cards = k => SEASON[k].ids.map((id, i) => { const p = byId[id]; if (!p || p.photo === false) throw new Error('Invalid IN SEASON article: ' + k + '/' + id); return postCard(p, { cls: i === 0 ? 'pk-big' : 'pk-side', cover: i === 0 }); }).join(''); for (const k of Object.keys(SEASON)) cards(k); return `
+<section class="latest season box" aria-label="當季出發">${(() => { /* IN SEASON 當季出發（Nomo 12-08）：建置時放台北時間當月，另附下個月的版本給 site.js 跨月換上 */ const m = SEASON_M, n = m % 12 + 1; const note = k => `當季出發｜${k} 月・${esc(SEASON[k].note)}`; const cards = k => SEASON[k].ids.map((id, i) => { const p = byId[id]; if (!p || p.photo === false) throw new Error('Invalid IN SEASON article: ' + k + '/' + id); return postCard(p, i === 0 ? { cls: 'pk-big', cover: true, csizes: BIG_SIZES } : { cls: 'pk-side' }); }).join(''); for (const k of Object.keys(SEASON)) cards(k); return `
   <div class="sh"><h2>IN SEASON</h2><span class="note" id="seasonNote">${note(m)}</span></div>
   <div class="grid" id="season" data-m="${m}">${cards(m)}</div>
   <template id="seasonNext" data-m="${n}" data-note="${note(n)}">${cards(n)}</template>`; })()}
@@ -698,7 +699,7 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
     }
     if (!groups.length) throw new Error('PICK UP: no colour group could be formed (run node src/card-colors.cjs)');
     for (let i = groups.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [groups[i], groups[j]] = [groups[j], groups[i]]; }
-    const html = g => [postCard(g.c, { cls: 'pk-big', cardImage: COL[g.c.id].big.file }), ...g.pick.map(x => postCard(x, { cls: 'pk-side' }))].join('');
+    const html = g => [postCard(g.c, { cls: 'pk-big', cardImage: COL[g.c.id].big.file, csizes: BIG_SIZES }), ...g.pick.map(x => postCard(x, { cls: 'pk-side' }))].join('');
     return `<div class="grid" id="picks">${html(groups[0])}</div>
   <template id="picksPool">${groups.map(g => `<div data-g>${html(g)}</div>`).join('')}</template>`;
   })()}
