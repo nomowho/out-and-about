@@ -11,10 +11,10 @@ const abs = p => SITE + p;
 const read = f => fs.readFileSync(path.join(SRC, f), 'utf8');
 
 /* ── 載入資料 ── */
-const code = ['const POST_DETAIL = {};', read('posts-data.js'), read('news-data.js'), read('series-data.js'), read('stories-data.js'), read('geo-data.js'), read('reels-data.js'), read('english-names.js'),
+const code = ['const POST_DETAIL = {};', read('posts-data.js'), read('news-data.js'), read('series-data.js'), read('stories-data.js'), read('geo-data.js'), read('reels-data.js'), read('english-names.js'), read('season-data.js'),
   ...fs.readdirSync(path.join(SRC, 'articles')).filter(f => f.endsWith('.js')).map(f => read('articles/' + f)),
-  ';({ POSTS, NEWS, SERIES, POST_DETAIL, STORIES, CITIES, REELS, EN_NAMES, EN_ENABLED })'].join('\n');
-const { POSTS, NEWS, SERIES, POST_DETAIL, STORIES, CITIES, REELS, EN_NAMES, EN_ENABLED } = vm.runInNewContext(code);
+  ';({ POSTS, NEWS, SERIES, POST_DETAIL, STORIES, CITIES, REELS, EN_NAMES, EN_ENABLED, SEASON })'].join('\n');
+const { POSTS, NEWS, SERIES, POST_DETAIL, STORIES, CITIES, REELS, EN_NAMES, EN_ENABLED, SEASON } = vm.runInNewContext(code);
 // 旅行資訊最上面加一列「英文名稱」（景點｜城市, 國家；Nomo 2026-11-25）
 for (const p of POSTS) { const d = POST_DETAIL[p.id], e = EN_NAMES[p.id]; if (EN_ENABLED && d && e) { const [spot, city, country] = e; const place = [city, country].filter((x, i, a) => x && a.indexOf(x) === i).join(', '); d.info = [['英文名稱', spot + '｜' + place], ...(d.info || [])]; } }
 function hasCat(p, cat) { return p.cat === cat || (p.extraCats || []).includes(cat); }
@@ -612,6 +612,8 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
   const TOHOKU_ONE = 'oirase';   // TOHOKU 區只秀一篇、滿版大圖（Nomo 11-19）
   const TOHOKU_PICS = { oirase: ['img/oirase/content-01_card.jpg', '50% 50%'], 'hoshino-oirase': ['img/hoshino-oirase/01_card_A.jpg', '50% 50%'], kaneja: ['img/kaneja/cover-03.jpg', '50% 64%'], geibikei: ['img/geibikei.jpg', '50% 52%'] };
   const FIRST = 5;   // PICK UP 預設 5 篇（Nomo 11-18），其餘按 MORE
+  const SEASON_M = +new Intl.DateTimeFormat('en', { timeZone: 'Asia/Taipei', month: 'numeric' }).format(new Date());   // IN SEASON 用台北時間的月份
+  const SEASON_IDS = new Set(SEASON[SEASON_M].ids);   // PICK UP 跳過當月 IN SEASON 已放的文章，往後遞補（Nomo 12-08）
   const coverOf = p => p.photo !== false && POST_DETAIL[p.id] && POST_DETAIL[p.id].cover;
   const isLand = p => { const c = coverOf(p), d = c && dims(c); return !!(d && d.w > d.h * 1.15); };
 
@@ -669,9 +671,27 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
   </aside>
 </section>
 
+<section class="latest season box" aria-label="當季出發">${(() => { /* IN SEASON 當季出發（Nomo 12-08）：建置時放台北時間當月，另附下個月的版本給 site.js 跨月換上 */ const m = SEASON_M, n = m % 12 + 1; const note = k => `當季出發｜${k} 月・${esc(SEASON[k].note)}`; const cards = k => SEASON[k].ids.map((id, i) => { const p = byId[id]; if (!p || p.photo === false) throw new Error('Invalid IN SEASON article: ' + k + '/' + id); return postCard(p, { cls: i === 0 ? 'pk-big' : 'pk-side', cover: i === 0 }); }).join(''); for (const k of Object.keys(SEASON)) cards(k); return `
+  <div class="sh"><h2>IN SEASON</h2><span class="note" id="seasonNote">${note(m)}</span></div>
+  <div class="grid" id="season" data-m="${m}">${cards(m)}</div>
+  <template id="seasonNext" data-m="${n}" data-note="${note(n)}">${cards(n)}</template>`; })()}
+</section>
+
 <section class="latest box" aria-label="編輯精選">
   <div class="sh"><h2>PICK UP</h2></div>
-  <div class="grid" id="picks">${(() => { /* 桌機中間大圖：取最新一篇「文章封面（主圖）是直式」的文章放第一（Nomo 11-18） */ const L = [...postsNew], k = CFG.pickCenter && L.some(p => p.id === CFG.pickCenter) ? L.findIndex(p => p.id === CFG.pickCenter) /* site.config.json 的 pickCenter 可指定中間那篇 */ : L.findIndex(p => { const c = p.photo !== false && POST_DETAIL[p.id] && POST_DETAIL[p.id].cover, d = c && dims(c); return d && d.h > d.w * 1.1; }); if (k > 0) L.unshift(...L.splice(k, 1)); return L; })().slice(0, FIRST).map((p, i) => postCard(p, { hidden: false, cls: i === 0 ? 'pk-big' : 'pk-side', cover: i === 0 })).join('')}</div>
+  ${(() => { /* PICK UP 隨機（Nomo 12-08）：從有照片、且不在當月 IN SEASON 的文章裡抽；中間大圖只抽封面是直式的。建置時先抽一組寫進 HTML，另附候選池給 site.js 每次開頁重抽 */
+    const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const pool = shuffle(POSTS.filter(p => p.photo !== false && !SEASON_IDS.has(p.id)));
+    const port = p => { const c = coverOf(p), d = c && dims(c); return !!(d && d.h > d.w * 1.1); };
+    const fixed = CFG.pickCenter && pool.find(p => p.id === CFG.pickCenter);   /* site.config.json 的 pickCenter 可固定中間那篇 */
+    const bigs = fixed ? [fixed] : pool.filter(port).slice(0, 8);
+    if (!bigs.length) throw new Error('PICK UP: no portrait-cover article for the center card');
+    const sides = pool.slice(0, 20);
+    const big = p => postCard(p, { cls: 'pk-big', cover: true }), side = p => postCard(p, { cls: 'pk-side' });
+    const first = [big(bigs[0]), ...sides.filter(p => p !== bigs[0]).slice(0, FIRST - 1).map(side)].join('');
+    return `<div class="grid" id="picks">${first}</div>
+  <template id="picksPool"><div data-k="big">${bigs.map(big).join('')}</div><div data-k="side">${sides.map(side).join('')}</div></template>`;
+  })()}
   <div class="morewrap"><a class="viewmore" href="/stories/">View More　›</a></div>
 </section>
 

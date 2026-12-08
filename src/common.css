@@ -114,7 +114,7 @@ footer{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
   .pick{margin-top:56px;padding:0 20px;gap:40px}
   .pick .band{margin:0 -20px;padding:32px 20px 36px}
   .pick .sh{flex-wrap:wrap;gap:6px 12px}
-  .pick .sh .note{margin-left:0;flex-basis:100%}
+  .pick .sh .note,.season .sh .note{margin-left:0;flex-basis:100%}
   .pick .grid{grid-template-columns:1fr;gap:0}
   .tcard{padding:16px 0}
   .tcard h3{font-size:16px}
@@ -432,20 +432,20 @@ html .body p.signoff,html .body blockquote p{text-align:center}
 .series .s .k,.series .s .by{padding:0}
 /* 桌機 PICK UP：預設 5 篇雜誌式版型（中間大圖跨兩列、左右各兩篇小方圖），其餘按 MORE 照原本三欄（Nomo 11-18） */
 @media(min-width:1001px){
-  #picks{grid-template-columns:repeat(12,1fr);gap:44px 28px}
-  #picks>.card{grid-column:span 4}
-  #picks>.card.dt-more{display:none}
-  #picks>.pk-big{grid-column:4/10;grid-row:1/3}
-  #picks>.pk-side:nth-child(2){grid-column:1/4;grid-row:1}
-  #picks>.pk-side:nth-child(3){grid-column:1/4;grid-row:2}
-  #picks>.pk-side:nth-child(4){grid-column:10/13;grid-row:1}
-  #picks>.pk-side:nth-child(5){grid-column:10/13;grid-row:2}
-  #picks>.pk-side figure{aspect-ratio:1/1}
-  #picks>.pk-big{display:flex;flex-direction:column}
-  #picks>.pk-big figure{aspect-ratio:auto;flex:1 1 0;min-height:420px;position:relative}
-  #picks>.pk-big figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  #picks>.pk-big h3{font-size:24px;line-height:1.5;margin-top:8px}
-  #picks>.pk-side h3{font-size:15px;line-height:1.55}
+  :is(#picks,#season){grid-template-columns:repeat(12,1fr);gap:44px 28px}
+  :is(#picks,#season)>.card{grid-column:span 4}
+  :is(#picks,#season)>.card.dt-more{display:none}
+  :is(#picks,#season)>.pk-big{grid-column:4/10;grid-row:1/3}
+  :is(#picks,#season)>.pk-side:nth-child(2){grid-column:1/4;grid-row:1}
+  :is(#picks,#season)>.pk-side:nth-child(3){grid-column:1/4;grid-row:2}
+  :is(#picks,#season)>.pk-side:nth-child(4){grid-column:10/13;grid-row:1}
+  :is(#picks,#season)>.pk-side:nth-child(5){grid-column:10/13;grid-row:2}
+  :is(#picks,#season)>.pk-side figure{aspect-ratio:1/1}
+  :is(#picks,#season)>.pk-big{display:flex;flex-direction:column}
+  :is(#picks,#season)>.pk-big figure{aspect-ratio:auto;flex:1 1 0;min-height:420px;position:relative}
+  :is(#picks,#season)>.pk-big figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  :is(#picks,#season)>.pk-big h3{font-size:24px;line-height:1.5;margin-top:8px}
+  :is(#picks,#season)>.pk-side h3{font-size:15px;line-height:1.55}
 }
 /* 首頁 Photo Journal 自介下方的品牌句：字距拉開、置中 */
 .journal-entry .tagline{text-align:center;font-size:13px;letter-spacing:.5em;text-indent:.5em;color:#333;margin:6px 0 4px}
@@ -547,9 +547,9 @@ html .body p.signoff,html .body blockquote p{text-align:center}
 }
 /* 平板（三欄）前 5 篇：第 1 篇跨兩欄（2+1／1+1+1），剛好排滿兩排不留空格 */
 @media(min-width:701px) and (max-width:1000px){
-  #picks>.pk-big{grid-column:span 2}
-  #picks>.pk-big figure{aspect-ratio:5/3}
-  #picks>.pk-big figure img{width:100%;height:100%;object-fit:cover}
+  :is(#picks,#season)>.pk-big{grid-column:span 2}
+  :is(#picks,#season)>.pk-big figure{aspect-ratio:5/3}
+  :is(#picks,#season)>.pk-big figure img{width:100%;height:100%;object-fit:cover}
 }
 /* /stories/ 全部文章：依主圖方向不對稱（橫式跨兩欄 5:3、直式一欄 4:5），dense 自動補位 */
 #all{grid-auto-flow:row dense}

@@ -311,6 +311,24 @@
   var on = document.querySelector('.nav a.on');
   if (on && on.parentElement.scrollWidth > on.parentElement.clientWidth) on.parentElement.scrollLeft = on.offsetLeft - 16;
 
+  /* IN SEASON：建置後跨了月份、網站還沒重建時，換上頁面裡附的下個月版本 */
+  var season = $('season'), seasonNext = $('seasonNext');
+  if (season && seasonNext && +seasonNext.dataset.m === new Date().getMonth() + 1 && +season.dataset.m !== +seasonNext.dataset.m) {
+    season.innerHTML = seasonNext.innerHTML; season.dataset.m = seasonNext.dataset.m;
+    if ($('seasonNote')) $('seasonNote').textContent = seasonNext.dataset.note;
+  }
+
+  /* PICK UP 隨機：每次開頁從候選池重抽 1 篇直式大圖＋4 篇小卡（不重複） */
+  var picksPool = $('picksPool'), picksGrid = $('picks');
+  if (picksPool && picksGrid) {
+    var shuffle = function (a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
+    var poolOf = function (k) { return shuffle([].slice.call(picksPool.content.querySelectorAll('[data-k="' + k + '"] > .card'))); };
+    var chosen = poolOf('big').slice(0, 1), used = {};
+    chosen.forEach(function (c) { used[c.getAttribute('href')] = 1; });
+    poolOf('side').forEach(function (c) { var h = c.getAttribute('href'); if (chosen.length < 5 && !used[h]) { used[h] = 1; chosen.push(c); } });
+    if (chosen.length === 5) { picksGrid.textContent = ''; chosen.forEach(function (c) { picksGrid.appendChild(document.importNode(c, true)); }); }
+  }
+
   /* PICK UP：預設 5 篇，MORE 每次多約 9 篇（不對稱編排：橫式跨兩欄、直式一欄）。
      放出後實際量每一排，沒填滿就再補一張剛好塞得進去的（缺一欄補直式、缺兩欄補橫式），直到每排都滿 */
   var more = $('picksMore'), picks = $('picks');
