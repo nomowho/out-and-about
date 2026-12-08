@@ -322,5 +322,23 @@
         "bytes": 43642
       }
     ]
+  },
+  "series-austria": {
+    "source": "img/hallstatt/cover.jpg",
+    "compressionSource": "img/hallstatt/cover.s.jpg",
+    "variants": [
+      {
+        "file": "series-austria-480.webp",
+        "width": 480,
+        "height": 271,
+        "bytes": 12260
+      },
+      {
+        "file": "series-austria-720.webp",
+        "width": 720,
+        "height": 406,
+        "bytes": 24116
+      }
+    ]
   }
 }

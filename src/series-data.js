@@ -20,6 +20,11 @@ const SERIES = [
     d:'從奧斯陸的美術館、南岸海底餐廳，到羅浮敦的山與漁村。',
     intro:'從奧斯陸的孟克美術館、橫跨河面的 The Twist，到南岸的 Under 海底餐廳、Kunstsilo 與 Kilden，再往北走進卑爾根、聖壇岩和羅浮敦群島。這裡整理我在挪威的旅行：爬上 Reinebringen 看峽灣與漁村，在鱈魚乾架下聞魚腥味，到 Trevarefabrikken 蒸桑拿、跳進冰冷的海。',
     region:'Norway' },
+  // 2026-12-08 Nomo 新增：卡片＝國家圖書館國事廳（直式），首頁專題大圖＝哈修塔特湖畔
+  { id:'austria', card:'img/vienna-library/cover.jpg', t:'深見　奧地利', en:'AUSTRIA', tag:'從維也納的咖啡館走到湖邊小鎮', wide:'img/hallstatt/cover.jpg', widePos:'50% 50%', img:'hallstatt',
+    d:'維也納的宮殿、美術館和咖啡館，再往西走到薩爾茲堡和哈修塔特。',
+    intro:'維也納可以慢慢走：在國家圖書館的國事廳看 20 萬冊古書，到美景宮擠到《吻》的最前排，在分離派會館看克林姆為貝多芬畫的壁畫，再坐進 1911 年的老電梯裡喝杯咖啡。往西是千年沒被攻破的薩爾茲堡城堡，和要住一晚才體會得到的哈修塔特。這個系列收錄我在奧地利走過的地方。',
+    region:'Austria' },
   { id:'architecture-walk', card:'img/louvre-pyramid/cover.jpg', t:'建築散策', en:'ARCHITECTURE', tag:'為一棟建築，出發一趟旅行', wide:'img/byrne-portugal/series-wide.jpg', widePos:'50% 50%', img:'tokyo-tower',
     d:'從高第的聖家堂到山本理顯的校園，看建築怎麼改變一座城市。',
     intro:'有些旅行，是為了一棟建築才出發的。從巴塞隆納蓋了一百多年的聖家堂、羅浮宮的玻璃金字塔、東京鐵塔，到山本理顯的名古屋造形大學與永山祐子的 AOI CELESTIE，這個系列整理我走過的建築，記下空間、光線和人之間的關係。',
