@@ -678,6 +678,21 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
   <template id="seasonNext" data-m="${n}" data-note="${note(n)}">${cards(n)}</template>`; })()}
 </section>
 
+<!-- 首頁順序：IN SEASON → 橫式專題大圖 → PICK UP（Nomo 12-08 對調） -->
+<section class="region tser">
+  <div class="dash"></div>
+  <h2 class="tser-h">${esc(SERIES_SHOWN[0].en)}</h2>
+  <p class="sub tser-sub">${esc(SERIES_SHOWN[0].tag)}</p>
+  <div class="tser-wrap">
+    <div class="tser-track" tabindex="0" aria-label="系列專題，左右滑動">${SERIES_SHOWN.map((S, si) => `<a class="toh-one" href="${url.series(S.id)}" data-en="${esc(S.en)}" data-tag="${esc(S.tag)}" aria-label="${esc(S.t)} 系列專題">
+      <figure>${('<picture>' + homeMobileSource('series-' + S.id).replace('sizes="84vw"', 'sizes="100vw"') + img(S.wide, S.t, { mobile: false, small: true, sizes: '100vw', lazy: true }).replace('<img ', `<img style="object-position:${S.widePos}" `) + '</picture>').replace(/ (src|srcset)="/g, ' data-$1="')}<noscript>${img(S.wide, S.t, { sizes: '100vw' })}</noscript></figure>
+      <div class="toh-cap"><div class="meta"><span class="cat">SERIES</span><span>${S.ids.length} STORIES</span><span class="tser-count" aria-label="第 ${si + 1} 個專題，共 ${SERIES_SHOWN.length} 個">${String(si + 1).padStart(2, '0')}<i>/</i>${String(SERIES_SHOWN.length).padStart(2, '0')}</span></div><h3>${esc(S.t)}</h3><div class="place">${esc(S.d)}</div></div>
+    </a>`).join('')}</div>
+    <button class="tser-arr l" type="button" aria-label="上一個專題"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="tser-arr r" type="button" aria-label="下一個專題"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <a class="viewmore tser-more" href="${url.series(SERIES_SHOWN[0].id)}">View More　›</a>
+</section>
+
 <section class="latest box" aria-label="編輯精選">
   <div class="sh"><h2>PICK UP</h2></div>
   ${(() => { /* PICK UP 色系配組（Nomo 12-08）：中間大圖只用 pickup-data.js 的主題文章，每張大圖配 4 張平均色最接近的小卡（同組不同地區、顏色太雜的圖不當小卡），
@@ -704,20 +719,6 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
   <template id="picksPool">${groups.map(g => `<div data-g>${html(g)}</div>`).join('')}</template>`;
   })()}
   <div class="morewrap"><a class="viewmore" href="/stories/">View More　›</a></div>
-</section>
-
-<section class="region tser">
-  <div class="dash"></div>
-  <h2 class="tser-h">${esc(SERIES_SHOWN[0].en)}</h2>
-  <p class="sub tser-sub">${esc(SERIES_SHOWN[0].tag)}</p>
-  <div class="tser-wrap">
-    <div class="tser-track" tabindex="0" aria-label="系列專題，左右滑動">${SERIES_SHOWN.map((S, si) => `<a class="toh-one" href="${url.series(S.id)}" data-en="${esc(S.en)}" data-tag="${esc(S.tag)}" aria-label="${esc(S.t)} 系列專題">
-      <figure>${('<picture>' + homeMobileSource('series-' + S.id).replace('sizes="84vw"', 'sizes="100vw"') + img(S.wide, S.t, { mobile: false, small: true, sizes: '100vw', lazy: true }).replace('<img ', `<img style="object-position:${S.widePos}" `) + '</picture>').replace(/ (src|srcset)="/g, ' data-$1="')}<noscript>${img(S.wide, S.t, { sizes: '100vw' })}</noscript></figure>
-      <div class="toh-cap"><div class="meta"><span class="cat">SERIES</span><span>${S.ids.length} STORIES</span><span class="tser-count" aria-label="第 ${si + 1} 個專題，共 ${SERIES_SHOWN.length} 個">${String(si + 1).padStart(2, '0')}<i>/</i>${String(SERIES_SHOWN.length).padStart(2, '0')}</span></div><h3>${esc(S.t)}</h3><div class="place">${esc(S.d)}</div></div>
-    </a>`).join('')}</div>
-    <button class="tser-arr l" type="button" aria-label="上一個專題"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="tser-arr r" type="button" aria-label="下一個專題"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-  </div>
-  <a class="viewmore tser-more" href="${url.series(SERIES_SHOWN[0].id)}">View More　›</a>
 </section>
 
 <section class="reels" aria-label="Instagram Reels">
