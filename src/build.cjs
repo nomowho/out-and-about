@@ -332,6 +332,11 @@ function block(b) {
       : img(s, alts[i], { sizes: '(max-width:700px) 50vw, 490px' });
     return `<figure class="pair"><div class="two">${b.imgs.map(cell).join('')}</div>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
   }
+  // 12-09「上下兩張」：兩張橫式上下疊成單獨一格，寬度比照直式單張，照片保持原比例不裁切
+  if (b.t === 'stack') {
+    const alts = Array.isArray(b.alts) ? b.alts : [b.cap || '', b.cap || ''];
+    return `<figure class="tall stk"><div class="stack">${b.imgs.map((x, j) => { const h = img(x, alts[j], { sizes: '(max-width:900px) 100vw, 440px' }); const m = h.match(/width="(\d+)" height="(\d+)"/); return m ? h.replace('<img ', `<img style="aspect-ratio:${m[1]}/${m[2]}" `) : h; }).join('')}</div>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
+  }
   return '';
 }
 // 景點實體：文章有 place 欄位時補上別名、官網、座標與 sameAs（維基數據等），讓搜尋引擎對得上是哪一個地點

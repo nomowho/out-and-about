@@ -304,6 +304,10 @@ p,dd,dt,li,figcaption,h1,h2,h3{text-wrap:pretty}
 .body .tall{width:min(440px,100%);margin:40px auto;clear:both}
 .body .tall img{aspect-ratio:3/4;height:auto}
 .body .tall figcaption{text-align:left}
+.body .tall.stk .stack{display:flex;flex-direction:column;gap:12px}   /* 12-09 上下兩張：保持原比例 */
+.body .tall.stk picture{display:contents}
+.body .tall.stk img{height:auto;width:100%}   /* 比例由 build 寫在 style 上 */
+@media(max-width:700px){.body .tall.stk .stack{gap:4px}}
 /* 大圖單張（Nomo 2026-11-29 投入堂文殊堂照）：直幅 3:4 不裁切，桌機寬 720px、手機滿版 */
 .body .big{width:min(720px,100%);margin:44px auto;clear:both}
 .body .big img{aspect-ratio:3/4;height:auto}
