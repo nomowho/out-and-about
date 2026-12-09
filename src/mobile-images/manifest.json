@@ -2609,6 +2609,18 @@
       "height": 1278
     }
   ],
+  "img/hallstatt/austria-series.jpg": [
+    {
+      "file": "0cb45deb8540e21b.webp",
+      "width": 600,
+      "height": 338
+    },
+    {
+      "file": "f39c1ab5260f4978.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/hallstatt/bedroom.jpg": [
     {
       "file": "7a618ceb0675148c.webp",
@@ -9357,6 +9369,95 @@
       "height": 1278
     }
   ],
+  "img/yehliu.jpg": [
+    {
+      "file": "808e82f2bd5bccfb.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "5bc187108abcc973.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/yehliu/cave.jpg": [
+    {
+      "file": "9fd0d327510dc1a0.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/yehliu/cliff-sit.jpg": [
+    {
+      "file": "eda23e0788dc8bd2.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/yehliu/cliff.jpg": [
+    {
+      "file": "3a5c3272384ba2cf.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/yehliu/cover.jpg": [
+    {
+      "file": "ec963be91de82e6c.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/yehliu/gully.jpg": [
+    {
+      "file": "72f199ec05271437.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/yehliu/honeycomb.jpg": [
+    {
+      "file": "943ddb60d1212a10.webp",
+      "width": 720,
+      "height": 406
+    }
+  ],
+  "img/yehliu/mushrooms.jpg": [
+    {
+      "file": "cc1e541b2ccab38e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/yehliu/pools.jpg": [
+    {
+      "file": "dbb53de15137eed1.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/yehliu/road.jpg": [
+    {
+      "file": "dc89786e5ed2ca65.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/yehliu/shore.jpg": [
+    {
+      "file": "65d6e496499f552d.webp",
+      "width": 720,
+      "height": 980
+    }
+  ],
+  "img/yehliu/waves.jpg": [
+    {
+      "file": "abf159d619aaaecd.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
   "cover:img/a-lofoten/cover.jpg": [
     {
       "file": "fac92de8c29f2f26.webp",
@@ -10104,6 +10205,23 @@
     },
     {
       "file": "41a642285d94ce98.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/yehliu/cover.jpg": [
+    {
+      "file": "ae112f50c5ecd9a3.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "505803646d5f0ace.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "51f3dc3910e944cb.webp",
       "width": 1600,
       "height": 1200
     }
