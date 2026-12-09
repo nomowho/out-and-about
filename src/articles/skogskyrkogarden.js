@@ -47,7 +47,7 @@ POST_DETAIL['skogskyrkogarden'] = {
     { t:'h', id:'cross', text:'林地墓園的花崗岩十字架' },
     { t:'p', text:'從主入口進來，第一眼看到的就是那座花崗岩十字架。它由 Asplund 設計，1939 年完成，建造的錢來自一位不具名人士捐的一萬瑞典克朗。' },
     { t:'img', size:'wide', src:'img/skogskyrkogarden/cross-hall.jpg', alt:'草坡上的深色花崗岩十字架，後面是一棵光禿的大樹和火化場的長柱廊' },
-    { t:'p', text:'它像一個路標，指向火化場的方向。對信仰基督教的人，那會是感動；對其他人，那就是座十字架而已。' },
+    { t:'p', text:'它像一個路標，指向火化場的方向。對信仰基督教的人，那會是感動。' },
     { t:'p', text:'有一說認為，這個畫面的靈感來自德國浪漫主義畫家 Caspar David Friedrich 的《波羅的海上的十字架》（1815）。Friedrich 形容畫裡的十字架：對這樣看待它的人是一種安慰，對不這樣看的人，就只是一座十字架。Asplund 和 Lewerentz 也堅持，這座十字架可以不用宗教的方式去理解。林地墓園是所有人的墓園，有沒有信仰都一樣。' },
     { t:'img', size:'wide', src:'img/skogskyrkogarden/cross-path.jpg', alt:'逆光下的十字架剪影，左邊一條石板路通往火化場' },
     { t:'p', text:'這座十字架還有一群意想不到的朝聖者。瑞典死亡金屬樂團 Entombed 的主唱 Lars-Göran Petrov 曾在十字架前拍下一張知名照片，從此這裡成了死亡金屬樂迷的朝聖地。他在 2021 年過世，也葬在林地墓園。' },
