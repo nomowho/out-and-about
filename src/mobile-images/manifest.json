@@ -7028,6 +7028,144 @@
       "height": 1278
     }
   ],
+  "img/shitiwan-118.jpg": [
+    {
+      "file": "11e79a0976357790.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "b182d4706d862ceb.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/shitiwan-118/chairs.jpg": [
+    {
+      "file": "4213905e6c4cdbbc.webp",
+      "width": 720,
+      "height": 493
+    }
+  ],
+  "img/shitiwan-118/chalkboard.jpg": [
+    {
+      "file": "71793e7d634e4e8a.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/shitiwan-118/corridor.jpg": [
+    {
+      "file": "1fbedee1447a1b08.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/shitiwan-118/cover.jpg": [
+    {
+      "file": "8ba91b31f2c15b5c.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/shitiwan-118/facade.jpg": [
+    {
+      "file": "54b68828a74e8b4a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/shitiwan-118/field.jpg": [
+    {
+      "file": "b8d923d27e334d5d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/shitiwan-118/fins-bw.jpg": [
+    {
+      "file": "71527a655220bce2.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/shitiwan-118/fins.jpg": [
+    {
+      "file": "7dbdaf71c7a253d2.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/shitiwan-118/long-wall.jpg": [
+    {
+      "file": "e9f8e1371de73b89.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/shitiwan-118/lounge.jpg": [
+    {
+      "file": "cb2b28b39e95e07d.webp",
+      "width": 720,
+      "height": 436
+    }
+  ],
+  "img/shitiwan-118/rocks.jpg": [
+    {
+      "file": "eec9353114f23186.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/shitiwan-118/room-a.jpg": [
+    {
+      "file": "89d8761bed5a736d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/shitiwan-118/room-b.jpg": [
+    {
+      "file": "6183d7c972436135.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/shitiwan-118/shore.jpg": [
+    {
+      "file": "73908fa5fcd4e472.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/shitiwan-118/sign.jpg": [
+    {
+      "file": "829d0aa2803d6bba.webp",
+      "width": 720,
+      "height": 450
+    }
+  ],
+  "img/shitiwan-118/stairs.jpg": [
+    {
+      "file": "da8d6f5aa8ac39e7.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/shitiwan-118/terrace.jpg": [
+    {
+      "file": "14bb379975e8a142.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/shitiwan-118/valley.jpg": [
+    {
+      "file": "d1a0fe3895800ee6.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/siracusa/alley.jpg": [
     {
       "file": "516ff89ed4598901.webp",
@@ -7101,6 +7239,186 @@
       "file": "5aafec991474db22.webp",
       "width": 720,
       "height": 405
+    }
+  ],
+  "img/skogskyrkogarden.jpg": [
+    {
+      "file": "41a2d4ad26a35665.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "9f53d19b4a5717e2.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/skogskyrkogarden/angel.jpg": [
+    {
+      "file": "cf7eae8769e54e3f.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/birches.jpg": [
+    {
+      "file": "147f6b00d2468e55.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/skogskyrkogarden/cardh.jpg": [
+    {
+      "file": "2b97922b34e605b2.webp",
+      "width": 720,
+      "height": 424
+    }
+  ],
+  "img/skogskyrkogarden/cover.jpg": [
+    {
+      "file": "94396f992d2b77d5.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/crematorium-far.jpg": [
+    {
+      "file": "19b6921c0e7b8f5b.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/crematorium.jpg": [
+    {
+      "file": "c2c868ab4a1b83f0.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/cross-hall.jpg": [
+    {
+      "file": "b939ccc29b3322f4.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/cross-path.jpg": [
+    {
+      "file": "f0cf72f25b6da750.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/cross-sun.jpg": [
+    {
+      "file": "4f4825da3b92962b.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/frame.jpg": [
+    {
+      "file": "8d31e6b19211ccf0.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/graves-road.jpg": [
+    {
+      "file": "7e23ff0bbbb960d5.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/grove-bw.jpg": [
+    {
+      "file": "e8a682c14d6f396a.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/hall-bench.jpg": [
+    {
+      "file": "0edbee54e06d7012.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/hall-out.jpg": [
+    {
+      "file": "79f42fbd662a859c.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/hall-sculpture.jpg": [
+    {
+      "file": "c5366f11be2a2c12.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/hall-shadow.jpg": [
+    {
+      "file": "fee850aebc626db9.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/hall.jpg": [
+    {
+      "file": "69b76f9499375adc.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/hedges-field.jpg": [
+    {
+      "file": "96a1e35aced9ebbc.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/hedges.jpg": [
+    {
+      "file": "31f63fc6b42eaf16.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/pines.jpg": [
+    {
+      "file": "49d9c95695ce5d2d.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/skogskyrkogarden/pond.jpg": [
+    {
+      "file": "e3b2682c497121c7.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/skogskyrkogarden/sculpture.jpg": [
+    {
+      "file": "f1df12633c454424.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/skogskyrkogarden/stairs-sign.jpg": [
+    {
+      "file": "1e62c60b7aee6921.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/skogskyrkogarden/woodland-chapel.jpg": [
+    {
+      "file": "d92b7224f4704d11.webp",
+      "width": 720,
+      "height": 461
     }
   ],
   "img/stavanger.jpg": [
@@ -9437,20 +9755,6 @@
       "height": 960
     }
   ],
-  "img/yehliu/road.jpg": [
-    {
-      "file": "dc89786e5ed2ca65.webp",
-      "width": 720,
-      "height": 960
-    }
-  ],
-  "img/yehliu/shore.jpg": [
-    {
-      "file": "65d6e496499f552d.webp",
-      "width": 720,
-      "height": 980
-    }
-  ],
   "img/yehliu/waves.jpg": [
     {
       "file": "abf159d619aaaecd.webp",
@@ -10008,6 +10312,23 @@
       "height": 1200
     }
   ],
+  "cover:img/shitiwan-118/cover.jpg": [
+    {
+      "file": "d53d9e1262c61a2e.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "beae4990d41aebaa.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "a045aca25a94f28a.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
   "cover:img/siracusa/cover.jpg": [
     {
       "file": "b2fb432818ae340c.webp",
@@ -10021,6 +10342,23 @@
     },
     {
       "file": "da41c3141fb0c6dc.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/skogskyrkogarden/cover.jpg": [
+    {
+      "file": "2a337531691781de.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "c683ee7705667501.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "4b67e0d3a46fa1a5.webp",
       "width": 1600,
       "height": 1200
     }

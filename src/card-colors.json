@@ -1308,6 +1308,17 @@
    "busy": 23.2
   }
  },
+ "skogskyrkogarden": {
+  "side": {
+   "file": "img/skogskyrkogarden.jpg",
+   "stamp": "255187:1796830709430",
+   "L": 51.6,
+   "a": -1,
+   "b": 2.2,
+   "C": 7.7,
+   "busy": 9
+  }
+ },
  "urban-rigger": {
   "side": {
    "file": "img/urban-rigger.jpg",
