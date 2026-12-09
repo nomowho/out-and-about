@@ -32,7 +32,7 @@ POST_DETAIL['skogskyrkogarden'] = {
   dek:'林地墓園（Skogskyrkogården）在斯德哥爾摩南郊，由建築師 Asplund 和 Lewerentz 從 1915 年起花了二十多年，把一片長滿松樹的採砂丘陵蓋成墓園。花崗岩十字架指向火化場，冥想丘的樓梯越往上越矮，通往禮拜堂的小路越走越暗。1994 年列入世界遺產，被認為改變了全世界的墓園設計。',
   updated:'2026-12-09',
   cover:'img/skogskyrkogarden/cover.jpg',
-  cardV:true,   // /stories/ 直式卡＝img/skogskyrkogarden.jpg（IMG_2628 裁 3:4，Nomo 指定）
+  cardV:true,   // /stories/ 直式卡＝img/skogskyrkogarden.jpg（2026-12-10 Nomo 改為 DSC05894 紀念廊雕塑裁 3:4；原 IMG_2628）
   cardH:'img/skogskyrkogarden/cardh.jpg',   // 橫式卡片格＝DSC05946 冥想丘（Nomo 指定）
   place:{
     alt:['Skogskyrkogården','Woodland Cemetery','林地墓園','斯德哥爾摩森林墓園'],

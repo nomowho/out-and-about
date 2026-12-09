@@ -1311,12 +1311,12 @@
  "skogskyrkogarden": {
   "side": {
    "file": "img/skogskyrkogarden.jpg",
-   "stamp": "255187:1796830709430",
-   "L": 51.6,
-   "a": -1,
-   "b": 2.2,
-   "C": 7.7,
-   "busy": 9
+   "stamp": "435626:1796833181864",
+   "L": 44.6,
+   "a": 2.2,
+   "b": 7.7,
+   "C": 8.8,
+   "busy": 7
   }
  },
  "urban-rigger": {
