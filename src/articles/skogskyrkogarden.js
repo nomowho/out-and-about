@@ -17,6 +17,10 @@
 //   en.wikipedia：Friedrich《波羅的海上的十字架》「may have been based on」→正文寫「有一說」；Petrov（Entombed）照片、Mallory 美國錦標賽 8 座女單、Avicii 告別式在此但葬別處
 //   瑞典教會 begravningsavgiften／begravningsverksamheten、begravning.stockholm（喪葬費涵蓋項目、斯德哥爾摩與 Tranås 由市府主辦、墓位 25 年可續 15 年）
 //   ⚠️ 復活禮拜堂啟用日 sv 維基有 12/15 與 12/26 兩說 → 正文只寫 1925 年 12 月
+//   2026-12-10 補：官網戶外展 burial-traditions（約 105,000 墓位、近 500,000 人、1924 年五具棺木家族墓價目、土丘墓剷平、1950 年代火化增加、紀念林 2020 年逾 77,000 人／每年約 1,400、2018 起骨灰墓在主入口東側牆內）、
+//   a-multiconfessional-cemetery（東正教腳朝東、穆斯林側躺朝麥加、巴哈伊朝 Bahjí、1952 南猶太墓園）、the-woodland-crematoriums（2019 瑞典 83%／斯德哥爾摩 89% 火化）、
+//   begravningar-och-gravar（墓位小、低調、一樣大，表達人人平等）、begravning.stockholm/grav（棺木墓多放一到兩具）、sv.wikipedia Almhöjden（採砂坑成人工山谷與倒影池、20×20 公尺、1 公尺花崗岩牆、12 棵傘狀榆樹）、/minneslunden/（Bergquist、Wahlman 石頭水池）
+//   ⚠️ Nomo 記得「棺木直立往下埋、層疊」：官網、市府、維基與搜尋都查不到，正文不寫，FAQ 註明官方資料沒有此說法
 // ⚠️ IG 原文更正：「唯一列入世界遺產的墓園」不精確（UNESCO 名錄中另有墓地類遺產），改為「二十世紀建築作品中少數列入世界遺產的墓園」；
 //   「花崗岩十字架高十公尺」2026-12-09 再查官網與維基仍無高度數字，網站版不寫高度
 // 造訪時間：2020 年 1 月（照片 EXIF 2020-01-05／06）
@@ -24,7 +28,7 @@
 //   直式縮圖＝IMG_2628 裁 3:4（img/skogskyrkogarden.jpg，cardV，Nomo：文章裡不要放）；其餘 22 張全放
 //   frame＝DSC05910（混凝土門洞望向松林，未確認位置，正文不指認）、sculpture＝IMG_2687（雕像未確認名稱，不指認）、hedges＝樹籬墓區（不指認墓區類型）
 POST_DETAIL['skogskyrkogarden'] = {
-  seoTitle:'越往上越好爬的樓梯、不必回頭的禮拜堂：斯德哥爾摩林地墓園，二十世紀最美的墓園',
+  seoTitle:'十萬個墓位，葬了五十萬人：斯德哥爾摩林地墓園，二十世紀最美的墓園',
   dek:'林地墓園（Skogskyrkogården）在斯德哥爾摩南郊，由建築師 Asplund 和 Lewerentz 從 1915 年起花了二十多年，把一片長滿松樹的採砂丘陵蓋成墓園。花崗岩十字架指向火化場，冥想丘的樓梯越往上越矮，通往禮拜堂的小路越走越暗。1994 年列入世界遺產，被認為改變了全世界的墓園設計。',
   updated:'2026-12-09',
   cover:'img/skogskyrkogarden/cover.jpg',
@@ -43,7 +47,7 @@ POST_DETAIL['skogskyrkogarden'] = {
     { t:'p', text:'競圖規定本來就要求盡量利用原有的採砂坑，評審最欣賞兩人的地方，是把這片土地本身的美保留了下來。1917 年地景工程動工，1920 年墓園和第一座林地小教堂一起祝聖啟用。' },
     { t:'p', text:'兩人的分工是：Lewerentz 負責地景、主入口和復活禮拜堂，Asplund 專心在建築上，但從整片地景到最小的一盞燈，都是兩個人一起設計的。整座墓園一直到 1940 年才算完成。' },
     { t:'img', size:'wide', src:'img/skogskyrkogarden/pines.jpg', alt:'高大的松樹林下，一座座低矮的墓碑散落在草地上' },
-    { t:'p', text:'林地墓園佔地一百多公頃，有超過十萬個墓位，以墓位數來說是瑞典最大的墓園。名字裡有「kyrkogård」（教堂墓地），園區裡其實一座教堂也沒有，只有五座禮拜堂，每年在這裡舉行兩千多場告別式。' },
+    { t:'p', text:'林地墓園佔地一百多公頃，有大約 10.5 萬個墓位，以墓位數來說是瑞典最大的墓園，前後已經葬了將近 50 萬人。名字裡有「kyrkogård」（教堂墓地），園區裡其實一座教堂也沒有，只有五座禮拜堂，每年在這裡舉行兩千多場告別式。' },
     { t:'h', id:'cross', text:'林地墓園的花崗岩十字架' },
     { t:'p', text:'從主入口進來，第一眼看到的就是那座花崗岩十字架。它由 Asplund 設計，1939 年完成，建造的錢來自一位不具名人士捐的一萬瑞典克朗。' },
     { t:'img', size:'wide', src:'img/skogskyrkogarden/cross-hall.jpg', alt:'草坡上的深色花崗岩十字架，後面是一棵光禿的大樹和火化場的長柱廊' },
@@ -69,7 +73,8 @@ POST_DETAIL['skogskyrkogarden'] = {
     { t:'img', size:'wide', src:'img/skogskyrkogarden/cardh.jpg', alt:'一條碎石小路直直通上草丘，丘頂圍著一圈光禿的榆樹' },
     { t:'img', size:'side', src:'img/skogskyrkogarden/stairs-sign.jpg', alt:'草坡上一塊白色石碑寫著 Almhöjden，說明 Sigurd Lewerentz 的樓梯通往冥想林' },
     { t:'p', text:'這座樓梯藏著一個小機關：每一階都比前一階矮一點，越往上越好爬。Lewerentz 的用意，是讓剛送走親人的人，爬上丘頂的時候不那麼沉重。' },
-    { t:'p', text:'站在丘頂，看得到整片草坡、十字架和遠處的火化場；丘腳下有一座水池，倒映著山頂的榆樹。' },
+    { t:'p', text:'丘頂是一塊大約 20 × 20 公尺的方形林地，圍著一圈約一公尺高的花崗岩矮牆，裡面種了 12 棵修成傘狀的榆樹。站在丘頂，看得到整片草坡、十字架和遠處的火化場。' },
+    { t:'p', text:'丘腳下的水池，前身是火化場西邊的一處採砂坑，被塑造成一道人工山谷，谷底蓄成一面倒影池（spegeldamm）。從丘頂往下看，隔著水池就是火化場和紀念廊。後來在紀念林的山丘頂上，建築師 Göran Bergquist 和 Jan Wahlman 又加了一座擺著石頭的水池，旁邊有長椅和放花的地方。' },
     { t:'img', size:'wide', src:'img/skogskyrkogarden/pond.jpg', alt:'草地上一座水池，遠處的小丘頂上圍著一圈榆樹' },
     { t:'img', size:'wide', src:'img/skogskyrkogarden/grove-bw.jpg', alt:'黑白畫面裡，丘頂一圈光禿的榆樹剪影襯著白色天空' },
     { t:'h', id:'path', text:'七泉小徑：走進越來越暗的松林' },
@@ -88,14 +93,19 @@ POST_DETAIL['skogskyrkogarden'] = {
     { t:'h', id:'unesco', text:'林地墓園成為世界遺產的原因' },
     { t:'p', text:'1994 年，林地墓園列入世界遺產。理由是 Asplund 和 Lewerentz 在這裡建立了一種新的墓園形式，深刻影響了世界各地之後的墓園設計；它也是二十世紀初的文化地景，把建築和墓園的設計結合在一起。它是二十世紀建築作品裡，少數被列入世界遺產的墓園。' },
     { t:'h', id:'graves', text:'林地墓園裡的墓' },
-    { t:'p', text:'墓碑本身藏在松樹林裡，樸素低調，和樹幹、苔蘚混在一起。這裡沒有華麗的家族墓，每個人都平等地回到森林裡。' },
+    { t:'p', text:'墓碑本身藏在松樹林裡，樸素低調，和樹幹、苔蘚混在一起。這裡的墓位都做得小小的、一樣大，用意是表達每個人在死亡面前都平等。這裡沒有華麗的家族墓，每個人都平等地回到森林裡。' },
     { t:'stack', imgs:['img/skogskyrkogarden/hedges.jpg','img/skogskyrkogarden/hedges-field.jpg'], alts:['坡地下方，樹籬圍出一格一格整齊的墓區','冬天的草地上，樹籬和光禿的樹之間散落著墓碑'] },
+    { t:'h', id:'burial', text:'十萬個墓位，怎麼葬了五十萬人' },
+    { t:'p', text:'林地墓園大約 10.5 萬個墓位，前後卻葬了將近 50 萬人，因為一個墓位往往不只葬一個人。一般的棺木墓通常放得下一到兩具棺木，還可以再放骨灰罈；骨灰罈墓可以放好幾個骨灰罈；1924 年墓園的價目表上，甚至有一種能放五具棺木的家族墓。' },
+    { t:'p', text:'早年的墓流行堆成小土丘，夏天長草、冬天蓋上冷杉枝，因為太難照顧，後來全部剷平，才變成今天看到的草地。1950 年代火化快速增加，需要的骨灰罈墓比原本規劃多出許多。到了 2019 年，瑞典有 83% 的喪禮選擇火化，斯德哥爾摩更高達 89%。現在越來越多人選擇不用骨灰罈、直接把骨灰安葬在個人墓位的骨灰墓，2018 年起新的骨灰墓設在主入口東側的圍牆內。' },
+    { t:'p', text:'墓園一開始不分宗教，所有人葬在同一區，後來才陸續劃出不同信仰的墓區。東正教不火化，遺體腳朝東方下葬；穆斯林也不火化，遺體側躺、臉朝麥加；巴哈伊信徒要葬在離過世地點近的地方，遺體朝向以色列的巴吉（Bahjí）。猶太社群則在 1952 年有了緊鄰林地墓園的南猶太墓園。' },
+    { t:'h', id:'famous', text:'長眠在林地墓園的人' },
     { t:'p', text:'1999 年，葛麗泰．嘉寶（Greta Garbo）的骨灰葬在林地小教堂南邊，那時她已經在紐約過世九年。網球名將 Molla Mallory 也長眠在這裡，她在美國網球錦標賽（今天的美網）拿過 8 座女單冠軍，是這項賽事女單的最多冠軍紀錄。2018 年過世的 DJ Avicii，告別式也在這裡舉行，不過他葬在市區的另一處墓園。' },
     { t:'img', size:'wide', src:'img/skogskyrkogarden/graves-road.jpg', alt:'一條柏油路彎過墓區，路旁是光禿的大樹和一排排墓碑' },
     { t:'img', size:'wide', src:'img/skogskyrkogarden/sculpture.jpg', alt:'墓區草地上的一座青銅人像雕塑，背後是灌木和松樹' },
     { t:'h', id:'death', text:'瑞典人怎麼安排死亡' },
     { t:'p', text:'在瑞典，只要登記戶籍、有應稅收入，不論信什麼宗教，都要透過稅單繳一筆喪葬費（begravningsavgift）。這筆錢涵蓋 25 年的墓位、下葬、火化、遺體運送，還有一間沒有宗教符號的告別式場地。全國的喪葬事務幾乎都由瑞典教會的教區經辦，斯德哥爾摩和 Tranås 是例外，由市政府負責，林地墓園就歸斯德哥爾摩市的墓園管理處。墓位使用權 25 年到期後，大多可以再續 15 年。' },
-    { t:'p', text:'1961 年，Lewerentz 設計的紀念林（Minneslunden）完成。選擇葬在紀念林的人，骨灰由工作人員安葬，親屬不在場，也沒有個人的墓碑，只有一處共用的地方可以放花，讓骨灰回到土地和自然。這是林地墓園裡唯一不能踩草地、只能走步道的區域。' },
+    { t:'p', text:'1961 年，Lewerentz 設計的紀念林（Minneslunden）完成，到 2020 年已經安葬了超過 7.7 萬人的骨灰，每年大約 1,400 人。選擇葬在紀念林的人，骨灰由工作人員安葬，親屬不在場，也沒有個人的墓碑，只有一處共用的地方可以放花，讓骨灰回到土地和自然。這是林地墓園裡唯一不能踩草地、只能走步道的區域。' },
   ],
   info:[
     ['名稱','林地墓園（Skogskyrkogården）'],
@@ -115,6 +125,7 @@ POST_DETAIL['skogskyrkogarden'] = {
     ['林地墓園冥想丘的樓梯有什麼特別？','冥想丘（Almhöjden）的樓梯由 Lewerentz 設計，階梯越往上越矮，讓送別親人的人爬到丘頂時不那麼沉重。'],
     ['林地墓園的禮拜堂可以進去參觀嗎？','禮拜堂只在告別式和斯德哥爾摩市立博物館的導覽時開放；火化場與信、望、聖十字三座禮拜堂整修中，預計 2027 年下半年完工。'],
     ['怎麼去林地墓園？','搭斯德哥爾摩地鐵綠線往 Farsta strand，在 Skogskyrkogården 站下車，從 T-Centralen 約 15 分鐘。'],
+    ['林地墓園的棺木是直立下葬或層層堆疊的嗎？','官方資料沒有直立或堆疊下葬的說法。林地墓園約 10.5 萬個墓位葬了將近 50 萬人，是因為一個墓位常葬不只一人：棺木墓通常可放一到兩具棺木再加骨灰罈，另外還有骨灰罈墓、骨灰墓和匿名的紀念林。'],
     ['葛麗泰．嘉寶葬在林地墓園嗎？','是，葛麗泰．嘉寶 1990 年在紐約過世，1999 年骨灰葬在林地墓園的林地小教堂南邊。'],
   ],
   sources:[
@@ -127,5 +138,8 @@ POST_DETAIL['skogskyrkogarden'] = {
     ['Wikipedia｜Skogskapellet（瑞典文，林地小教堂）','https://sv.wikipedia.org/wiki/Skogskapellet','查閱日期 2026-12-09'],
     ['Svenska kyrkan｜Begravningsavgiften（瑞典喪葬費）','https://www.svenskakyrkan.se/begravning/begravningsavgiften','查閱日期 2026-12-09'],
     ['Stockholms stad｜Vara gravrättsinnehavare（墓位使用權）','https://begravning.stockholm/vara-gravrattsinnehavare/','查閱日期 2026-12-09'],
+    ['Skogskyrkogården｜Burial traditions（埋葬方式與人數）','https://skogskyrkogarden.stockholm/en/visiting/outdoor-exhibition/burial-traditions/','查閱日期 2026-12-10'],
+    ['Skogskyrkogården｜A multiconfessional cemetery（各宗教墓區）','https://skogskyrkogarden.stockholm/en/visiting/outdoor-exhibition/a-multiconfessional-cemetery/','查閱日期 2026-12-10'],
+    ['Wikipedia｜Almhöjden（瑞典文，冥想丘與倒影池）','https://sv.wikipedia.org/wiki/Almh%C3%B6jden','查閱日期 2026-12-10'],
   ]
 };
