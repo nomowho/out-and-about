@@ -328,7 +328,7 @@ function block(b) {
     const alts = Array.isArray(b.alts) ? b.alts : caps.length === 2 ?   /* 12-06：alts 只給 alt、不顯示圖說（托馬爾） */ [caps[0].replace(/^左：/, '').replace(/[。\s]+$/, ''), caps[1].replace(/[。\s]+$/, '')] : [b.cap || '', b.cap || ''];
     // imgs 裡的某一格可以是陣列：那一格改成上下兩張疊放
     const cell = (s, i) => Array.isArray(s)
-      ? `<div class="stack">${s.map(x => img(x, alts[i], { sizes: '(max-width:700px) 50vw, 490px' })).join('')}</div>`
+      ? `<div class="stack">${s.map((x, j) => img(x, Array.isArray(alts[i]) ? alts[i][j] : alts[i], { sizes: '(max-width:700px) 50vw, 490px' })).join('')}</div>`   /* 12-09：alts 的某格也可以是陣列，上下兩張各自的 alt */
       : img(s, alts[i], { sizes: '(max-width:700px) 50vw, 490px' });
     return `<figure class="pair"><div class="two">${b.imgs.map(cell).join('')}</div>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
   }
