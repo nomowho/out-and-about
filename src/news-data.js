@@ -9,7 +9,7 @@ const NEWS = [
   src:'Dezeen', srcTitle:'Square toilet paper and cardboard lamps among highlights of Shigeru Ban retrospective', srcAuthor:'Lizzie Crook',
   url:'https://www.dezeen.com/2026/12/08/shigeru-bans-building-better-world/',
   title:'法國梅斯 2026 坂茂回顧展登場：龐畢度分館回看 40 年紙管建築，連方形衛生紙都進了展場',
-  dek:'日本建築師坂茂的回顧展《Building a Better World》在法國龐畢度中心梅斯分館舉行，展期 2026 年 12 月 5 日到 2027 年 8 月 30 日。展覽由他親自策展與設計，回顧 40 年生涯，展品有數百件手稿、模型、照片、影片，以及原寸的救災紙屋。',
+  dek:'坂茂回顧展 2026 年 12 月 5 日起在法國龐畢度中心梅斯分館舉行，展到 2027 年 8 月 30 日。日本建築師親自策展，用手稿、模型、影片與原寸救災紙屋，回顧 40 年創作。',
   body:[
     { h:'坂茂回顧展在哪裡看，展到什麼時候？', p:[
       '根據《Dezeen》12月8日報導，坂茂回顧展《Shigeru Ban Building a Better World》辦在法國梅斯的龐畢度中心梅斯分館，展期從 2026 年 12 月 5 日到 2027 年 8 月 30 日。這座分館本身就是坂茂的作品。',
