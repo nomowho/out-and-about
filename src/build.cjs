@@ -145,9 +145,10 @@ const pagedUrl = (base, number) => number === 1 ? base : base + 'page/' + number
 const pagination = (base, current, total) => total <= 1 ? '' : `<nav class="pagination" aria-label="分頁">${current > 1 ? `<a rel="prev" href="${pagedUrl(base, current - 1)}">← 上一頁</a>` : '<span></span>'}<span>第 ${current} / ${total} 頁</span>${current < total ? `<a rel="next" href="${pagedUrl(base, current + 1)}">下一頁 →</a>` : '<span></span>'}</nav>`;
 
 
+const catLabel = k => (k === 'FOOD' ? 'CUISINE' : k);   // 顯示名稱（2026-12-10 Nomo：FOOD 改 CUISINE，網址與資料鍵維持 food）
 const LITE = new Set(['FOOD', 'GUIDE']);   // A3b：篇數還少的分類，選單字色較淡（Nomo 11-18）
 const navLinks = on => `<a href="/news/"${on === 'NEWS' ? ' class="on" aria-current="page"' : ''}>NEWS</a><a href="/destinations/"${on === 'COUNTRIES' ? ' class="on" aria-current="page"' : ''}>DESTINATIONS</a>` +
-  Object.keys(CATS).map(k => { const c = [on === k ? 'on' : '', LITE.has(k) ? 'lite' : ''].filter(Boolean).join(' '); return `<a href="${url.cat(k)}"${c ? ` class="${c}"` : ''}${on === k ? ' aria-current="page"' : ''}>${k}</a>`; }).join('');
+  Object.keys(CATS).map(k => { const c = [on === k ? 'on' : '', LITE.has(k) ? 'lite' : ''].filter(Boolean).join(' '); return `<a href="${url.cat(k)}"${c ? ` class="${c}"` : ''}${on === k ? ' aria-current="page"' : ''}>${catLabel(k)}</a>`; }).join('');
 
 const PERSON = { '@type': 'Person', '@id': abs('/#nomo'), name: 'Nomo', alternateName: 'nomowho', url: abs('/about/'), sameAs: ['https://www.instagram.com/nomowho/'], description: '旅遊內容創作者，經營 Instagram @nomowho「我出去一下就回來」，寫建築、藝術、歷史與自然。' };
 const ORG = { '@type': 'Organization', '@id': abs('/#org'), name: '我出去一下就回來', alternateName: ['我出去一下', 'Out and About', 'nomowho', 'Nomo'], url: abs('/'), logo: { '@type': 'ImageObject', url: abs('/assets/browser-logo.png') }, sameAs: ['https://www.instagram.com/nomowho/'] };
@@ -212,7 +213,7 @@ ${ld.map(x => `<script type="application/ld+json">${JSON.stringify(structuredDat
     <a class="drawer-search" href="/stories/#story-query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>找文章</span></a>
     <p class="drawer-h">CATEGORY</p>
     <ul><li><a href="/news/"><b>NEWS</b><span>世界旅遊新訊</span></a></li>
-      ${Object.entries(CATS).map(([k, v]) => `<li><a href="${url.cat(k)}"><b>${k}</b><span>${v.zh}</span></a></li>`).join('')}</ul>
+      ${Object.entries(CATS).map(([k, v]) => `<li><a href="${url.cat(k)}"><b>${catLabel(k)}</b><span>${v.zh}</span></a></li>`).join('')}</ul>
     <p class="drawer-h">SERIES</p>
     <ul class="sm">${SERIES.map(s => `<li><a href="${url.series(s.id)}">${s.t}</a></li>`).join('')}</ul>
     <p class="drawer-h"><a href="/stories/">ALL STORIES</a></p>
@@ -250,7 +251,7 @@ const hasCardH = p => p.photo !== false && !!(POST_DETAIL[p.id] && POST_DETAIL[p
 const postCard = (p, { extra = '', place = true, hidden = false, cls = '', cover = false, land = false, cardImage = '', csizes = '(max-width:560px) calc(100vw - 40px), (max-width:1000px) 100vw, 560px' } = {}) => `
   <a class="card${cls ? ' ' + cls : ''}"${hidden ? ' hidden' : ''} href="${url.post(p.id)}">
     <figure>${extra}${cardImage ? img(cardImage, p.zh, { sizes: csizes, small: true }) : (cover || (land && (landCover(p) || hasCardH(p)))) && POST_DETAIL[p.id] && POST_DETAIL[p.id].cover ? img(POST_DETAIL[p.id].cardH || POST_DETAIL[p.id].cover, p.zh, { sizes: csizes, small: true }) : thumb(p)}</figure>
-    <div class="meta"><span class="cat">${p.cat}</span><time datetime="${iso(p.date)}">${p.date}</time></div>
+    <div class="meta"><span class="cat">${catLabel(p.cat)}</span><time datetime="${iso(p.date)}">${p.date}</time></div>
     <h3>${p.title}</h3>${place ? `<div class="place">${p.zh}，${p.area}</div>` : ''}
   </a>`;
 /* 首頁 Latest：編號橫向卡（參考 Casa BRUTUS Headlines，Nomo 11-18） */
@@ -370,8 +371,8 @@ for (const p of POSTS) {
   const images = [cover, ...d.body.flatMap(b => b.src ? [b.src] : (b.imgs || []).flat())].filter(Boolean);
   const relatedPool = relatedPosts(p, 12), related = relatedPool.slice(0, 3);   // 文字版「接著讀」用前 3 篇；文末卡片改推排名接著的另外 3 篇（11-28，避免兩處推薦同一組）
   const head = `
-      <nav class="crumb" aria-label="位置"><a href="/">TOP</a><i>›</i><a href="${url.cat(p.cat)}">${p.cat}</a><i>›</i><a href="${url.dest(p.region)}">${REGION_ZH[p.region] || p.region}</a></nav>
-      <div class="meta"><a href="${url.cat(p.cat)}">${p.cat}</a><span>· ${areaEn(p)}</span><time datetime="${iso(p.date)}">${p.date}</time></div>
+      <nav class="crumb" aria-label="位置"><a href="/">TOP</a><i>›</i><a href="${url.cat(p.cat)}">${catLabel(p.cat)}</a><i>›</i><a href="${url.dest(p.region)}">${REGION_ZH[p.region] || p.region}</a></nav>
+      <div class="meta"><a href="${url.cat(p.cat)}">${catLabel(p.cat)}</a><span>· ${areaEn(p)}</span><time datetime="${iso(p.date)}">${p.date}</time></div>
       <h1>${title}</h1>
       <p class="dek">${d.dek}</p>
       <div class="by"><span>文・攝影｜<b>Nomo</b></span>${d.visit ? `<span>造訪｜${d.visit}</span>` : ''}<span>${d.updated ? '更新' : '網站版'}｜<time datetime="${modOf(p, d)}">${modOf(p, d).replace(/-/g, '.')}</time></span><span>地點｜${p.zh}，${p.area}</span></div>`;
@@ -405,16 +406,16 @@ for (const p of POSTS) {
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': abs(u) + '#article', headline: cut(title, 110), name: title, description: desc,
       image: images.length ? images.slice(0, 6).map(s => abs('/' + s)) : [ogImg(p)], inLanguage: 'zh-Hant-TW',
-      datePublished: iso(p.date), dateModified: modOf(p, d), articleSection: `${p.cat} ${CATS[p.cat] ? CATS[p.cat].zh : ''}`.trim(),
+      datePublished: iso(p.date), dateModified: modOf(p, d), articleSection: `${catLabel(p.cat)} ${CATS[p.cat] ? CATS[p.cat].zh : ''}`.trim(),
       keywords: [p.zh, p.area, REGION_ZH[p.region] || p.region, CATS[p.cat] ? CATS[p.cat].zh : p.cat, '旅遊'].join(', '),
       mainEntityOfPage: { '@type': 'WebPage', '@id': abs(u) }, isPartOf: { '@id': abs('/#website') },
       author: PERSON, publisher: ORG,
       about: placeLd(p, d) },
-    crumbLd([['Out and About', '/'], [p.cat, url.cat(p.cat)], [title, u]])
+    crumbLd([['Out and About', '/'], [catLabel(p.cat), url.cat(p.cat)], [title, u]])
   ];
   if (d.faq) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: d.faq.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })) });
   page({ file: `stories/${p.id}/index.html`, title: `${title}｜Out and About`, desc, metaDescription: strip(d.metaDescription || '').trim() || desc, canonical: u, type: 'article', image: cover ? abs('/' + cover) : ogImg(p), style: 'post', nav: p.cat, main, ld, progress: true,
-    extraHead: `<meta property="article:published_time" content="${iso(p.date)}">\n${true ? `<meta property="article:modified_time" content="${modOf(p, d)}">\n` : ''}<meta property="article:author" content="Nomo">\n<meta property="article:section" content="${p.cat}">\n` });
+    extraHead: `<meta property="article:published_time" content="${iso(p.date)}">\n${true ? `<meta property="article:modified_time" content="${modOf(p, d)}">\n` : ''}<meta property="article:author" content="Nomo">\n<meta property="article:section" content="${catLabel(p.cat)}">\n` });
   sitemap.push({ loc: u, lastmod: modOf(p, d), images: images.map(s => abs('/' + s)) });
 }
 
@@ -534,9 +535,9 @@ const leadOf = list => [...list].filter(p => p.photo !== false).sort((a, b) => b
 const cardImg = p => p ? `img/${p.id}.jpg` : null;
 for (const [k, c] of Object.entries(CATS)) {
   const posts = postsNew.filter(p => hasCat(p, k));
-  listPage({ file: `category/${k.toLowerCase()}/index.html`, u: url.cat(k), label: 'CATEGORY　分類', h1: `${k} ${c.zh}`, desc: c.d, posts, lead: leadOf(posts), guideLink: k === 'GUIDE' ? {href: guideUrl, label: '青森冬季 3 天與 5 天行程'} : null, nav: k, crumb: 'CATEGORY',
+  listPage({ file: `category/${k.toLowerCase()}/index.html`, u: url.cat(k), label: 'CATEGORY　分類', h1: `${catLabel(k)} ${c.zh}`, desc: c.d, posts, lead: leadOf(posts), guideLink: k === 'GUIDE' ? {href: guideUrl, label: '青森冬季 3 天與 5 天行程'} : null, nav: k, crumb: 'CATEGORY',
     othersTitle: 'Other Categories', othersZh: '其他分類',
-    others: Object.entries(CATS).filter(([x]) => x !== k).map(([x, v]) => { const l = POSTS.filter(p => hasCat(p, x)); return { u: url.cat(x), t: `${x}　${v.zh}`, n: l.length, img: cardImg(leadOf(l)) }; }) });
+    others: Object.entries(CATS).filter(([x]) => x !== k).map(([x, v]) => { const l = POSTS.filter(p => hasCat(p, x)); return { u: url.cat(x), t: `${catLabel(x)}　${v.zh}`, n: l.length, img: cardImg(leadOf(l)) }; }) });
 }
 for (const s of SERIES) {
   const posts = s.ids.map(i => byId[i]).filter(Boolean);
@@ -579,7 +580,7 @@ for (const r of regions) {
     <script type="application/json" id="mapData">${JSON.stringify({
       countries: regions.map(r => ({ r, zh: REGION_ZH[r], u: url.dest(r), n: POSTS.filter(p => p.region === r).length })),
       cities: CITIES.map(c => ({ zh: c.zh, en: c.en, r: c.region, lat: c.lat, lng: c.lng,
-        posts: c.posts.map(id => byId[id]).filter(Boolean).map(p => ({ t: p.zh, s: p.title, u: url.post(p.id), cat: p.cat,
+        posts: c.posts.map(id => byId[id]).filter(Boolean).map(p => ({ t: p.zh, s: p.title, u: url.post(p.id), cat: catLabel(p.cat),
           img: p.photo === false ? '' : (fs.existsSync(path.join(ROOT, 'img', p.id + '.m.jpg')) ? '/img/' + p.id + '.m.jpg' : '/img/' + p.id + '.jpg') })) }))
     }).replace(/</g, '\\u003c')}</script>
     <section class="list box"><div class="grid countries">${cards.map(c => `
@@ -650,7 +651,7 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
       .map(f => `/${f.replace(/\.jpg$/, '.webp')} ${dims(f).w}w`).join(', ');
     if (webp) sources.push(`<source type="image/webp" srcset="${webp}" sizes="${heroSizes}">`);
     if (sources.length) photo = `<picture>${sources.join('')}${photo}</picture>`;
-    return `<a class="slide" href="${url.post(p.id)}" data-i="${i}"><figure>${i === 0 ? photo : photo.replace(' fetchpriority="high"', '').replace(/ (src|srcset)="/g, ' data-$1="')}${i ? `<noscript>${photo.replace(' fetchpriority="high"', ' loading="lazy"')}</noscript>` : ''}</figure><div class="cap"><div class="meta"><span class="cat">${p.cat}</span><time datetime="${iso(p.date)}">${p.date}</time></div><p class="ht">${p.title}</p></div></a>`;
+    return `<a class="slide" href="${url.post(p.id)}" data-i="${i}"><figure>${i === 0 ? photo : photo.replace(' fetchpriority="high"', '').replace(/ (src|srcset)="/g, ' data-$1="')}${i ? `<noscript>${photo.replace(' fetchpriority="high"', ' loading="lazy"')}</noscript>` : ''}</figure><div class="cap"><div class="meta"><span class="cat">${catLabel(p.cat)}</span><time datetime="${iso(p.date)}">${p.date}</time></div><p class="ht">${p.title}</p></div></a>`;
   }).join('');
   const main = `
 <h1 class="vh">我出去一下就回來｜Out and About：Nomo（nomowho）的旅行雜誌</h1>
@@ -849,7 +850,7 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
       : postCard(p, { cls: 'port' })).replace('<a class="card', `<a data-search="${esc([p.title, p.zh, p.area, p.region, REGION_ZH[p.region], strip(POST_DETAIL[p.id].dek)].join(' '))}" data-area="${[p.cat, ...(p.extraCats || [])].map(k => k.toLowerCase()).join(' ')}" class="card`)
       .replace(' loading="lazy"', i === 0 ? ' fetchpriority="high"' : ' loading="lazy"')
       .replace(/<h3>/g, '<h2>').replace(/<\/h3>/g, '</h2>')
-      .replace('<div class="meta"><span class="cat">', `<div class="meta"><b class="ini" aria-hidden="true" data-i="${p.cat[0]}"></b><span class="cat">`)
+      .replace('<div class="meta"><span class="cat">', `<div class="meta"><b class="ini" aria-hidden="true" data-i="${catLabel(p.cat)[0]}"></b><span class="cat">`)
       .replace(/(max-width:(?:560|700)px) calc(100vw - 40px)/, '(max-width:700px) 45vw') /* 手機統一小圖（Nomo 11-20），不再每 6 篇一張大圖 */).join('');
     const main = `
     <section class="top jtop"><div class="box">
@@ -858,7 +859,7 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
       <p>${POSTS.length} 篇，都是我親自走過的地方。可以依主題篩選。</p>
     </div></section>
     <section class="list box">
-      <nav class="areas" id="areas" aria-label="依主題篩選"><a href="#areas" data-area="" class="on" aria-current="true">全部<small>${POSTS.length}</small></a>${cats.map(k => `<a href="#${k.toLowerCase()}" data-area="${k.toLowerCase()}">${k}<small>${POSTS.filter(p => hasCat(p, k)).length}</small></a>`).join('')}</nav>
+      <nav class="areas" id="areas" aria-label="依主題篩選"><a href="#areas" data-area="" class="on" aria-current="true">全部<small>${POSTS.length}</small></a>${cats.map(k => `<a href="#${k.toLowerCase()}" data-area="${k.toLowerCase()}">${catLabel(k)}<small>${POSTS.filter(p => hasCat(p, k)).length}</small></a>`).join('')}</nav>
       <form class="story-search" role="search" hidden><label for="story-query">想去哪走走</label><div><input id="story-query" type="search" autocomplete="off" placeholder="地點、國家、建築或關鍵字"><button type="reset">清除</button></div><p id="search-status" role="status" aria-live="polite"></p></form>
       <div class="grid allgrid" id="all">${cards}</div>
     </section>`;
@@ -946,7 +947,7 @@ fs.writeFileSync(path.join(ROOT, 'llms.txt'), `# Out and About｜我出去一下
 
 完整內文（純文字）：${abs('/llms-full.txt')}
 
-${Object.entries(CATS).map(([k, c]) => { const l = postsNew.filter(p => hasCat(p, k)); return l.length ? `## ${k} ${c.zh}\n\n${l.map(p => `- [${POST_DETAIL[p.id].seoTitle || p.title}](${abs(url.post(p.id))}): ${cut(POST_DETAIL[p.id].dek, 120)}`).join('\n')}\n` : ''; }).join('\n')}
+${Object.entries(CATS).map(([k, c]) => { const l = postsNew.filter(p => hasCat(p, k)); return l.length ? `## ${catLabel(k)} ${c.zh}\n\n${l.map(p => `- [${POST_DETAIL[p.id].seoTitle || p.title}](${abs(url.post(p.id))}): ${cut(POST_DETAIL[p.id].dek, 120)}`).join('\n')}\n` : ''; }).join('\n')}
 ## NEWS 世界旅遊新訊
 
 ${newsAll.map(n => `- [${n.title}](${abs(url.news(n.id))}): ${cut(n.dek || '', 120)}`).join('\n')}
@@ -960,7 +961,7 @@ ${newsAll.map(n => `- [${n.title}](${abs(url.news(n.id))}): ${cut(n.dek || '', 1
 fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), `# Out and About｜我出去一下就回來（完整內文）\n\n作者：Nomo（Instagram @nomowho）　網站：${abs('/')}\n\n` +
   postsNew.map(p => { const d = POST_DETAIL[p.id]; return `---\n\n# ${d.seoTitle || p.title}\n\n網址：${abs(url.post(p.id))}\n地點：${p.zh}，${p.area}，${REGION_ZH[p.region] || p.region}　分類：${p.cat}　發佈：${iso(p.date)}　更新：${modOf(p, d)}　作者：Nomo\n\n${strip(d.dek)}\n\n${mdBody(d)}\n${d.info ? `## 旅行資訊\n\n${d.info.map(([k, v]) => `- ${strip(k)}：${strip(v)}`).join('\n')}\n\n` : ''}${d.faq ? `## 常見問題\n\n${d.faq.map(([q, a]) => `Q：${strip(q)}\nA：${strip(a)}\n`).join('\n')}\n` : ''}${d.sources ? `## 資料來源\n\n${d.sources.map(([t, h]) => `- ${strip(t)}：${h}`).join('\n')}\n\n` : ''}`; }).join('\n') +
   newsAll.map(n => `---\n\n# ${n.title}\n\n網址：${abs(url.news(n.id))}\n類型：世界旅遊新訊（編譯）　地點：${n.place}　發佈：${iso(n.date)}　原文：${n.src}〈${n.srcTitle}〉 ${n.url}\n\n${strip(n.dek || '')}\n\n${n.body.map(s => `${s.h ? `## ${strip(s.h)}\n\n` : ''}${s.p.map(strip).join('\n\n')}`).join('\n\n')}\n\n${n.faq && n.faq.length ? `## 常見問題\n\n${n.faq.map(([q, a]) => `Q：${strip(q)}\nA：${strip(a)}\n`).join('\n')}\n` : ''}`).join('\n'));
-const feedItems = [...postsNew.map(p => ({ t: POST_DETAIL[p.id].seoTitle || p.title, u: url.post(p.id), d: strip(POST_DETAIL[p.id].dek), date: p.date, c: p.cat })),
+const feedItems = [...postsNew.map(p => ({ t: POST_DETAIL[p.id].seoTitle || p.title, u: url.post(p.id), d: strip(POST_DETAIL[p.id].dek), date: p.date, c: catLabel(p.cat) })),
   ...newsAll.map(n => ({ t: n.title, u: url.news(n.id), d: strip(n.dek || ''), date: n.date, c: 'NEWS' }))].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 40);
 fs.writeFileSync(path.join(ROOT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
