@@ -497,6 +497,34 @@
       "height": 1279
     }
   ],
+  "img/aufzug-cafe/assemble.jpg": [
+    {
+      "file": "26ed8aaa6f2fcccc.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/aufzug-cafe/bar.jpg": [
+    {
+      "file": "1478594b4051fc92.webp",
+      "width": 720,
+      "height": 481
+    }
+  ],
+  "img/aufzug-cafe/before-front.jpg": [
+    {
+      "file": "88e7563b51bf9f0c.webp",
+      "width": 720,
+      "height": 1080
+    }
+  ],
+  "img/aufzug-cafe/before-inside.jpg": [
+    {
+      "file": "67cc94655d5b9804.webp",
+      "width": 720,
+      "height": 480
+    }
+  ],
   "img/aufzug-cafe/cake.jpg": [
     {
       "file": "0e7ed9df70e42918.webp",
@@ -507,6 +535,34 @@
       "file": "bc0890c90a4bb7c9.webp",
       "width": 720,
       "height": 1279
+    }
+  ],
+  "img/aufzug-cafe/cars.jpg": [
+    {
+      "file": "5645b58895dc9e37.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/aufzug-cafe/christian.jpg": [
+    {
+      "file": "46c674dfd48450d7.webp",
+      "width": 720,
+      "height": 1080
+    }
+  ],
+  "img/aufzug-cafe/cover-prinz.jpg": [
+    {
+      "file": "5aadbbbe7839fc1f.webp",
+      "width": 720,
+      "height": 486
+    }
+  ],
+  "img/aufzug-cafe/dismantle.jpg": [
+    {
+      "file": "bbebf1bb0c05511b.webp",
+      "width": 720,
+      "height": 480
     }
   ],
   "img/aufzug-cafe/front.jpg": [
@@ -552,11 +608,18 @@
       "height": 960
     }
   ],
-  "img/aufzug-cafe/official.jpg": [
+  "img/aufzug-cafe/renovation.jpg": [
     {
-      "file": "23fbaf6e953ac67d.webp",
+      "file": "db717417e49535f3.webp",
       "width": 720,
-      "height": 486
+      "height": 540
+    }
+  ],
+  "img/aufzug-cafe/room.jpg": [
+    {
+      "file": "2ad0bd2c3392479f.webp",
+      "width": 720,
+      "height": 481
     }
   ],
   "img/aufzug-cafe/table.jpg": [
@@ -7379,13 +7442,6 @@
       "height": 404
     }
   ],
-  "img/skogskyrkogarden/hedges.jpg": [
-    {
-      "file": "31f63fc6b42eaf16.webp",
-      "width": 720,
-      "height": 404
-    }
-  ],
   "img/skogskyrkogarden/pines.jpg": [
     {
       "file": "49d9c95695ce5d2d.webp",
@@ -9791,16 +9847,21 @@
       "height": 900
     }
   ],
-  "cover:img/aufzug-cafe/official.jpg": [
+  "cover:img/aufzug-cafe/cover-prinz.jpg": [
     {
-      "file": "46a1503b18f11bac.webp",
+      "file": "343edd2fff183d6b.webp",
       "width": 800,
       "height": 600
     },
     {
-      "file": "e51fb204e8a6735e.webp",
-      "width": 921,
-      "height": 691
+      "file": "9a200a1b4c49b974.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "d82161829ec8d4ee.webp",
+      "width": 1600,
+      "height": 1200
     }
   ],
   "cover:img/belvedere/cover.jpg": [
