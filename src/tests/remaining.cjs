@@ -18,11 +18,11 @@ ctx.pick('art',false);assert.deepEqual(secs.map(x=>x.hidden),[false,true,true]);
 ctx.searchInput.value='ＵＮＤＥＲ';ctx.pick('architecture',false);assert.deepEqual(secs.map(x=>x.hidden),[true,false,true]);
 ctx.searchInput.value='';ctx.pick('',false);assert(secs.every(x=>!x.hidden));
 console.log('PASS keyword search combines category and Unicode/case normalization');
-const html=read('stories/index.html');assert.equal((html.match(/data-search=/g)||[]).length,107);assert(html.includes('role="search" hidden'));assert(!/<h3>/.test(html.split('id="all">')[1].split('</section>')[0]));
+const html=read('stories/index.html');assert.equal((html.match(/data-search=/g)||[]).length,108);assert(html.includes('role="search" hidden'));assert(!/<h3>/.test(html.split('id="all">')[1].split('</section>')[0]));
 const firstPhoto=html.split('id="all">')[1].match(/<img[^>]+>/)[0];assert(firstPhoto.includes('fetchpriority="high"'));assert(!firstPhoto.includes('loading="lazy"'));
 const guides=JSON.parse(read('src/series-guides.json'));assert.equal(Object.keys(guides).length,8);for(const id of Object.keys(guides)){const h=read('series/'+id+'/index.html');assert(h.includes('旅行規劃'));assert.equal(guides[id].length,3);}
-console.log('PASS all 107 articles remain crawlable, eight guides have contextual links');
-const home=read('index.html');assert.equal((home.match(/<noscript>/g)||[]).length,17);assert(home.includes('image-fallback.js'));
+console.log('PASS all 108 articles remain crawlable, eight guides have contextual links');
+const home=read('index.html');assert.equal((home.match(/<noscript>/g)||[]).length,18);assert(home.includes('image-fallback.js'));
 const media=JSON.parse(read('src/mobile-images/manifest.json'));
 for(const [rel,variants]of Object.entries(media)){assert(variants.every(v=>v.width<=720));for(const v of variants)assert(fs.existsSync(path.join(root,'assets/mobile-images',v.file)));}
 for(const id of ['under','aomori-top10','sagrada-familia'])assert(read('stories/'+id+'/index.html').includes('media="(max-width:700px)" type="image/webp"'));

@@ -1,4 +1,15 @@
 {
+ "winter-top10": {
+  "side": {
+   "file": "img/winter-top10.jpg",
+   "stamp": "1270804:1796981749087",
+   "L": 51.4,
+   "a": 0.5,
+   "b": -3.1,
+   "C": 3.9,
+   "busy": 3.2
+  }
+ },
  "dolomiti-winter": {
   "side": {
    "file": "img/dolomiti-winter.jpg",

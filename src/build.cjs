@@ -51,7 +51,7 @@ const CATS = {
   GUIDE:        { zh: '指南', d: '一次整理好的行程與必訪清單。' }
 };
 const REGION_ORDER = ['Japan', 'Taiwan', 'Italy', 'Spain', 'France', 'Portugal', 'Austria', 'Germany', 'Hungary', 'Norway', 'Sweden', 'Denmark', 'Faroe', 'Russia', 'Vatican'];   // 梵蒂岡沒有子地區，放最後（Nomo 11-19）
-const REGION_ZH = { Japan: '日本', Taiwan: '台灣', Italy: '義大利', Vatican: '梵蒂岡', Spain: '西班牙', France: '法國', Portugal: '葡萄牙', Norway: '挪威', Denmark: '丹麥', Austria: '奧地利', Germany: '德國', Hungary: '匈牙利', Sweden: '瑞典', Faroe: '法羅群島', Russia: '俄羅斯' };
+const REGION_ZH = { Japan: '日本', Taiwan: '台灣', Italy: '義大利', Vatican: '梵蒂岡', Spain: '西班牙', France: '法國', Portugal: '葡萄牙', Norway: '挪威', Denmark: '丹麥', Austria: '奧地利', Germany: '德國', Hungary: '匈牙利', Sweden: '瑞典', Faroe: '法羅群島', Russia: '俄羅斯', World: '多國' };   // World：跨國總覽文（冬天十大 winter-top10，12-11），不產國家頁
 const AREA_EN = { '青森': 'AOMORI', '岩手': 'IWATE', '宮城': 'MIYAGI', '山形': 'YAMAGATA', '愛知': 'AICHI', '東京': 'TOKYO', '靜岡': 'SHIZUOKA', '屏東': 'PINGTUNG' };
 const areaEn = p => AREA_EN[p.area] || p.area.toUpperCase();
 const regions = REGION_ORDER.filter(r => POSTS.some(p => p.region === r));
@@ -349,7 +349,7 @@ function placeLd(p, d) {
   if (pl.alt) o.alternateName = pl.alt;
   if (pl.url) o.url = pl.url;
   if (pl.sameAs) o.sameAs = pl.sameAs;
-  o.address = Object.assign({ '@type': 'PostalAddress', addressRegion: p.area, addressCountry: p.region }, pl.address || {});
+  if (REGION_ORDER.includes(p.region)) o.address = Object.assign({ '@type': 'PostalAddress', addressRegion: p.area, addressCountry: p.region }, pl.address || {});
   if (pl.geo) o.geo = { '@type': 'GeoCoordinates', latitude: pl.geo[0], longitude: pl.geo[1] };
   return o;
 }
@@ -371,7 +371,7 @@ for (const p of POSTS) {
   const images = [cover, ...d.body.flatMap(b => b.src ? [b.src] : (b.imgs || []).flat())].filter(Boolean);
   const relatedPool = relatedPosts(p, 12), related = relatedPool.slice(0, 3);   // 文字版「接著讀」用前 3 篇；文末卡片改推排名接著的另外 3 篇（11-28，避免兩處推薦同一組）
   const head = `
-      <nav class="crumb" aria-label="位置"><a href="/">TOP</a><i>›</i><a href="${url.cat(p.cat)}">${catLabel(p.cat)}</a><i>›</i><a href="${url.dest(p.region)}">${REGION_ZH[p.region] || p.region}</a></nav>
+      <nav class="crumb" aria-label="位置"><a href="/">TOP</a><i>›</i><a href="${url.cat(p.cat)}">${catLabel(p.cat)}</a><i>›</i><a href="${REGION_ORDER.includes(p.region) ? url.dest(p.region) : '/destinations/'}">${REGION_ZH[p.region] || p.region}</a></nav>
       <div class="meta"><a href="${url.cat(p.cat)}">${catLabel(p.cat)}</a><span>· ${areaEn(p)}</span><time datetime="${iso(p.date)}">${p.date}</time></div>
       <h1>${title}</h1>
       <p class="dek">${d.dek}</p>
@@ -396,7 +396,7 @@ for (const p of POSTS) {
       ${d.faq ? `<section class="qa" id="qa"><h2><span class="en">Q&amp;A</span><span>常見問題</span></h2><dl>${d.faq.map(([q, a]) => `<dt>${q}</dt><dd>${a}</dd>`).join('')}</dl></section>` : ''}
       ${d.sources ? `<section class="refs" id="sources"><h2><span class="en">Sources</span><span>資料來源</span></h2><ol>${d.sources.map(([t, h, note]) => `<li><a href="${h}" target="_blank" rel="noopener">${t}</a>${note ? `<span>${note}</span>` : ''}</li>`).join('')}</ol></section>` : ''}
       ${authorBox(!!d.sources)}
-      <aside class="orig"><div class="in"><p><b>ORIGINALLY ON INSTAGRAM</b>這篇最早以圖卡形式發在 @nomowho，網站版補上了交通、時間與常見問題。</p><a href="${p.ig ? `https://www.instagram.com/nomowho/p/${p.ig}/` : 'https://www.instagram.com/nomowho/'}" target="_blank" rel="noopener">看 IG 原貼文</a></div></aside>
+      ${d.noOrig ? '' : `<aside class="orig"><div class="in"><p><b>ORIGINALLY ON INSTAGRAM</b>這篇最早以圖卡形式發在 @nomowho，網站版補上了交通、時間與常見問題。</p><a href="${p.ig ? `https://www.instagram.com/nomowho/p/${p.ig}/` : 'https://www.instagram.com/nomowho/'}" target="_blank" rel="noopener">看 IG 原貼文</a></div></aside>`}
     </article>
     ${moreCards.length ? `<section class="more"><div class="box">
       <div class="sh"><h2>More Stories</h2><span>接著讀</span></div>

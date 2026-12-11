@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "08202157cd57b8d33b1f50f136af540b19e6a24bdbe50871440ea34df54b2f4b",
+    "hash": "1b6d2054c03b93591b7889082e0b8efc4760471f69434cad7dc3fecc9cb1995e",
     "date": "2026-12-11"
   },
   "/stories/dolomiti-winter/": {
@@ -264,7 +264,7 @@
     "date": "2026-12-10"
   },
   "/stories/aufzug-cafe/": {
-    "hash": "7f13cc67c8d74f52dec8b50ec4a34b5ed91fe894c1befad009fd06bbdc9a741a",
+    "hash": "a0b92a56d17f40a91af173afb05de865376a67c0f3b5fa5e99d83cc9dad0a331",
     "date": "2026-12-11"
   },
   "/stories/ueda-shoji-museum/": {
@@ -476,28 +476,28 @@
     "date": "2026-12-11"
   },
   "/category/architecture/": {
-    "hash": "9da97bb58e803f31a3a8fd6c558c64cae64b9a3cdf34da276e91309b0a14b1ab",
-    "date": "2026-12-10"
+    "hash": "76115b915f451e384d2d0717c0549fc0e3e6969bfd293dadcb3e1e4a57d26ced",
+    "date": "2026-12-11"
   },
   "/category/art/": {
-    "hash": "fda44fd4ba871f5fa8bda641216720a4048aa0181390a10f4e171e365a98b587",
-    "date": "2026-12-10"
+    "hash": "63cf24b3f767c297ff0babff2dd0721eb3277f184a85fc68cb3bad15e6c377a2",
+    "date": "2026-12-11"
   },
   "/category/history/": {
-    "hash": "83ffb0b025487d57d8dcf52ae5256ed349f5a9159696f53eedbc9cdf4ae94fd0",
-    "date": "2026-12-10"
+    "hash": "8118f8771c01a94eefff39e8ec03fac50bee7f2cd67968b2beadb959710253fb",
+    "date": "2026-12-11"
   },
   "/category/nature/": {
-    "hash": "437f33574015b2e4c6a3e5dfef79fa1ca8f940afb39b7886de2bed6382054838",
-    "date": "2026-12-10"
+    "hash": "b3dce6478b127632a394a002f47c3bc26cba55e564927e0f5889f0721f96b890",
+    "date": "2026-12-11"
   },
   "/category/food/": {
-    "hash": "427852fd7aaa06b21c72dc1580e9128f2620482d2be7aa54dac647ae3fbb6e71",
-    "date": "2026-12-10"
+    "hash": "6228ec36ea189936c02ee717f225a52e60f995cb76de8149f41676204cbd8ea1",
+    "date": "2026-12-11"
   },
   "/category/guide/": {
-    "hash": "b6754789a42e4784040df46704599dd0555bbf1d2e6c5af023a073e0da4d61bb",
-    "date": "2026-12-10"
+    "hash": "b3fcdfc3460cb0559d6d3da37101629b26b54c19ba5fbc2a7b58f8e1fb4f36ab",
+    "date": "2026-12-11"
   },
   "/series/japan/": {
     "hash": "712d6f49185a69d9153f7de9195e6f72a053be2ff42963699ce6566c2b41076a",
@@ -592,16 +592,16 @@
     "date": "2026-12-05"
   },
   "/destinations/": {
-    "hash": "a50aaf31b819232f0c2d49ce0bad83a7e9a9487116bf4a6c1b081a5ab1cb703b",
-    "date": "2026-12-10"
+    "hash": "d73aa85f4194d9058c702f22043d736dffc4925689eeaf6d6ebec74d4939f5f3",
+    "date": "2026-12-11"
   },
   "/about/": {
     "hash": "20eb4b5a5b48c9a1355383fd88e0735d68baaebb2956da0519e52e5fcb35591d",
     "date": "2026-11-23"
   },
   "/stories/": {
-    "hash": "09c1247bfa9ec160e0502806d6e9d6a384dcdae690d1edc32ca6cb038e1ccfc2",
-    "date": "2026-12-10"
+    "hash": "b1212f40a1b01404a266999b29b60fbc5b3ffd48c7d472e5e03eead537cda4fe",
+    "date": "2026-12-11"
   },
   "/news/": {
     "hash": "8c074fb4fefe901f203cb6dcbdf5cde71ec76c0c2f52ed7c7fa9379a3306f530",
@@ -972,7 +972,7 @@
     "date": "2026-12-07"
   },
   "article:aufzug-cafe": {
-    "hash": "17704b2e1b2325f459e11edd96d1f055e852c9fb30584abb0b103436f1b5f8f4",
+    "hash": "f5b3b00dbfeae0618ecedbc115ba6448cfbb0c7be1723ddcdeb0dc4dcdaad95b",
     "date": "2026-12-11"
   },
   "article:ueda-shoji-museum": {
@@ -1140,8 +1140,8 @@
     "date": "2026-11-25"
   },
   "/404.html": {
-    "hash": "c37a675b4054b613de2d0365d67934ee871b65a4131b139699582f3ca31f3177",
-    "date": "2026-11-23"
+    "hash": "87d5f6cfbae6539529caa543164e3510d46beb147753167eb239d5460ced35d6",
+    "date": "2026-12-11"
   },
   "news:paris-nightclubs-revival-2026": {
     "hash": "78e3804114030015707a974d6a22308085685772239ac3a1767a4394974e9d08",
@@ -1365,7 +1365,7 @@
   },
   "/stories/santa-marta/": {
     "hash": "96fae996dc2bf578926394332c96922fad438df4a44f85914e36dbe3bded8121",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "news:copenhagen-kai-water-culture-house-2026": {
     "hash": "b34f131293a1b432c9aa49847befdc56e17beb9f237c64cc9d605256b418179d",
@@ -1417,6 +1417,14 @@
   },
   "/news/guggenheim-abu-dhabi-opening-2026/": {
     "hash": "b98e0da22c2d03da968551886d039515b79fcad02fef09dedcd70a6785324ec8",
+    "date": "2026-12-11"
+  },
+  "article:winter-top10": {
+    "hash": "d62d687d8e12f6176ff743719955186aa0ef609083a5148649d948bf356c54b8",
+    "date": "2026-12-11"
+  },
+  "/stories/winter-top10/": {
+    "hash": "ba373fcaef81e158416abfe7527a158399ddc072a5d12bd8d8aae8264142d003",
     "date": "2026-12-11"
   }
 }
