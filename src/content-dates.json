@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "8e5e85572f7ff9f0e486db2ab569a85617931de712faff43e561c9b467ac229e",
-    "date": "2026-12-10"
+    "hash": "7167cace47bac50a6903e483ad2f5f5326746bd7f2470ed16a051ab28663a9fe",
+    "date": "2026-12-11"
   },
   "/stories/dolomiti-winter/": {
     "hash": "8596e24640cdcd4407f9c1a1eea34671157d86f9e7d96efd4be326fd6e3e02b5",
@@ -464,16 +464,16 @@
     "date": "2026-12-10"
   },
   "/news/rapa-nui/": {
-    "hash": "764b59fd1746d7a1a4b139ada8e05011ee04e858511310d35d369abe5a2201da",
-    "date": "2026-12-10"
+    "hash": "8db880a9da37e7ae057c21504b25ca661d1ee1edadf3bf5ae4b6d18fab05ebf7",
+    "date": "2026-12-11"
   },
   "/news/chiricahua/": {
-    "hash": "5286d70c0f828f60651c15c510ca7fcbe22d3a8df315a8f3c319130c79dc3e50",
-    "date": "2026-12-10"
+    "hash": "cf32061efa12e8a989ff8300d7f51ad8b59a3839dbab9b249e369fe799e5763a",
+    "date": "2026-12-11"
   },
   "/news/beautiful-shops/": {
-    "hash": "15107129f3b83500ed653e95f32a8cffa6cd00c02bf41fa7e2e4b6076bd510ce",
-    "date": "2026-12-10"
+    "hash": "5bbf3320f7394a18b371f4f16790e71737f64e64ee29870b183bf6575e95a103",
+    "date": "2026-12-11"
   },
   "/category/architecture/": {
     "hash": "9da97bb58e803f31a3a8fd6c558c64cae64b9a3cdf34da276e91309b0a14b1ab",
@@ -604,12 +604,12 @@
     "date": "2026-12-10"
   },
   "/news/": {
-    "hash": "be058eca80bfd14be177bd9b08f5f16c53c5ec4144241415c03a4b2ff5201a10",
-    "date": "2026-12-10"
+    "hash": "8c074fb4fefe901f203cb6dcbdf5cde71ec76c0c2f52ed7c7fa9379a3306f530",
+    "date": "2026-12-11"
   },
   "/news/archive/": {
-    "hash": "4608134451fb3498089436145d4da90f9997434e6d4f892990aba649f1ed0cb7",
-    "date": "2026-12-10"
+    "hash": "807e08a3aa48b6f8079a8d28cc050e8dc82703cbaa70d47b1112970757341a64",
+    "date": "2026-12-11"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "8c356804e485723b349dbcea38c16cdd4b610302308d61c0feb88d62d53a8811",
-    "date": "2026-12-10"
+    "hash": "185b490feb9667bddb02d933921e5855793db659f2eacad5c2f33d6531064227",
+    "date": "2026-12-11"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1410,5 +1410,13 @@
   "/news/kyoto-bus-dual-pricing-2027/": {
     "hash": "bb1976e16a017463feedefe48ed17e4a06d55579f23571e439ba9b58e4920d7e",
     "date": "2026-12-10"
+  },
+  "news:guggenheim-abu-dhabi-opening-2026": {
+    "hash": "61cbf0491b5e9b7dafbaa5705517cbcc9ccff055de0b355ba1f469d70c86b8fa",
+    "date": "2026-12-10"
+  },
+  "/news/guggenheim-abu-dhabi-opening-2026/": {
+    "hash": "b98e0da22c2d03da968551886d039515b79fcad02fef09dedcd70a6785324ec8",
+    "date": "2026-12-11"
   }
 }
