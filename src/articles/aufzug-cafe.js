@@ -18,7 +18,7 @@
 // 店家照片（2026-12-11 Nomo 指示加入，Christian 寄來的 WeTransfer）：首圖改 Christian Prinz 拍的 Custom area（cover-prinz.jpg，4100px 原圖；取代 1024px 的 official.jpg）；
 //   內文新增 christian／cars／before-front／before-inside／renovation／dismantle／assemble／bar／room 共 9 張，署名依約定：預設「Aufzug Cafe」，檔名有攝影師就標 Christian Prinz – Little Prinz Productions
 //   ⚠️ 店家檔名與正文不一致、待 Nomo 決定：①淺色木頭車廂檔名寫「Stigler Elevator Car … from 1908」，正文依 Falter／MeinBezirk 推論寫 d’Ester 1908；
-//   ②Paternoster 檔名寫「Stigler from 1912」，正文寫 1911（Falter）。圖說暫不寫廠名與年份。資料夾另有 6 張 Nomo 這次沒列（原貌車廂 3 張、1906/1908 車廂、整修、施工中店面），未使用
+//   ②Paternoster 檔名寫「Stigler from 1912」，正文寫 1911（Falter）。圖說暫不寫廠名與年份。12-11 再加 3 張原安裝地點照（orig-*）；剩下未用：店內 1906 車廂、施工中店面、整修、Prinz 的雙車廂合照
 POST_DETAIL['aufzug-cafe'] = {
   seoTitle:'維也納 Aufzug Café：坐在百年老電梯裡喝咖啡，中央車站旁的電梯主題咖啡館',
   dek:'Aufzug Café 在維也納中央車站斜對面，2023 年秋天開幕。老闆 Christian Tauss 原本是修電梯的電機技師，收藏了十五座老電梯，挑出三座、四節車廂搬進店裡當座位：1906 年的新藝術裝飾車廂、d’Ester 工廠的木頭車廂，還有兩節 1911 年的 Paternoster 循環電梯。坐進去喝杯咖啡，像搭著電梯回到維也納的黃金年代。',
@@ -47,8 +47,10 @@ POST_DETAIL['aufzug-cafe'] = {
     { t:'h', id:'elevators', text:'Aufzug Café 的電梯來自哪裡' },
     { t:'p', text:'十五座收藏裡，店裡只放得下三座，一共四節車廂。一節是 1908 年 d’Ester 電梯工廠的木頭車廂，工廠當年在第三區的 Schlachthausgasse 15；一節是 Hanns Füglister 工廠 1906 年的裝飾車廂，木板雕著花紋、鑲著金色飾條，門上的銘牌還印著奧匈帝國時代的「皇家特許」字樣，工廠在第五區的 Embelgasse 17–19。另外兩節，來自同一座 Paternoster 循環電梯。' },
     { t:'img', size:'wide', src:'img/aufzug-cafe/cars.jpg', cap:"左邊是淺色的木頭車廂，右邊是鑲金色飾條的裝飾車廂。照片：Aufzug Cafe" },
+    { t:'pair', imgs:['img/aufzug-cafe/orig-fueglister.jpg','img/aufzug-cafe/orig-1908.jpg'], alts:['1906 年 Füglister 車廂原本裝在大樓裡的樣子','老車廂原本裝在樓梯間鐵籠裡的樣子'], cap:"搬進店裡之前，車廂原本裝在老大樓的樓梯間，外面圍著鍛鐵柵欄。左邊是 1906 年的 Füglister 車廂。照片：Aufzug Cafe" },
     { t:'p', text:'Paternoster 是拉丁文的「我們的天父」，主禱文的開頭。這種電梯沒有門，一串車廂掛在鏈條上不停循環，一側往上、一側往下，乘客看準時機自己跨進跨出，一節接一節轉過去的樣子很像念珠，名字就是從念珠來的。奧地利從 1960 年代起就不再核准新的 Paternoster，國內現存最老、還在運轉的一座，是 1910 年裝在施瓦岑貝格廣場旁 Haus der Industrie 的那一座。' },
     { t:'p', text:'店裡這兩節 Paternoster 車廂是 1911 年的，來自 Schottentor 旁的「前 CA 總部」。那棟大樓 1909 到 1912 年蓋好時，其實是 Wiener Bankverein 銀行的總行；1934 年銀行合併成 Creditanstalt-Bankverein，也就是維也納人說的 CA，這裡當了將近七十年的總部，一直用到 2002 年。現在它叫 Haus am Schottentor，一樓開了超市，地下室是健身房。' },
+    { t:'img', size:'tall', src:'img/aufzug-cafe/orig-paternoster.jpg', cap:"Paternoster 還在原大樓時的樣子，兩側車廂一上一下。照片：Aufzug Cafe" },
     { t:'p', text:'一百多年前，電梯在維也納還是奢侈品，所以做得特別講究。Christian 說，一座老電梯是各種手藝的大集合：鎖匠、木工、軟墊師傅，還有他本行的電機。開店前他就說過，要放進店裡的其中一節，是整批收藏裡最華麗、身世最多的一節，「電梯形式的新藝術極致」。' },
     { t:'p', text:'我坐進其中一節車廂，裡面剛好放得下一張小圓凳和一張大理石小桌，窗格是格子玻璃，點一杯咖啡、一塊蛋糕，就像搭著電梯慢慢升回二十世紀初。' },
     { t:'p', text:'這些車廂都不會動了。要讓它們重新運轉，得換上新的機械、再用玻璃整個包起來，Christian 寧可讓它們維持原樣，車廂的氛圍才對。所以車廂裡還是舊木頭的味道，只是多了剛煮好的咖啡香。' },
