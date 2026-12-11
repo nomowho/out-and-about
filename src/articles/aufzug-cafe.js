@@ -31,7 +31,7 @@ POST_DETAIL['aufzug-cafe'] = {
     address:{ streetAddress:'Wiedner Gürtel 4', addressLocality:'Wien', postalCode:'1040', addressCountry:'AT' }
   },
   body:[
-    { t:'p', text:'推門進去，吧台後面的老闆戴著一頂鑲金邊的小帽子，穿著一排銀扣的深藍制服，正低頭替一杯咖啡拉花。他的打扮不是隨便穿的，那是以前電梯服務員的制服。這間店的主角，就是那些電梯。' },
+    { t:'p', text:'推門進去，吧台後面的老闆戴著一頂鑲金邊的小帽子，穿著一排銀扣的深藍老式的電梯服務員制服，正專注低頭拉花。講究的打扮與滿滿的儀式感。這間店的主角，就是這些老得很有味道的電梯。' },
     { t:'img', size:'wide', src:'img/aufzug-cafe/glass.jpg', cap:"隔著吧台上的玻璃罐，光折成一道道彩虹。" },
     { t:'h', id:'what', text:'Aufzug Café 這間咖啡館' },
     { t:'p', text:'Aufzug 是德文的「電梯」。Aufzug Café 在維也納第四區的 Wiedner Gürtel 4，中央車站斜對面，離美景宮不遠，2023 年 10 月 21 日開幕。店面不大，原本是一間空著的吃角子老虎小店。' },
