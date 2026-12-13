@@ -9229,7 +9229,7 @@ A：附近有石梯坪海蝕地形、港口部落、大石鼻山步道，往南�
 # 斯德哥爾摩北歐博物館：像城堡的博物館，大廳坐著 6 公尺高的古斯塔夫・瓦薩國王
 
 網址：https://nomowho.com/stories/nordiska-museet/
-地點：北歐博物館，Stockholm，瑞典　分類：HISTORY　發佈：2022-04-14　更新：2026-11-25　作者：Nomo
+地點：北歐博物館，Stockholm，瑞典　分類：HISTORY　發佈：2022-04-14　更新：2026-12-13　作者：Nomo
 
 北歐博物館（Nordiska museet）在斯德哥爾摩的動物園島上，是瑞典最大的文化史博物館，收藏從十六世紀到今天的瑞典人生活。建築由 Isak Gustaf Clason 設計、1907 年落成，外觀像一座文藝復興城堡。一走進挑高的大廳，迎面就是雕塑家 Carl Milles 做的古斯塔夫・瓦薩國王坐像，高約 6 公尺。
 
@@ -9243,14 +9243,30 @@ A：附近有石梯坪海蝕地形、港口部落、大石鼻山步道，往南�
 
 ## 北歐博物館大廳的雕像
 
-大廳挑高好幾層樓，正中央坐著一尊巨大的古斯塔夫・瓦薩（Gustav Vasa）國王像，高約 6 公尺。古斯塔夫・瓦薩在十六世紀帶領瑞典脫離丹麥的控制，被視為現代瑞典的建國之父。
+大廳挑高好幾層樓，正中央坐著一尊巨大的古斯塔夫・瓦薩（Gustav Vasa）國王像，高約 6 公尺。古斯塔夫・瓦薩在十六世紀帶領瑞典脫離丹麥的控制，1523 年 6 月 6 日被推選為國王，被視為現代瑞典的建國之父。6 月 6 日後來也成了瑞典國慶日。
 
 這尊雕像出自瑞典最有名的雕塑家 Carl Milles 之手。1907 年開館時，先放的是石膏版本，直到 1925 年才換上現在這尊橡木雕像，上面的彩繪和貼金是由他的妻子 Olga Milles 完成的。
+
+雕像底座刻著「WARER SVENSKE」，意思是「當個瑞典人」，出自詩人 Daniel Fallström 的詩。還有一個說法：國王額頭上有一塊木頭，取自古斯塔夫・瓦薩親手種下的橡樹。
+
+
+## 大廳裡的北極展
+
+大廳裡還有一個北極展「The Arctic – While the Ice Is Melting」，2019 年 10 月開幕，講北極的生活和正在改變的環境。展場中央是一座可以走進去的巨大冰山，搭配來自格陵蘭、冰島、挪威、瑞典等地居民的紀錄短片，也看得到薩米人的文物。
+
+
+## 瑞典人怎麼過聖誕節
+
+聖誕節是大廳最熱鬧的時候。官網公告，2026 年的聖誕樹有 8 公尺高，從聖誕期第一個週日展到 2027 年 1 月 6 日。
+
+館裡的節慶展品看得到瑞典人過冬的方式。12 月 13 日的露西亞節（Lucia），扮露西亞的女孩頭戴蠟燭冠、穿白長袍、繫紅腰帶，在一年裡最黑的日子送來光；稻草紮成的聖誕山羊，則是瑞典聖誕少不了的角色。
 
 
 ## 北歐博物館的收藏
 
 這裡是瑞典最大的文化史博物館，收藏的是一般瑞典人的生活，不是王公貴族的珍寶：從十六世紀到今天的服裝、家具、餐桌擺設、節慶習俗，到北歐原住民薩米人的文化。從歷史、文化、藝術到建築本身都很值得看，想了解瑞典人怎麼生活、怎麼過節，這裡是最好的起點。
+
+傳統服飾的刺繡和蕾絲做得很細。瑞典最有名的手工藝品達拉木馬（Dalahäst）也在這裡，它當年在斯德哥爾摩博覽會上賣得非常好。
 
 博物館就在動物園島上，旁邊是瓦薩沉船博物館，往裡走還有露天博物館斯堪森，可以安排一整天慢慢逛。
 
@@ -9259,7 +9275,7 @@ A：附近有石梯坪海蝕地形、港口部落、大石鼻山步道，往南�
 - 名稱：北歐博物館（Nordiska museet）
 - 地點：斯德哥爾摩動物園島（Djurgården）
 - 建築：Isak Gustaf Clason 設計，1907 年開館
-- 必看：大廳 Carl Milles 的古斯塔夫・瓦薩坐像（約 6 公尺）
+- 必看：大廳 Carl Milles 的古斯塔夫・瓦薩坐像（約 6 公尺）、北極展
 - 順遊：瓦薩沉船博物館、斯堪森露天博物館
 - 造訪時間：1 月
 
@@ -9278,6 +9294,8 @@ A：它是瑞典最大的文化史博物館，收藏從十六世紀到今天瑞�
 
 - Nordiska museet｜Discover the building（Carl Milles 古斯塔夫・瓦薩像）：https://www.nordiskamuseet.se/en/exhibitions/discover-the-building/
 - Nordiska museet｜The history of the building（1883 年競圖、1907 年開館、Clason）：https://www.nordiskamuseet.se/en/about-us/the-history-of-the-building
+- Nordiska museet｜The Arctic – While the Ice Is Melting：https://www.nordiskamuseet.se/en/exhibitions/arctic/
+- Nordiska museet｜Christmas at Nordiska museet：https://www.nordiskamuseet.se/en/visit-us/christmas-at-nordiska-museet/
 
 
 ---

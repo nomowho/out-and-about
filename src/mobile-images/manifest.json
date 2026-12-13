@@ -5278,6 +5278,130 @@
       "height": 406
     }
   ],
+  "img/nordiska-museet.jpg": [
+    {
+      "file": "9adc13b30889e011.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "15333aeeecdbc088.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/arctic.jpg": [
+    {
+      "file": "8e98127d241a8333.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/costume.jpg": [
+    {
+      "file": "30a8f510febcc43e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/cover.jpg": [
+    {
+      "file": "eecffd352109d7a6.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/nordiska-museet/dome.jpg": [
+    {
+      "file": "67af35ad1e5c9491.webp",
+      "width": 720,
+      "height": 1282
+    }
+  ],
+  "img/nordiska-museet/door.jpg": [
+    {
+      "file": "be1cf412844165c0.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/nordiska-museet/facade.jpg": [
+    {
+      "file": "e02a2374c68ac7ef.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/nordiska-museet/ginger.jpg": [
+    {
+      "file": "a042e0f06632c513.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/goat.jpg": [
+    {
+      "file": "a62b15c36c71500d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/hall.jpg": [
+    {
+      "file": "41efd51e599d6d4a.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/nordiska-museet/horse.jpg": [
+    {
+      "file": "81bbab3b9692f3f5.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/iceberg.jpg": [
+    {
+      "file": "d306cf8dd13acb6f.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/lucia.jpg": [
+    {
+      "file": "05d57af9a38188e7.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/side.jpg": [
+    {
+      "file": "632756f8f5b17eaf.webp",
+      "width": 720,
+      "height": 434
+    }
+  ],
+  "img/nordiska-museet/throne.jpg": [
+    {
+      "file": "e5909f3dde632cc0.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/nordiska-museet/tree.jpg": [
+    {
+      "file": "486de3f30805ddc4.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/nordiska-museet/xmas.jpg": [
+    {
+      "file": "4d6502c07d2e20e7.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/obras-do-fidalgo.jpg": [
     {
       "file": "5a3397dc2d929b42.webp",
@@ -10246,6 +10370,23 @@
       "height": 854
     }
   ],
+  "cover:img/nordiska-museet/cover.jpg": [
+    {
+      "file": "1b81bfaab794f574.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "1f25da73ff5915fe.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "85ee2c5a7d21f35b.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
   "cover:img/obras-do-fidalgo/cover.jpg": [
     {
       "file": "68e8559743b3b7b5.webp",
@@ -10625,6 +10766,23 @@
     },
     {
       "file": "41a642285d94ce98.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/oirase/content-01_card.jpg": [
+    {
+      "file": "e7c399da6258c9b1.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "ab9f8e7608f7877d.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "b8a0d5fc855af9e2.webp",
       "width": 1600,
       "height": 1200
     }

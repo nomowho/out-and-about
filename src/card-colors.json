@@ -1330,6 +1330,17 @@
    "busy": 7
   }
  },
+ "nordiska-museet": {
+  "side": {
+   "file": "img/nordiska-museet.jpg",
+   "stamp": "272220:1797153490241",
+   "L": 37.5,
+   "a": 5.4,
+   "b": 18.1,
+   "C": 19.6,
+   "busy": 18.4
+  }
+ },
  "urban-rigger": {
   "side": {
    "file": "img/urban-rigger.jpg",
