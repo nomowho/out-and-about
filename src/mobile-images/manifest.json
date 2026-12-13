@@ -219,6 +219,88 @@
       "height": 1279
     }
   ],
+  "img/anonymouse.jpg": [
+    {
+      "file": "9e0ef17780c4ff29.webp",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "3c793e8d14d936c4.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/anonymouse/cover.jpg": [
+    {
+      "file": "570da6bfdec243f6.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/anonymouse/crowd.jpg": [
+    {
+      "file": "be51c72c2169e9d1.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/anonymouse/emmus.jpg": [
+    {
+      "file": "0908a06069281050.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/anonymouse/family.jpg": [
+    {
+      "file": "aa58f2af963e28fe.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/anonymouse/kid.jpg": [
+    {
+      "file": "6cc90347d518d2fb.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/anonymouse/kneel.jpg": [
+    {
+      "file": "8ddd0e1c3032f167.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/anonymouse/red.jpg": [
+    {
+      "file": "1fa11bf254fce453.webp",
+      "width": 720,
+      "height": 885
+    }
+  ],
+  "img/anonymouse/restaurant.jpg": [
+    {
+      "file": "75e1f4ef017c0843.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/anonymouse/shops.jpg": [
+    {
+      "file": "4db80e3e39f8ded5.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/anonymouse/street.jpg": [
+    {
+      "file": "242e8913e16af858.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/aoi-celestie.jpg": [
     {
       "file": "e2b9f0a35d18be2a.webp",
@@ -10004,6 +10086,23 @@
       "file": "4ea20735957830cf.webp",
       "width": 1200,
       "height": 900
+    }
+  ],
+  "cover:img/anonymouse/cover.jpg": [
+    {
+      "file": "b7755f64d27c084c.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "ce3ce4dc414ed172.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "78b7fa2515d48269.webp",
+      "width": 1600,
+      "height": 1200
     }
   ],
   "cover:img/aufzug-cafe/cover-prinz.jpg": [

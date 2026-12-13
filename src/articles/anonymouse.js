@@ -1,43 +1,62 @@
-// 馬爾默的老鼠商店街 Anonymouse｜由 IG 貼文 CXyqaSRPyiC（2021-12-22，53 讚）改寫；單張照片，無圖卡文字
+// 馬爾默的老鼠商店街 Anonymouse｜由 IG 貼文 CXyqaSRPyiC（2021-12-22，53 讚）改寫
 // 查證（2026-11-20）：Anonymouse（AnonyMouse）是瑞典的雙人藝術團體，2016–2025 年在公共空間設置老鼠尺寸的微型店面；
-//   第一件作品是 2016 年出現在馬爾默 Bergsgatan 的餐廳 Il Topolino，旁邊是堅果店 Noix de Vie（Bergsgatan 與 Almbacksgatan 轉角）；
-//   作品包含藥局、爵士酒吧、書店、理髮店（Hair and Furrever）等，遍及瑞典、法國與曼島約 25 處；兩位藝術家後來公開身分並結束計畫（Wikipedia、My Modern Met、Inquirer）
-// ⚠️ IG 原文更正：「瑞典的藝術團體」補上名稱 Anonymouse；IG 寫地點為 Kungsgatan，查到的首件作品在 Bergsgatan，網站版不寫街名；
-//   「當鋪」查無出處，不寫；「還持續開新店」已過時：計畫已在 2025 年結束，網站版改寫並提醒現場作品可能已移除
-// 造訪時間：1 月（Nomo 2026-11-20 確認）
-// 照片：Nomo 2026-11-20 指示先不放；原始 IG 圖在 output/photos/_ig-import/CXyqaSRPyiC/
+//   第一件作品是 2016 年馬爾默 Bergsgatan 的餐廳 Il Topolino 與堅果店 Noix de Vie
+// 查證（2026-12-13）：2019 年 12 月 Kungsgatan 28 開二手店 Emmus 與旁邊的印度餐廳（sv.wikipedia；與照片招牌、路牌相符；
+//   Sydsvenskan 轉載版寫 Kungsgatan／Sturegatan 轉角）。藥局 2020-07、唱片行 2020-08 在 Lund（sv/en.wikipedia）。
+//   馬爾默博物館大展 2026-12-13～2027-12-30，約二十件老鼠屋、Il Topolino 12 倍可走入（馬爾默市府新聞稿 2026-12-07）；
+//   展品是否含 Kungsgatan 兩家沒有資料，正文不寫
+// ⚠️ IG 原文更正：「當鋪」實為二手店（second paw）；「還持續開新店」已過時（2025 年 2 月宣布結束）
+// 造訪時間：1 月（照片拍攝日）
+// 照片：Nomo 2026-12-13 指定（output/photos/_待補照片/10_瑞典/anonymouse_老鼠商店街/）：首圖＝DSC05816、
+//   橫式縮圖＝IMG_2457（cardH）、直式縮圖＝IMG_2456（img/anonymouse.jpg，cardV）
 POST_DETAIL['anonymouse'] = {
-  seoTitle:'馬爾默街邊的老鼠商店街 Anonymouse：牆角裡的迷你餐廳、堅果店和藥局',
-  dek:'Anonymouse 是一個瑞典的匿名藝術團體，2016 年在馬爾默的牆角蓋了第一家「給老鼠的」迷你義大利餐廳 Il Topolino，旁邊還有一家堅果店。之後幾年，他們在瑞典、法國等地陸續開了藥局、書店、理髮店等二十幾家老鼠商店，每一家的招牌、家具和小細節都精緻得驚人。這個計畫在 2025 年畫下句點。',
-  updated:'2026-11-20',
+  seoTitle:'馬爾默老鼠商店街 Anonymouse：牆角的迷你印度餐廳、二手店，和博物館大展',
+  dek:'瑞典藝術團體 Anonymouse 為街頭的老鼠蓋起商店街。馬爾默 Kungsgatan 的牆角有迷你印度餐廳和二手店 Emmus，傢俱擺設都非常精緻。計畫在 2025 年收工，馬爾默博物館的大展從 2026 年 12 月 13 日展到 2027 年 12 月 30 日。',
+  updated:'2026-12-13',
+  cover:'img/anonymouse/cover.jpg',
+  cardH:'img/anonymouse/kid.jpg',
+  cardV:true,
   place:{
-    alt:['Anonymouse','AnonyMouse','Il Topolino','Noix de Vie','老鼠商店街'],
-    address:{ addressLocality:'Malmö', addressCountry:'SE' }
+    alt:['Anonymouse','AnonyMouse','Emmus','Il Topolino','老鼠商店街'],
+    address:{ streetAddress:'Kungsgatan 28', addressLocality:'Malmö', addressCountry:'SE' }
   },
   body:[
-    { t:'p', text:'走在馬爾默的街上，一定要記得低頭。在某棟建築的牆角，你可能會發現一扇比手掌還小的木門，門上掛著招牌，窗戶裡擺著桌椅、餐具，甚至還有一張迷你的菜單。這不是給人用的，是給老鼠用的。' },
-    { t:'h', id:'who', text:'Anonymouse' },
-    { t:'p', text:'Anonymouse 是一個瑞典的匿名藝術團體，由兩位藝術家組成。2016 年的冬天，他們在馬爾默的牆角做了第一件作品：一家叫 Il Topolino（義大利文的「小老鼠」）的迷你義大利餐廳，旁邊還開了一家堅果店 Noix de Vie。有一天突然出現在街邊，沒有人知道是誰做的，很快就在網路上爆紅。' },
-    { t:'h', id:'shops', text:'Anonymouse 做的老鼠商店' },
-    { t:'p', text:'之後幾年，他們陸續在瑞典各地，甚至法國等地，開了二十幾家「老鼠店」：餐廳、藥局、爵士酒吧、書店，還有一家叫 Hair and Furrever 的理髮店。每一家的招牌、櫥窗和室內陳設都做得極為精緻，店裡的家具和擺設細節多到看不完。' },
-    { t:'p', text:'這些作品最可愛的地方，是它們看起來就像真的在營業。路過的人蹲下來看，常常一看就是好幾分鐘，整條街都被療癒了。' },
-    { t:'h', id:'now', text:'現在的 Anonymouse 老鼠商店' },
-    { t:'p', text:'這個計畫從 2016 年一路做到 2025 年，兩位藝術家後來公開了自己的身分，正式結束 Anonymouse。街頭的作品本來就容易損壞或被移除，所以現在去馬爾默，不一定還找得到當年的老鼠商店街。如果剛好遇到，那就是很幸運的街邊尋寶了。' },
+    { t:'p', text:'瑞典的藝術團體 Anonymouse 為了街頭流竄的老鼠，在馬爾默（Malmö）的路邊蓋起了商店街。走在路上記得低頭，比膝蓋還矮的牆角裡，有招牌、有櫥窗、有燈光，就是沒有給人進去的門。' },
+    { t:'img', size:'tall', src:'img/anonymouse/street.jpg', alt:'Kungsgatan 街角的老屋，牆腳藏著兩間迷你店面' },
+    { t:'h', id:'where', text:'馬爾默的老鼠商店街在哪裡？' },
+    { t:'p', text:'我們找到的兩家店在 Kungsgatan 28，2019 年 12 月開張，去的時候才剛營業沒多久。人行道上圍了一圈人，大人蹲著、跪著，小朋友乾脆趴在地上，整條街都在陪老鼠逛街。' },
+    { t:'pair', imgs:['img/anonymouse/crowd.jpg','img/anonymouse/kneel.jpg'], alts:['一群人圍在街角看老鼠商店','大人跪在人行道上看迷你店面'] },
+    { t:'h', id:'restaurant', text:'老鼠的印度餐廳' },
+    { t:'p', text:'一家是印度餐廳，招牌寫著 पनीर（paneer，印度起司）和 Indian Restaurant。綠色的拱窗裡亮著燈，樓上的窗戶也透著光，像是晚餐時段正要開始。旁邊小階梯的門口，還有 AnonyMouse 的老鼠標誌。' },
+    { t:'img', size:'wide', src:'img/anonymouse/restaurant.jpg', alt:'綠色拱窗的迷你印度餐廳' },
+    { t:'h', id:'emmus', text:'老鼠的二手店 Emmus' },
+    { t:'p', text:'隔壁是二手店 Emmus，招牌下寫著 Second Paw。人類的二手是 second hand，老鼠的當然要用爪子算。櫥窗裡掛著迷你大衣和條紋上衣，另一邊擺著鍋子和盤子，連舊貨的那股味道都快聞到了。' },
+    { t:'img', size:'tall', src:'img/anonymouse/emmus.jpg', alt:'米黃色門面的迷你二手店 Emmus' },
+    { t:'img', size:'wide', src:'img/anonymouse/kid.jpg', alt:'穿黃色雪衣的小朋友趴在老鼠商店前' },
+    { t:'pair', imgs:['img/anonymouse/family.jpg','img/anonymouse/red.jpg'], alts:['一家人蹲在老鼠商店前拍照','戴紅帽的小朋友湊近迷你店面'] },
+    { t:'h', id:'shops', text:'Anonymouse 還開過哪些老鼠商店？' },
+    { t:'p', text:'故事從 2016 年開始。第一件作品是馬爾默 Bergsgatan 牆角的迷你義大利餐廳 Il Topolino（小老鼠），旁邊是堅果店 Noix de Vie，餐廳菜單上還真的有起司和餅乾。之後陸續開了理髮店、偵探社、隆德（Lund）的藥局和唱片行，版圖一路拓展到法國、曼島、美國和加拿大。店裡的傢俱擺設和細節都非常精緻，真是太可愛了。' },
+    { t:'img', size:'wide', src:'img/anonymouse/shops.jpg', alt:'花崗岩牆腳下並排的兩間老鼠商店' },
+    { t:'h', id:'now', text:'現在還看得到老鼠商店街嗎？' },
+    { t:'p', text:'2025 年 2 月，匿名多年的兩位藝術家 Elin Westerholm 和 Lupus Nensén 公開身分，也宣布 Anonymouse 收工。街邊的小店容易損壞或被移除，現在去不一定找得到了。' },
+    { t:'p', text:'好消息是，馬爾默博物館的「AnonyMouse」大展 2026 年 12 月 13 日開幕，展到 2027 年 12 月 30 日。保存下來的二十件左右老鼠屋排成一個街區，第一家餐廳 Il Topolino 還放大 12 倍，人類終於可以走進去坐一坐。到瑞典，一定不要錯過這趟尋寶。' },
   ],
   info:[
     ['名稱','Anonymouse（AnonyMouse）'],
-    ['性質','瑞典匿名藝術團體的老鼠尺寸微型街頭裝置'],
-    ['首件作品','2016 年，馬爾默的迷你餐廳 Il Topolino 與堅果店 Noix de Vie'],
-    ['現況','計畫已在 2025 年結束，街頭作品可能已移除'],
+    ['街頭店面','馬爾默 Kungsgatan 28（印度餐廳、二手店 Emmus，可能已移除）'],
+    ['大展','Malmö museum「AnonyMouse」，2026/12/13–2027/12/30'],
+    ['展館地址','Malmöhusvägen 6, Malmö'],
     ['造訪時間','1 月'],
   ],
   faq:[
-    ['Anonymouse 是什麼？','是瑞典的匿名雙人藝術團體，2016 到 2025 年在街頭設置老鼠尺寸的迷你店面，例如餐廳、藥局、書店和理髮店。'],
-    ['Anonymouse 的第一家老鼠店在哪裡？','在瑞典馬爾默，2016 年出現的迷你義大利餐廳 Il Topolino，旁邊還有堅果店 Noix de Vie。'],
-    ['現在還看得到 Anonymouse 的作品嗎？','計畫已在 2025 年結束，街頭作品容易損壞或被移除，現場不一定還找得到。'],
+    ['Anonymouse 是什麼？','Anonymouse 是瑞典的雙人藝術團體，2016 到 2025 年在街頭設置老鼠尺寸的迷你店面，例如餐廳、二手店、藥局和理髮店。'],
+    ['馬爾默的老鼠商店在哪裡？','印度餐廳和二手店 Emmus 設在 Kungsgatan 28；街頭作品容易損壞或被移除，現場不一定還找得到。'],
+    ['現在哪裡看得到 Anonymouse 的作品？','馬爾默博物館（Malmö museum）的「AnonyMouse」大展，展期 2026 年 12 月 13 日到 2027 年 12 月 30 日。'],
   ],
   sources:[
-    ['Wikipedia｜Anonymouse (collective)（2016–2025 年、Il Topolino、Noix de Vie）','https://en.wikipedia.org/wiki/Anonymouse_(collective)','查閱日期 2026-11-20'],
-    ['My Modern Met｜AnonyMouse Street Artists Install Miniature Shops for Mice','https://mymodernmet.com/anonymouse-miniature-art-mice-shops','查閱日期 2026-11-20'],
+    ['Wikipedia（瑞典文）｜Anonymouse（Kungsgatan 28、Emmus、藥局）','https://sv.wikipedia.org/wiki/Anonymouse','查閱日期 2026-12-13'],
+    ['Wikipedia｜Anonymouse (collective)（2016–2025 年、公開身分）','https://en.wikipedia.org/wiki/Anonymouse_(collective)','查閱日期 2026-12-13'],
+    ['Malmö stad｜AnonyMouse 大展新聞稿','https://mynewsdesk.com/se/malmo/pressreleases/pressvisning-anonymouse-beroemda-mushus-staells-ut-paa-malmoe-museum-3485908','查閱日期 2026-12-13'],
+    ['Daily Scandinavian｜Il Topolino 與 Noix de Vie','https://www.dailyscandinavian.com/mouse-sized-restaurant-sweden/','查閱日期 2026-12-13'],
   ]
 };
