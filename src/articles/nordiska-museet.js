@@ -7,7 +7,8 @@
 // ⚠️ IG 原文「城堡」為外觀形容，保留；「北歐限定」改為「瑞典最大的文化史博物館」（官網介紹）
 // 造訪時間：1 月（Nomo 2026-11-20 確認）
 // 照片：Nomo 2026-12-13 補上（output/photos/_待補照片/10_瑞典/nordiska-museet_北歐博物館/）：首圖＝DSC06032、直式縮圖＝DSC06032 置中裁 3:4（cardV）、橫式縮圖＝DSC06046（cardH）、
-//   併圖＝IMG_3033＋DSC06031（裁 3:4）。未用：06044（與 3009 相近）、2993（騎馬像身分未查到）、3006（人偶身分不明）、3024（孩童入鏡）、「冰川壁畫博物館空間.png」（招牌文字變形，疑似 AI 修圖）
+//   併圖＝IMG_3033＋DSC06031（裁 3:4）。12-13 Nomo 追加：06046 放內文、06044 與 3009 上下併、「冰川壁畫博物館空間.png」放北極展段。
+//   未用：2993（騎馬像身分未查到）、3006（人偶身分不明）、3024（孩童入鏡）
 POST_DETAIL['nordiska-museet'] = {
   seoTitle:'斯德哥爾摩北歐博物館：像城堡的博物館，大廳坐著 6 公尺高的古斯塔夫・瓦薩國王',
   dek:'北歐博物館（Nordiska museet）在斯德哥爾摩的動物園島上，是瑞典最大的文化史博物館，收藏從十六世紀到今天的瑞典人生活。建築由 Isak Gustaf Clason 設計、1907 年落成，外觀像一座文藝復興城堡。一走進挑高的大廳，迎面就是雕塑家 Carl Milles 做的古斯塔夫・瓦薩國王坐像，高約 6 公尺。',
@@ -32,10 +33,12 @@ POST_DETAIL['nordiska-museet'] = {
     { t:'p', text:'大廳挑高好幾層樓，正中央坐著一尊巨大的古斯塔夫・瓦薩（Gustav Vasa）國王像，高約 6 公尺。古斯塔夫・瓦薩在十六世紀帶領瑞典脫離丹麥的控制，1523 年 6 月 6 日被推選為國王，被視為現代瑞典的建國之父。6 月 6 日後來也成了瑞典國慶日。' },
     { t:'img', size:'tall', src:'img/nordiska-museet/dome.jpg', cap:'抬頭是圓頂和彩繪玻璃，國王就坐在正下方。' },
     { t:'p', text:'這尊雕像出自瑞典最有名的雕塑家 Carl Milles 之手。1907 年開館時，先放的是石膏版本，直到 1925 年才換上現在這尊橡木雕像，上面的彩繪和貼金是由他的妻子 Olga Milles 完成的。' },
+    { t:'img', size:'wide', src:'img/nordiska-museet/side.jpg', cap:'從側面看，鬍子、王冠和紅袍的紋樣都很清楚。' },
     { t:'p', text:'雕像底座刻著「WARER SVENSKE」，意思是「當個瑞典人」，出自詩人 Daniel Fallström 的詩。還有一個說法：國王額頭上有一塊木頭，取自古斯塔夫・瓦薩親手種下的橡樹。' },
-    { t:'img', size:'wide', src:'img/nordiska-museet/throne.jpg', cap:'繞到王座後面，整座大廳和走動的人都在腳下。' },
+    { t:'stack', imgs:['img/nordiska-museet/throne.jpg','img/nordiska-museet/back.jpg'], alts:['從側後方看古斯塔夫・瓦薩坐像','從王座正後方看大廳'], cap:'上：繞到王座側後方，走動的人都在腳下。下：正後方看出去，是國王每天的視野。' },
     { t:'h', id:'arctic', text:'大廳裡的北極展' },
     { t:'p', text:'大廳裡還有一個北極展「The Arctic – While the Ice Is Melting」，2019 年 10 月開幕，講北極的生活和正在改變的環境。展場中央是一座可以走進去的巨大冰山，搭配來自格陵蘭、冰島、挪威、瑞典等地居民的紀錄短片，也看得到薩米人的文物。' },
+    { t:'img', size:'wide', src:'img/nordiska-museet/lockers.jpg', cap:'寄物櫃也換上北極風景，冰川一路鋪到兩扇木門中間。' },
     { t:'img', size:'tall', src:'img/nordiska-museet/iceberg.jpg', cap:'兩塊發亮的大冰之間留了一條窄路。' },
     { t:'pair', imgs:['img/nordiska-museet/arctic.jpg','img/nordiska-museet/tree.jpg'], alts:['北極展裡被藍光包圍的展間','北歐博物館大廳裡的聖誕樹'], cap:'左：北極展的藍，像走進冰層裡面。右：大廳亮起藍紫色的燈，盡頭立著聖誕樹。' },
     { t:'h', id:'christmas', text:'瑞典人怎麼過聖誕節' },

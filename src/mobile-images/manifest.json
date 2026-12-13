@@ -5297,6 +5297,13 @@
       "height": 960
     }
   ],
+  "img/nordiska-museet/back.jpg": [
+    {
+      "file": "ec6739a4427cfb42.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
   "img/nordiska-museet/costume.jpg": [
     {
       "file": "30a8f510febcc43e.webp",
@@ -5365,6 +5372,13 @@
       "file": "d306cf8dd13acb6f.webp",
       "width": 720,
       "height": 960
+    }
+  ],
+  "img/nordiska-museet/lockers.jpg": [
+    {
+      "file": "2815d81ebca44f41.webp",
+      "width": 720,
+      "height": 405
     }
   ],
   "img/nordiska-museet/lucia.jpg": [
