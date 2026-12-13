@@ -5318,13 +5318,6 @@
       "height": 404
     }
   ],
-  "img/nordiska-museet/dome.jpg": [
-    {
-      "file": "67af35ad1e5c9491.webp",
-      "width": 720,
-      "height": 1282
-    }
-  ],
   "img/nordiska-museet/door.jpg": [
     {
       "file": "be1cf412844165c0.webp",
@@ -5393,6 +5386,13 @@
       "file": "632756f8f5b17eaf.webp",
       "width": 720,
       "height": 434
+    }
+  ],
+  "img/nordiska-museet/statue.jpg": [
+    {
+      "file": "0ad2b316e90551e5.webp",
+      "width": 720,
+      "height": 540
     }
   ],
   "img/nordiska-museet/throne.jpg": [

@@ -8,7 +8,7 @@
 // 造訪時間：1 月（Nomo 2026-11-20 確認）
 // 照片：Nomo 2026-12-13 補上（output/photos/_待補照片/10_瑞典/nordiska-museet_北歐博物館/）：首圖＝DSC06032、直式縮圖＝DSC06032 置中裁 3:4（cardV）、橫式縮圖＝DSC06046（cardH）、
 //   併圖＝IMG_3033＋DSC06031（裁 3:4）。12-13 Nomo 追加：06046 放內文、06044 與 3009 上下併、「冰川壁畫博物館空間.png」放北極展段。
-//   未用：2993（騎馬像身分未查到）、3006（人偶身分不明）、3024（孩童入鏡）
+//   未用：3006（人偶身分不明）、3024（孩童入鏡）
 POST_DETAIL['nordiska-museet'] = {
   seoTitle:'斯德哥爾摩北歐博物館：像城堡的博物館，大廳坐著 6 公尺高的古斯塔夫・瓦薩國王',
   dek:'北歐博物館（Nordiska museet）在斯德哥爾摩的動物園島上，是瑞典最大的文化史博物館，收藏從十六世紀到今天的瑞典人生活。建築由 Isak Gustaf Clason 設計、1907 年落成，外觀像一座文藝復興城堡。一走進挑高的大廳，迎面就是雕塑家 Carl Milles 做的古斯塔夫・瓦薩國王坐像，高約 6 公尺。',
@@ -34,7 +34,8 @@ POST_DETAIL['nordiska-museet'] = {
     { t:'p', text:'這尊雕像出自瑞典最有名的雕塑家 Carl Milles 之手。1907 年開館時，先放的是石膏版本，直到 1925 年才換上現在這尊橡木雕像，上面的彩繪和貼金是由他的妻子 Olga Milles 完成的。' },
     { t:'img', size:'wide', src:'img/nordiska-museet/side.jpg', cap:'從側面看，鬍子、王冠和紅袍的紋樣都很清楚。' },
     { t:'p', text:'雕像底座刻著「WARER SVENSKE」，意思是「當個瑞典人」，出自詩人 Daniel Fallström 的詩。還有一個說法：國王額頭上有一塊木頭，取自古斯塔夫・瓦薩親手種下的橡樹。' },
-    { t:'stack', imgs:['img/nordiska-museet/throne.jpg','img/nordiska-museet/back.jpg'], alts:['從側後方看古斯塔夫・瓦薩坐像','從王座正後方看大廳'], cap:'上：繞到王座側後方，走動的人都在腳下。下：正後方看出去，是國王每天的視野。' },
+    { t:'img', size:'wide', src:'img/nordiska-museet/throne.jpg', cap:'繞到王座側後方，走動的人都在腳下。' },
+    { t:'img', size:'wide', src:'img/nordiska-museet/back.jpg', cap:'正後方看出去，是國王每天的視野。' },
     { t:'h', id:'arctic', text:'大廳裡的北極展' },
     { t:'p', text:'大廳裡還有一個北極展「The Arctic – While the Ice Is Melting」，2019 年 10 月開幕，講北極的生活和正在改變的環境。展場中央是一座可以走進去的巨大冰山，搭配來自格陵蘭、冰島、挪威、瑞典等地居民的紀錄短片，也看得到薩米人的文物。' },
     { t:'img', size:'wide', src:'img/nordiska-museet/lockers.jpg', cap:'寄物櫃也換上北極風景，冰川一路鋪到兩扇木門中間。' },
@@ -51,6 +52,7 @@ POST_DETAIL['nordiska-museet'] = {
     { t:'p', text:'傳統服飾的刺繡和蕾絲做得很細。瑞典最有名的手工藝品達拉木馬（Dalahäst）也在這裡，它當年在斯德哥爾摩博覽會上賣得非常好。' },
     { t:'pair', imgs:['img/nordiska-museet/costume.jpg','img/nordiska-museet/horse.jpg'], alts:['瑞典傳統服飾','紅色的達拉木馬'], cap:'左：花冠、刺繡和高禮帽，盛裝的一對。右：紅色的達拉木馬。' },
     { t:'p', text:'博物館就在動物園島上，旁邊是瓦薩沉船博物館，往裡走還有露天博物館斯堪森，可以安排一整天慢慢逛。' },
+    { t:'img', size:'wide', src:'img/nordiska-museet/statue.jpg', cap:'冬天的樹枝和灰白天空之間，一尊騎馬銅像背對著博物館。' },
   ],
   info:[
     ['名稱','北歐博物館（Nordiska museet）'],
