@@ -13,6 +13,7 @@ POST_DETAIL['nordiska-museet'] = {
   dek:'北歐博物館（Nordiska museet）在斯德哥爾摩的動物園島上，是瑞典最大的文化史博物館，收藏從十六世紀到今天的瑞典人生活。建築由 Isak Gustaf Clason 設計、1907 年落成，外觀像一座文藝復興城堡。一走進挑高的大廳，迎面就是雕塑家 Carl Milles 做的古斯塔夫・瓦薩國王坐像，高約 6 公尺。',
   updated:'2026-12-13',
   cover:'img/nordiska-museet/cover.jpg',
+  coverPos:'50% 65%',   // Nomo 12-13：首圖上移 15%
   cardH:'img/nordiska-museet/side.jpg',   // 橫式縮圖（Nomo 指定 DSC06046）
   cardV:true,   // /stories/ 用直式縮圖 img/nordiska-museet.jpg
   coverCap:'黃色拱窗前，古斯塔夫・瓦薩坐在大廳的王座上。',
