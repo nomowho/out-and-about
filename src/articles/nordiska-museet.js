@@ -5,6 +5,7 @@
 //   北極展 2019-10-10 開幕、展出中，在大廳，可走進的冰山模型＋十支紀錄片＋薩米文物；官網聖誕頁：2026 年聖誕樹高 8 公尺，11-29 到 2027-01-06
 //   達拉木馬「斯德哥爾摩博覽會」依館內展牌，展牌未寫年份，正文不寫年份
 // ⚠️ IG 原文「城堡」為外觀形容，保留；「北歐限定」改為「瑞典最大的文化史博物館」（官網介紹）
+// 12-13 Nomo 指示參考官網 about-us、用他的口氣擴寫：創辦人段落、館藏數字、騎馬像（卡爾十世・古斯塔夫，官網館史）
 // 造訪時間：1 月（Nomo 2026-11-20 確認）
 // 照片：Nomo 2026-12-13 補上（output/photos/_待補照片/10_瑞典/nordiska-museet_北歐博物館/）：首圖＝DSC06032、直式縮圖＝DSC06032 置中裁 3:4（cardV）、橫式縮圖＝DSC06046（cardH）、
 //   併圖＝IMG_3033＋DSC06031（裁 3:4）。12-13 Nomo 追加：06046 放內文、06044 與 3009 上下併、「冰川壁畫博物館空間.png」放北極展段。
@@ -26,11 +27,14 @@ POST_DETAIL['nordiska-museet'] = {
   body:[
     { t:'p', text:'從斯德哥爾摩市區過橋到動物園島，第一眼看到的是一座尖塔林立、像城堡一樣的巨大建築。一進城堡般的大廳，迎面就是一位巨大的國王。' },
     { t:'img', size:'wide', src:'img/nordiska-museet/facade.jpg', cap:'冬天灰白的天空下，尖塔和山牆一座接一座。' },
+    { t:'h', id:'founder', text:'北歐博物館是怎麼開始的' },
+    { t:'p', text:'故事要從一趟旅行說起。1872 年夏天，Artur Hazelius 和太太 Sofi 到瑞典中部的達拉納，看著老農村的生活方式一點一點被新時代換掉，決定動手把它們留下來。他們收進來的第一號藏品，是一條手織羊毛裙。' },
+    { t:'p', text:'隔年 10 月 24 日，「斯堪地那維亞民族學收藏」在斯德哥爾摩 Drottninggatan 的租屋裡開張。Hazelius 沒有龐大的家產，收藏全靠到處募集，募到被叫做「瑞典最偉大的乞丐」。這位乞丐很會要，要到 1880 年改名為北歐博物館，1891 年還在旁邊開了露天博物館斯堪森。' },
     { t:'h', id:'building', text:'北歐博物館的建築' },
-    { t:'p', text:'北歐博物館（Nordiska museet）的建築由瑞典建築師 Isak Gustaf Clason 設計，風格參考了北歐文藝復興時期的城堡和宮殿。從 1883 年舉辦建築競圖，到 1907 年正式開館，前前後後花了二十多年。原本的計畫還要更大，最後只蓋了其中一部分，但已經足夠讓人在門口仰頭看很久。' },
+    { t:'p', text:'北歐博物館（Nordiska museet）的建築由瑞典建築師 Isak Gustaf Clason 設計，風格參考了北歐文藝復興時期的城堡和宮殿。從 1883 年舉辦建築競圖，到 1907 年正式開館，前前後後花了二十多年。原本的計畫是現在的四倍大，最後只蓋了一部分，但已經足夠讓人在門口仰頭看很久。' },
     { t:'img', size:'wide', src:'img/nordiska-museet/door.jpg', cap:'厚重的木門兩側掛上花圈，聖誕的味道還在。' },
     { t:'h', id:'vasa', text:'北歐博物館大廳的雕像' },
-    { t:'p', text:'大廳挑高好幾層樓，正中央坐著一尊巨大的古斯塔夫・瓦薩（Gustav Vasa）國王像，高約 6 公尺。古斯塔夫・瓦薩在十六世紀帶領瑞典脫離丹麥的控制，1523 年 6 月 6 日被推選為國王，被視為現代瑞典的建國之父。6 月 6 日後來也成了瑞典國慶日。' },
+    { t:'p', text:'大廳長 126 公尺、高 24 公尺，是瑞典數一數二大的非宗教室內空間。裡頭坐著一尊巨大的古斯塔夫・瓦薩（Gustav Vasa）國王像，高約 6 公尺。古斯塔夫・瓦薩在十六世紀帶領瑞典脫離丹麥的控制，1523 年 6 月 6 日被推選為國王，被視為現代瑞典的建國之父。6 月 6 日後來也成了瑞典國慶日。' },
     { t:'p', text:'這尊雕像出自瑞典最有名的雕塑家 Carl Milles 之手。1907 年開館時，先放的是石膏版本，直到 1925 年才換上現在這尊橡木雕像，上面的彩繪和貼金是由他的妻子 Olga Milles 完成的。' },
     { t:'img', size:'wide', src:'img/nordiska-museet/side.jpg', cap:'從側面看，鬍子、王冠和紅袍的紋樣都很清楚。' },
     { t:'p', text:'雕像底座刻著「WARER SVENSKE」，意思是「當個瑞典人」，出自詩人 Daniel Fallström 的詩。還有一個說法：國王額頭上有一塊木頭，取自古斯塔夫・瓦薩親手種下的橡樹。' },
@@ -48,15 +52,17 @@ POST_DETAIL['nordiska-museet'] = {
     { t:'pair', imgs:['img/nordiska-museet/lucia.jpg','img/nordiska-museet/goat.jpg'], alts:['頭戴蠟燭冠的露西亞人偶','稻草紮成的聖誕山羊'], cap:'左：頭頂蠟燭、手捧點心的露西亞。右：稻草山羊載著人出場。' },
     { t:'pair', imgs:['img/nordiska-museet/xmas.jpg','img/nordiska-museet/ginger.jpg'], alts:['玻璃罩裡的迷你聖誕樹和老照片','薑餅人偶和木製容器'], cap:'左：玻璃罩裡的小聖誕樹，旁邊是老照片裡的孩子。右：牽著手的薑餅人。' },
     { t:'h', id:'collection', text:'北歐博物館的收藏' },
-    { t:'p', text:'這裡是瑞典最大的文化史博物館，收藏的是一般瑞典人的生活，不是王公貴族的珍寶：從十六世紀到今天的服裝、家具、餐桌擺設、節慶習俗，到北歐原住民薩米人的文化。從歷史、文化、藝術到建築本身都很值得看，想了解瑞典人怎麼生活、怎麼過節，這裡是最好的起點。' },
+    { t:'p', text:'這裡是瑞典最大的文化史博物館，收藏的是一般瑞典人的生活，不是王公貴族的珍寶：從十六世紀到今天的服裝、家具、餐桌擺設、節慶習俗，到北歐原住民薩米人的文化。藏品超過 150 萬件，另外還有大約 600 萬張照片、25 萬多冊書刊，光是檔案架排起來就超過 4.5 公里。老百姓的日子，收起來原來這麼佔地方。從歷史、文化、藝術到建築本身都很值得看，想了解瑞典人怎麼生活、怎麼過節，這裡是最好的起點。' },
     { t:'p', text:'傳統服飾的刺繡和蕾絲做得很細。瑞典最有名的手工藝品達拉木馬（Dalahäst）也在這裡，它當年在斯德哥爾摩博覽會上賣得非常好。' },
     { t:'pair', imgs:['img/nordiska-museet/costume.jpg','img/nordiska-museet/horse.jpg'], alts:['瑞典傳統服飾','紅色的達拉木馬'], cap:'左：花冠、刺繡和高禮帽，盛裝的一對。右：紅色的達拉木馬。' },
     { t:'p', text:'博物館就在動物園島上，旁邊是瓦薩沉船博物館，往裡走還有露天博物館斯堪森，可以安排一整天慢慢逛。' },
-    { t:'img', size:'wide', src:'img/nordiska-museet/statue.jpg', cap:'冬天的樹枝和灰白天空之間，一尊騎馬銅像背對著博物館。' },
+    { t:'p', text:'走出大門，迎面是國王卡爾十世・古斯塔夫的騎馬銅像。這位國王也有被搶走位置的時候：1997 年博物館辦展，銅像的位置一度換上一輛紅色的 Volvo Amazon，非常瑞典。' },
+    { t:'img', size:'wide', src:'img/nordiska-museet/statue.jpg', cap:'冬天的樹枝和灰白天空之間，國王騎在馬上望向水邊。' },
   ],
   info:[
     ['名稱','北歐博物館（Nordiska museet）'],
     ['地點','斯德哥爾摩動物園島（Djurgården）'],
+    ['創立','1873 年，Artur Hazelius 與 Sofi Hazelius'],
     ['建築','Isak Gustaf Clason 設計，1907 年開館'],
     ['必看','大廳 Carl Milles 的古斯塔夫・瓦薩坐像（約 6 公尺）、北極展'],
     ['順遊','瓦薩沉船博物館、斯堪森露天博物館'],
@@ -65,9 +71,13 @@ POST_DETAIL['nordiska-museet'] = {
   faq:[
     ['北歐博物館在哪裡？','在瑞典斯德哥爾摩的動物園島（Djurgården），旁邊就是瓦薩沉船博物館。'],
     ['北歐博物館大廳的雕像是誰？','是瑞典國王古斯塔夫・瓦薩，由雕塑家 Carl Milles 創作，橡木版本 1925 年揭幕，高約 6 公尺。'],
+    ['北歐博物館是誰創立的？','由 Artur Hazelius 和妻子 Sofi 在 1873 年創立，1880 年定名為北歐博物館。'],
     ['北歐博物館收藏什麼？','它是瑞典最大的文化史博物館，收藏從十六世紀到今天瑞典人的服裝、家具、節慶習俗與薩米文化等。'],
   ],
   sources:[
+    ['Nordiska museet｜About us（1873 年創立、藏品與檔案數量）','https://www.nordiskamuseet.se/en/about-us/','查閱日期 2026-12-13'],
+    ['Nordiska museet｜Hazelius, the founders of the museum','https://www.nordiskamuseet.se/en/about-us/hazelius-the-founders-of-the-museum/','查閱日期 2026-12-13'],
+    ['Nordiska museet｜The history of Nordiska museet（第一號藏品、1997 年 Volvo）','https://www.nordiskamuseet.se/en/the-history-of-nordiska-museet/','查閱日期 2026-12-13'],
     ['Nordiska museet｜Discover the building（Carl Milles 古斯塔夫・瓦薩像）','https://www.nordiskamuseet.se/en/exhibitions/discover-the-building/','查閱日期 2026-11-20'],
     ['Nordiska museet｜The history of the building（1883 年競圖、1907 年開館、Clason）','https://www.nordiskamuseet.se/en/about-us/the-history-of-the-building','查閱日期 2026-11-20'],
     ['Nordiska museet｜The Arctic – While the Ice Is Melting','https://www.nordiskamuseet.se/en/exhibitions/arctic/','查閱日期 2026-12-13'],

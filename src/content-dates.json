@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "ebf1365301e46ddbd2f032f7149f9eec4965f6781e39bc67743bd944340511ab",
+    "hash": "ebcce82c6e1a56263004bf06e076a92e4795200faab3b428075e1d163b126cbb",
     "date": "2026-12-13"
   },
   "/stories/dolomiti-winter/": {
@@ -380,7 +380,7 @@
     "date": "2026-12-10"
   },
   "/stories/nordiska-museet/": {
-    "hash": "9cea765f466874d6a523d256600ec240981b31d485a0d3ab7a73a5ccd4687e62",
+    "hash": "5aea051486c78f23a2b32db311af8e5fde6578792a7b0c9933a77b3150fc6942",
     "date": "2026-12-13"
   },
   "/stories/malmo/": {
@@ -1088,7 +1088,7 @@
     "date": "2026-12-07"
   },
   "article:nordiska-museet": {
-    "hash": "e401f043ce04b66bff546836d21524e66aaa3f8fa9a61b366fc53b8879c471b5",
+    "hash": "6545d7f4faae34dba63a6e93488979f18459e4a0d5493dbd7d5d6b0d09913296",
     "date": "2026-12-13"
   },
   "article:malmo": {
