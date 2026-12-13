@@ -38,7 +38,7 @@ POST_DETAIL['nordiska-museet'] = {
     { t:'img', size:'tall', src:'img/nordiska-museet/iceberg.jpg', cap:'兩塊發亮的大冰之間留了一條窄路。' },
     { t:'pair', imgs:['img/nordiska-museet/arctic.jpg','img/nordiska-museet/tree.jpg'], alts:['北極展裡被藍光包圍的展間','北歐博物館大廳裡的聖誕樹'], cap:'左：北極展的藍，像走進冰層裡面。右：大廳亮起藍紫色的燈，盡頭立著聖誕樹。' },
     { t:'h', id:'christmas', text:'瑞典人怎麼過聖誕節' },
-    { t:'p', text:'聖誕節是大廳最熱鬧的時候。官網公告，2026 年的聖誕樹有 8 公尺高，從聖誕期第一個週日展到 2027 年 1 月 6 日。' },
+    { t:'p', text:'官網公告，2026 年的聖誕樹有 8 公尺高，從聖誕期第一個週日展到 2027 年 1 月 6 日。' },
     { t:'img', size:'wide', src:'img/nordiska-museet/hall.jpg', cap:'吊燈點起來，大家圍坐在大廳裡。' },
     { t:'p', text:'館裡的節慶展品看得到瑞典人過冬的方式。12 月 13 日的露西亞節（Lucia），扮露西亞的女孩頭戴蠟燭冠、穿白長袍、繫紅腰帶，在一年裡最黑的日子送來光；稻草紮成的聖誕山羊，則是瑞典聖誕少不了的角色。' },
     { t:'pair', imgs:['img/nordiska-museet/lucia.jpg','img/nordiska-museet/goat.jpg'], alts:['頭戴蠟燭冠的露西亞人偶','稻草紮成的聖誕山羊'], cap:'左：頭頂蠟燭、手捧點心的露西亞。右：稻草山羊載著人出場。' },
