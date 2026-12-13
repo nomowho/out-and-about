@@ -31,7 +31,6 @@ POST_DETAIL['nordiska-museet'] = {
     { t:'img', size:'wide', src:'img/nordiska-museet/door.jpg', cap:'厚重的木門兩側掛上花圈，聖誕的味道還在。' },
     { t:'h', id:'vasa', text:'北歐博物館大廳的雕像' },
     { t:'p', text:'大廳挑高好幾層樓，正中央坐著一尊巨大的古斯塔夫・瓦薩（Gustav Vasa）國王像，高約 6 公尺。古斯塔夫・瓦薩在十六世紀帶領瑞典脫離丹麥的控制，1523 年 6 月 6 日被推選為國王，被視為現代瑞典的建國之父。6 月 6 日後來也成了瑞典國慶日。' },
-    { t:'img', size:'tall', src:'img/nordiska-museet/dome.jpg', cap:'抬頭是圓頂和彩繪玻璃，國王就坐在正下方。' },
     { t:'p', text:'這尊雕像出自瑞典最有名的雕塑家 Carl Milles 之手。1907 年開館時，先放的是石膏版本，直到 1925 年才換上現在這尊橡木雕像，上面的彩繪和貼金是由他的妻子 Olga Milles 完成的。' },
     { t:'img', size:'wide', src:'img/nordiska-museet/side.jpg', cap:'從側面看，鬍子、王冠和紅袍的紋樣都很清楚。' },
     { t:'p', text:'雕像底座刻著「WARER SVENSKE」，意思是「當個瑞典人」，出自詩人 Daniel Fallström 的詩。還有一個說法：國王額頭上有一塊木頭，取自古斯塔夫・瓦薩親手種下的橡樹。' },
