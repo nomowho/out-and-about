@@ -4,7 +4,7 @@ const CITIES = [
   // 日本
   { id:'aomori',   zh:'青森',       en:'Aomori',     region:'Japan', lat:40.822, lng:140.747, posts:['aomori-top10','aomori-museum'] },
   { id:'hirakawa', zh:'平川',       en:'Hirakawa',   region:'Japan', lat:40.584, lng:140.566, posts:['seiryuji'] },
-  { id:'towada',   zh:'十和田・奧入瀨', en:'Towada & Oirase', region:'Japan', lat:40.520, lng:140.975, posts:['towada','oirase','hoshino-oirase'] },
+  { id:'towada',   zh:'十和田・奧入瀨', en:'Towada & Oirase', region:'Japan', lat:40.520, lng:140.975, posts:['towada','oirase','hoshino-oirase','oirase-5days'] },
   { id:'ichinoseki', zh:'一關',     en:'Ichinoseki', region:'Japan', lat:38.990, lng:141.250, posts:['geibikei'] },
   { id:'sendai',   zh:'仙台',       en:'Sendai',     region:'Japan', lat:38.254, lng:140.873, posts:['tohoku-luxun'] },
   { id:'iwanuma',  zh:'岩沼',       en:'Iwanuma',    region:'Japan', lat:38.104, lng:140.858, posts:['kaneja'] },
