@@ -71,14 +71,13 @@ POST_DETAIL['yamadera'] = {
     { t:'img', size:'wide', src:'img/yamadera/01.jpg', cap:"爬到高處回頭看，堂塔散在陡坡上。" },
     { t:'pair', imgs:['img/yamadera/06.jpg','img/yamadera/07.jpg'], cap:"左：地藏戴著紅圍兜，一直有人供養。右：堂前的供品，這裡一直有人在拜。" },
 
-    { t:'h', id:'winter', text:'12 月下旬去山寺：天氣、積雪和線上查詢' },
+    { t:'h', id:'winter', text:'如果冬天想前往山寺：天氣、積雪相關資訊務必先做功課' },
     { t:'p', text:'12 月下旬的山形已經是冬天。以氣象廳山形市觀測站 1991–2020 年的平均來看，12 月下旬最高溫約 4.8°C、最低溫約零下 1.7°C，十天的降雪量合計約 34 公分，最深積雪約 25 公分。觀測站在市區，山寺的石階背陰處要以現場狀況為準。' },
     { t:'p', text:'12 月到 3 月的參拜時間是 8:30 到 15:00，比其他季節短，天候不佳還可能提早關門，最好中午前就開始爬。當天能不能上山，可以打電話問山門寺務所 023-695-2843（日語）。入山費只收現金。另外，整個境內和登山道都是無人機禁飛區，空拍機請留在包包裡。' },
     { t:'p', text:'出發前可以在線上看這幾個地方：' },
-    { t:'p', text:'・下不下雪、下多少：<a href="https://www.jma.go.jp/bosai/snow/" target="_blank" rel="noopener">氣象廳「今後的雪」</a>，地圖上看得到目前積雪和未來幾小時的降雪預測。' },
-    { t:'p', text:'・這幾天的天氣：<a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=060000" target="_blank" rel="noopener">氣象廳山形縣天氣預報</a>。' },
-    { t:'p', text:'・現場畫面：<a href="https://www.river.go.jp/kawabou/pc/tm?zm=15&clat=38.311036&clon=140.429563&fld=0&mapType=0&viewGrpStg=0&viewRd=1&viewRW=1&viewRiver=1&viewPoint=1&ext=0&itmkndCd=200&scamId=101537006&ownCd=1537&sysCamId=1537006" target="_blank" rel="noopener">國土交通省河川攝影機（山寺芭蕉橋一帶）</a>。拍的是山腳的河邊，可以看地面有沒有積雪，山上的石階看不到。' },
-    { t:'p', text:'・參拜公告：<a href="https://yamaderakankou.com/news/index.html" target="_blank" rel="noopener">山寺觀光協會最新消息</a>。' },
+    { t:'p', text:'・<a href="https://www.jma.go.jp/bosai/snow/" target="_blank" rel="noopener">氣象廳「今後的雪」</a>，地圖上看得到目前積雪和未來幾小時的降雪預測。' },
+    { t:'p', text:'・<a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=060000" target="_blank" rel="noopener">氣象廳山形縣當天天氣預報</a>。' },
+    { t:'p', text:'・現場畫面：<a href="https://www.river.go.jp/kawabou/pc/tm?zm=15&clat=38.311036&clon=140.429563&fld=0&mapType=0&viewGrpStg=0&viewRd=1&viewRW=1&viewRiver=1&viewPoint=1&ext=0&itmkndCd=200&scamId=101537006&ownCd=1537&sysCamId=1537006" target="_blank" rel="noopener">國土交通省河川攝影機（山寺芭蕉橋一帶）</a>。' },
 
     { t:'h', id:'protect', text:'山寺受到的保護' },
     { t:'p', text:'整座「山寺」在 1932 年 3 月 25 日被指定為國家的史跡和名勝，也劃進了藏王國定公園。根本中堂在 1908 年就被指定為國家重要文化財，相傳是 1356 年由斯波兼賴重建，現在看到的樣子，則是 1608 年大修之後留下來的。' },
