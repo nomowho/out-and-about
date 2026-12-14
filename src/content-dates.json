@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "b033cdfd8340957c19c59b0d9ca2f16231d7e8c63e72227788158cafb5bec0c0",
-    "date": "2026-12-13"
+    "hash": "af7dc39ffeb24a3661381c9ca07d8bbf8c4ea9419553670c3825304026e96250",
+    "date": "2026-12-14"
   },
   "/stories/dolomiti-winter/": {
     "hash": "8596e24640cdcd4407f9c1a1eea34671157d86f9e7d96efd4be326fd6e3e02b5",
@@ -472,8 +472,8 @@
     "date": "2026-12-13"
   },
   "/news/beautiful-shops/": {
-    "hash": "27f4c3db4deceafe6b6a5a28831058f1ab2db14841d0b5f1b4d42daf0b0dfd93",
-    "date": "2026-12-13"
+    "hash": "94e76e954fabcb16a07fa44128254ab68af7c79c8b4f04099ec4e93e56dac07c",
+    "date": "2026-12-14"
   },
   "/category/architecture/": {
     "hash": "50b16cf612d25e39f471cfb3d29b2e232cd42ef3654a2970581f003a7467fef7",
@@ -604,12 +604,12 @@
     "date": "2026-12-13"
   },
   "/news/": {
-    "hash": "52b1067dac09ca5a1915a4421a39bf9fee44012fe0bef98268fe56fe24d5499a",
-    "date": "2026-12-13"
+    "hash": "e1407ad57802553d92fb98c6186019c70899f08994e0aea09b8ec023de60f4ce",
+    "date": "2026-12-14"
   },
   "/news/archive/": {
-    "hash": "8214024268cf4718831f973389cabbd429121b7e0641a6cb6c1798b45fc50f32",
-    "date": "2026-12-13"
+    "hash": "d918a7908caf8945aa3c28d0947c2c72801233beb9ae08e5670fc5ccedf32341",
+    "date": "2026-12-14"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "c794e061446170cc6905298c286687b17934f5dfde035bb040d282b3e8c2fb19",
-    "date": "2026-12-13"
+    "hash": "4dd7dbac474f09e661e0617ec96c2a9ba3a4cd1175bedf7a0753824caf4f3701",
+    "date": "2026-12-14"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1416,8 +1416,8 @@
     "date": "2026-12-10"
   },
   "/news/guggenheim-abu-dhabi-opening-2026/": {
-    "hash": "b98e0da22c2d03da968551886d039515b79fcad02fef09dedcd70a6785324ec8",
-    "date": "2026-12-11"
+    "hash": "ddbc1d5a062d1e6274eb0c9e9ceb111b10b06dc2f3c18578ea5a0e3a9cc1dab4",
+    "date": "2026-12-14"
   },
   "article:winter-top10": {
     "hash": "d62d687d8e12f6176ff743719955186aa0ef609083a5148649d948bf356c54b8",
@@ -1432,7 +1432,15 @@
     "date": "2026-12-11"
   },
   "/news/eurostar-london-antwerp-direct-2026/": {
-    "hash": "182c202a3e905344b83b841932750f17647151c8923e14106ef442edb88166e7",
-    "date": "2026-12-13"
+    "hash": "c8fa5d82f5b565452f79eacc60930f32daf3b837ad5d1eca854ec8a4037d1ce0",
+    "date": "2026-12-14"
+  },
+  "news:nordics-ski-2027-norway-sweden": {
+    "hash": "5b20f20f354abaaa836120bfb0ab95a6a877f781936f0813f5012b09955bc632",
+    "date": "2026-12-09"
+  },
+  "/news/nordics-ski-2027-norway-sweden/": {
+    "hash": "c7dd047448b60caa84ea5e5382d5ea3057e86a75f06cdea5f8e024f13249cb56",
+    "date": "2026-12-14"
   }
 }
