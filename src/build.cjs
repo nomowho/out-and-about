@@ -60,6 +60,20 @@ const regions = REGION_ORDER.filter(r => POSTS.some(p => p.region === r));
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const strip = s => String(s).replace(/<[^>]+>/g, '');
 // 避免段落最後一行只剩一個字：段尾最後 3 個中文字（含標點）綁在一起不斷行
+// 2026-12-14 Nomo：全站不顯示圖說（畫面上），圖說文字保留在 img alt 與結構化資料 ImageObject.caption 給搜尋引擎；要恢復把 SHOW_CAPTIONS 改 true
+const SHOW_CAPTIONS = false;
+const figcap = c => SHOW_CAPTIONS && c ? `<figcaption>${c}</figcaption>` : '';
+// 每張圖的說明文字（圖說／alt），給結構化資料 ImageObject.caption 用
+const plainCap = c => String(c || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const imageCaps = d => { const m = {}; const put = (src, c) => { if (src && !m[src] && plainCap(c)) m[src] = plainCap(c); };
+  put(d.cover, d.coverCap);
+  for (const b of d.body || []) {
+    if (b.src) put(b.src, b.alt || b.cap);
+    if (b.imgs) { const caps = (b.cap || '').split(/右：/); const alts = Array.isArray(b.alts) ? b.alts : b.t === 'pair' && caps.length === 2 ? [caps[0].replace(/^左：/, ''), caps[1]] : [b.cap, b.cap];
+      b.imgs.forEach((x, i) => Array.isArray(x) ? x.forEach((y, j) => put(y, Array.isArray(alts[i]) ? alts[i][j] : alts[i])) : put(x, alts[i])); }
+  }
+  return m; };
+const imgObj = (src, caps) => caps[src] ? { '@type': 'ImageObject', url: abs('/' + src), caption: caps[src] } : abs('/' + src);
 const noOrphan = h => h.replace(/([　-鿿＀-￯]{3})(<\/(?:p|dd|dt|figcaption|li|h2|h3)>)/g, '<span class="nw">$1</span>$2');
 const iso = d => d.replace(/\./g, '-');
 // Source dates have day precision. Serialize the beginning of that recorded day
@@ -324,7 +338,7 @@ function block(b) {
   if (b.t === 'img') {
     const size = b.size || 'wide';
     const sizes = size === 'full' ? '100vw' : (size === 'side' || size === 'tall') ? '(max-width:900px) 100vw, 440px' : '(max-width:1000px) 100vw, 980px';
-    return `<figure class="${size}${b.fit === 'natural' ? ' natural' : ''}">${img(b.src, b.alt || b.cap, { sizes }).replace('<img ', b.pos ? `<img style="object-position:${esc(b.pos)}" ` : '<img ')}${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
+    return `<figure class="${size}${b.fit === 'natural' ? ' natural' : ''}">${img(b.src, b.alt || b.cap, { sizes }).replace('<img ', b.pos ? `<img style="object-position:${esc(b.pos)}" ` : '<img ')}${figcap(b.cap)}</figure>`;
   }
   if (b.t === 'pair') {
     const caps = (b.cap || '').split(/右：/);
@@ -333,12 +347,12 @@ function block(b) {
     const cell = (s, i) => Array.isArray(s)
       ? `<div class="stack">${s.map((x, j) => img(x, Array.isArray(alts[i]) ? alts[i][j] : alts[i], { sizes: '(max-width:700px) 50vw, 490px' })).join('')}</div>`   /* 12-09：alts 的某格也可以是陣列，上下兩張各自的 alt */
       : img(s, alts[i], { sizes: '(max-width:700px) 50vw, 490px' });
-    return `<figure class="pair"><div class="two">${b.imgs.map(cell).join('')}</div>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
+    return `<figure class="pair"><div class="two">${b.imgs.map(cell).join('')}</div>${figcap(b.cap)}</figure>`;
   }
   // 12-09「上下兩張」：兩張橫式上下疊成單獨一格，寬度比照直式單張，照片保持原比例不裁切
   if (b.t === 'stack') {
     const alts = Array.isArray(b.alts) ? b.alts : [b.cap || '', b.cap || ''];
-    return `<figure class="tall stk"><div class="stack">${b.imgs.map((x, j) => { const h = img(x, alts[j], { sizes: '(max-width:900px) 100vw, 440px' }); const m = h.match(/width="(\d+)" height="(\d+)"/); return m ? h.replace('<img ', `<img style="aspect-ratio:${m[1]}/${m[2]}" `) : h; }).join('')}</div>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
+    return `<figure class="tall stk"><div class="stack">${b.imgs.map((x, j) => { const h = img(x, alts[j], { sizes: '(max-width:900px) 100vw, 440px' }); const m = h.match(/width="(\d+)" height="(\d+)"/); return m ? h.replace('<img ', `<img style="aspect-ratio:${m[1]}/${m[2]}" `) : h; }).join('')}</div>${figcap(b.cap)}</figure>`;
   }
   return '';
 }
@@ -380,8 +394,8 @@ for (const p of POSTS) {
   const top = !cover
     ? `<header class="ahead noimg">${head}</header>`
     : split
-      ? `<section class="split"><header class="ahead">${head}</header><figure>${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '(max-width:900px) 100vw, 44vw' }).replace('<img ', d.coverPos ? `<img style="object-position:${d.coverPos}" ` : '<img ')}${d.coverCap ? `<figcaption>${d.coverCap}</figcaption>` : ''}</figure></section>`
-      : `<div class="cover">${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '100vw', mobileKey: 'cover:' + cover }).replace('<img ', (d.coverPos || Number.isFinite(d.coverSaturation)) ? `<img style="${d.coverPos ? `object-position:${d.coverPos};` : ''}${Number.isFinite(d.coverSaturation) ? `filter:saturate(${d.coverSaturation});` : ''}" ` : '<img ')}</div>${d.coverCap ? `<p class="covercap">${d.coverCap}</p>` : ''}<header class="ahead">${head}</header>`;
+      ? `<section class="split"><header class="ahead">${head}</header><figure>${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '(max-width:900px) 100vw, 44vw' }).replace('<img ', d.coverPos ? `<img style="object-position:${d.coverPos}" ` : '<img ')}${figcap(d.coverCap)}</figure></section>`
+      : `<div class="cover">${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '100vw', mobileKey: 'cover:' + cover }).replace('<img ', (d.coverPos || Number.isFinite(d.coverSaturation)) ? `<img style="${d.coverPos ? `object-position:${d.coverPos};` : ''}${Number.isFinite(d.coverSaturation) ? `filter:saturate(${d.coverSaturation});` : ''}" ` : '<img ')}</div>${SHOW_CAPTIONS && d.coverCap ? `<p class="covercap">${d.coverCap}</p>` : ''}<header class="ahead">${head}</header>`;
   const heads = d.body.filter(b => b.t === 'h');
   const bodyHtml = withSignoff(layoutSides(d.body).map(block), related);
   const linkedInText = new Set([...((bodyHtml.match(/<nav class="related-reading"[\s\S]*?<\/nav>/) || [''])[0]).matchAll(/href="(?:https:\/\/nomowho\.com)?\/stories\/([^/"?#]+)\//g)].map(m => m[1]));
@@ -405,7 +419,7 @@ for (const p of POSTS) {
   const u = url.post(p.id);
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': abs(u) + '#article', headline: cut(title, 110), name: title, description: desc,
-      image: images.length ? images.slice(0, 6).map(s => abs('/' + s)) : [ogImg(p)], inLanguage: 'zh-Hant-TW',
+      image: images.length ? images.slice(0, 6).map(s => imgObj(s, imageCaps(d))) : [ogImg(p)], inLanguage: 'zh-Hant-TW',
       datePublished: iso(p.date), dateModified: modOf(p, d), articleSection: `${catLabel(p.cat)} ${CATS[p.cat] ? CATS[p.cat].zh : ''}`.trim(),
       keywords: [p.zh, p.area, REGION_ZH[p.region] || p.region, CATS[p.cat] ? CATS[p.cat].zh : p.cat, '旅遊'].join(', '),
       mainEntityOfPage: { '@type': 'WebPage', '@id': abs(u) }, isPartOf: { '@id': abs('/#website') },
@@ -496,7 +510,7 @@ newsAll.forEach(n => {
       <div class="meta"><span>GUIDE · AOMORI</span><time datetime="${g.published}">${g.published.replace(/-/g, '.')}</time></div>
       <h1>${g.title}</h1><p class="dek">${g.dek}</p>
       <div class="by"><span>行程整理｜<b>Nomo</b></span><span>攝影｜Nomo</span><span>旅行資訊查閱｜<time datetime="${g.checked}">${g.checked.replace(/-/g, '.')}</time></span></div>
-    </header><figure>${img(g.cover, g.coverCap, { lazy: false, sizes: '(max-width:900px) 100vw, 44vw' })}<figcaption>${g.coverCap}</figcaption></figure></section>
+    </header><figure>${img(g.cover, g.coverCap, { lazy: false, sizes: '(max-width:900px) 100vw, 44vw' })}${figcap(g.coverCap)}</figure></section>
     <nav class="toc" id="contents" aria-label="目次"><details class="in"><summary><h2>CONTENTS 目次</h2><span class="toc-action" aria-hidden="true"></span></summary><ol>${heads.map(b => `<li><a href="#${b.id}">${b.text}</a></li>`).join('')}<li><a href="#sources">官方資料</a></li></ol></details></nav>
     <div class="body">${g.body.map(block).join('')}${readingLinks([], related)}</div>
     <section class="refs" id="sources"><h2><span class="en">Sources</span><span>官方資料</span></h2><ol>${g.sources.map(([label, href]) => `<li><a href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}</a><span>查閱日期 ${g.checked}</span></li>`).join('')}</ol></section>
