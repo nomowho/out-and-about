@@ -77,7 +77,7 @@ POST_DETAIL['yamadera'] = {
     { t:'p', text:'出發前可以在線上看這幾個地方：' },
     { t:'p', text:'・<a href="https://www.jma.go.jp/bosai/snow/" target="_blank" rel="noopener">氣象廳「今後的雪」</a>，地圖上看得到目前積雪和未來幾小時的降雪預測。' },
     { t:'p', text:'・<a href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=060000" target="_blank" rel="noopener">氣象廳山形縣當天天氣預報</a>。' },
-    { t:'p', text:'・現場畫面：<a href="https://www.river.go.jp/kawabou/pc/tm?zm=15&clat=38.311036&clon=140.429563&fld=0&mapType=0&viewGrpStg=0&viewRd=1&viewRW=1&viewRiver=1&viewPoint=1&ext=0&itmkndCd=200&scamId=101537006&ownCd=1537&sysCamId=1537006" target="_blank" rel="noopener">國土交通省河川攝影機（山寺芭蕉橋一帶）</a>。' },
+    { t:'p', text:'・現場畫面：<a href="https://www.youtube.com/@%E5%B1%B1%E5%AF%BA%E4%BA%94%E5%A4%A7%E5%A0%82%E3%83%A9%E3%82%A4%E3%83%96/live" target="_blank" rel="noopener">山寺五大堂直播鏡頭</a>（YouTube，從山腳往上拍）。' },
 
     { t:'h', id:'protect', text:'山寺受到的保護' },
     { t:'p', text:'整座「山寺」在 1932 年 3 月 25 日被指定為國家的史跡和名勝，也劃進了藏王國定公園。根本中堂在 1908 年就被指定為國家重要文化財，相傳是 1356 年由斯波兼賴重建，現在看到的樣子，則是 1608 年大修之後留下來的。' },
