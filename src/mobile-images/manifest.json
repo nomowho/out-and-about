@@ -9963,18 +9963,39 @@
       "height": 960
     }
   ],
-  "img/yamadera/08.jpg": [
-    {
-      "file": "25362f3e113216ac.webp",
-      "width": 720,
-      "height": 1279
-    }
-  ],
   "img/yamadera/09.jpg": [
     {
       "file": "e5ebece386c2773a.webp",
       "width": 720,
       "height": 1280
+    }
+  ],
+  "img/yamadera/10.jpg": [
+    {
+      "file": "d1edf3c5ab94d082.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/yamadera/11.jpg": [
+    {
+      "file": "1cb115103f49f0f2.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/yamadera/12.jpg": [
+    {
+      "file": "517b6993f64ea1e2.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
+  "img/yamadera/13.jpg": [
+    {
+      "file": "92e7b1a9013c0019.webp",
+      "width": 720,
+      "height": 1279
     }
   ],
   "img/yamadera/cover3.jpg": [
