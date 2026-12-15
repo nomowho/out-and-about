@@ -821,7 +821,7 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
     ORG, PERSON,
     Object.assign({ '@id': abs('/#latest') }, listLd('最新旅行文章', postsNew.slice(0, 20).map(p => ({ u: url.post(p.id), n: (POST_DETAIL[p.id] || {}).seoTitle || p.title }))))
   ] }];
-  page({ file: 'index.html', title: '我出去一下就回來｜Nomo（nomowho）的旅行雜誌・Out and About', desc, canonical: '/', image: ogImg(TOP7[0]), style: 'home', nav: '', main, ld, bodyCls: 'home' });
+  page({ file: 'index.html', title: '我出去一下就回來｜Nomo（nomowho）的旅行雜誌・Out and About', desc, canonical: '/', image: abs('/img/og-home.jpg'), style: 'home', nav: '', main, ld, bodyCls: 'home' });
   sitemap.unshift({ loc: '/', lastmod: BUILD_DATE, images: [] });
 }
 
