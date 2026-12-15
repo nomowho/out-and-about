@@ -47,7 +47,8 @@ const CATS = {
   ART:          { zh: '藝術', d: '美術館、雕塑與畫作，走進作品誕生的地方。' },
   HISTORY:      { zh: '歷史', d: '古希臘劇場、羅馬廢墟、神社古寺與城市的傷疤，每個地方都有它的過去式。' },
   NATURE:       { zh: '自然', d: '火山、峽灣、雪地與溪流，把自己交給風景的時刻。' },
-  FOOD:         { zh: '美食', d: '從早餐店到海底餐廳，用味道記住一座城市。' },
+  FOOD:         { zh: '美食', d: '從早餐店到海底餐廳，用味道記住一座城市。',
+                  img: 'img/category/food.jpg', lead: 'pasteis-de-belem' },   // 12-15 Nomo 指定美食主圖（貝倫蛋塔）
   GUIDE:        { zh: '指南', d: '一次整理好的行程與必訪清單。' }
 };
 const REGION_ORDER = ['Japan', 'Taiwan', 'Italy', 'Spain', 'France', 'Portugal', 'Austria', 'Germany', 'Hungary', 'Norway', 'Sweden', 'Denmark', 'Faroe', 'Russia', 'Vatican'];   // 梵蒂岡沒有子地區，放最後（Nomo 11-19）
@@ -581,9 +582,9 @@ const leadOf = list => [...list].filter(p => p.photo !== false).sort((a, b) => b
 const cardImg = p => p ? `img/${p.id}.jpg` : null;
 for (const [k, c] of Object.entries(CATS)) {
   const posts = postsNew.filter(p => hasCat(p, k));
-  listPage({ file: `category/${k.toLowerCase()}/index.html`, u: url.cat(k), label: 'CATEGORY　分類', h1: `${catLabel(k)} ${c.zh}`, desc: c.d, posts, lead: leadOf(posts), guideLink: k === 'GUIDE' ? {href: guideUrl, label: '青森冬季 3 天與 5 天行程'} : null, nav: k, crumb: 'CATEGORY',
+  listPage({ file: `category/${k.toLowerCase()}/index.html`, u: url.cat(k), label: 'CATEGORY　分類', h1: `${catLabel(k)} ${c.zh}`, desc: c.d, posts, lead: byId[c.lead] || leadOf(posts), leadImage: c.img, guideLink: k === 'GUIDE' ? {href: guideUrl, label: '青森冬季 3 天與 5 天行程'} : null, nav: k, crumb: 'CATEGORY',
     othersTitle: 'Other Categories', othersZh: '其他分類',
-    others: Object.entries(CATS).filter(([x]) => x !== k).map(([x, v]) => { const l = POSTS.filter(p => hasCat(p, x)); return { u: url.cat(x), t: `${catLabel(x)}　${v.zh}`, n: l.length, img: cardImg(leadOf(l)) }; }) });
+    others: Object.entries(CATS).filter(([x]) => x !== k).map(([x, v]) => { const l = POSTS.filter(p => hasCat(p, x)); return { u: url.cat(x), t: `${catLabel(x)}　${v.zh}`, n: l.length, img: v.img || cardImg(leadOf(l)) }; }) });
 }
 for (const s of SERIES) {
   const posts = s.ids.map(i => byId[i]).filter(Boolean);
