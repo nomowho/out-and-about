@@ -74,7 +74,37 @@ const imageCaps = d => { const m = {}; const put = (src, c) => { if (src && !m[s
       b.imgs.forEach((x, i) => Array.isArray(x) ? x.forEach((y, j) => put(y, Array.isArray(alts[i]) ? alts[i][j] : alts[i])) : put(x, alts[i])); }
   }
   return m; };
-const imgObj = (src, caps) => caps[src] ? { '@type': 'ImageObject', url: abs('/' + src), caption: caps[src] } : abs('/' + src);
+// 只為已核對的文章照片標示權利。清單格式為「來源代號:檔案 SHA-1」，換圖後須重新確認。
+const photoCredits = JSON.parse(read('photo-credits.json'));
+const photoSources = {
+  nomo: { creator: { '@type': 'Person', '@id': abs('/#nomo'), name: 'Nomo' },
+    creditText: 'Nomo｜我出去一下', copyrightNotice: '© Nomo' },
+  aufzug: { creditText: 'Aufzug Cafe' },
+  prinz: { creator: { '@type': 'Person', name: 'Christian Prinz' }, creditText: 'Christian Prinz – Little Prinz Productions' },
+  ascenso: { creator: { '@type': 'Person', name: 'Luis Ascenso' }, creditText: 'Luis Ascenso（CC BY 2.0）' }
+};
+function articleImages(d, images) {
+  const caps = imageCaps(d);
+  const external = new Set(d.coverCredit ? [d.cover] : []);
+  for (const b of d.body) if (b.credit) {
+    for (const src of b.src ? [b.src] : (b.imgs || []).flat()) external.add(src);
+  }
+  return [...new Set(images)].map(src => {
+    const url = abs('/' + src);
+    const image = { '@type': 'ImageObject', url, contentUrl: url };
+    if (caps[src]) image.caption = caps[src];
+    const entry = photoCredits[src];
+    if (!entry) return image;
+    const [source, digest] = entry.split(':');
+    if (source === 'nomo' && external.has(src)) return image;
+    const actual = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, src))).digest('hex');
+    if (actual !== digest) {
+      console.warn('Photo credit omitted, recheck changed file:', src);
+      return image;
+    }
+    return { ...image, ...photoSources[source] };
+  });
+}
 const noOrphan = h => h.replace(/([　-鿿＀-￯]{3})(<\/(?:p|dd|dt|figcaption|li|h2|h3)>)/g, '<span class="nw">$1</span>$2');
 const iso = d => d.replace(/\./g, '-');
 // Source dates have day precision. Serialize the beginning of that recorded day
@@ -165,8 +195,9 @@ const LITE = new Set(['FOOD', 'GUIDE']);   // A3b：篇數還少的分類，選�
 const navLinks = on => `<a href="/news/"${on === 'NEWS' ? ' class="on" aria-current="page"' : ''}>NEWS</a><a href="/destinations/"${on === 'COUNTRIES' ? ' class="on" aria-current="page"' : ''}>DESTINATIONS</a>` +
   Object.keys(CATS).map(k => { const c = [on === k ? 'on' : '', LITE.has(k) ? 'lite' : ''].filter(Boolean).join(' '); return `<a href="${url.cat(k)}"${c ? ` class="${c}"` : ''}${on === k ? ' aria-current="page"' : ''}>${catLabel(k)}</a>`; }).join('');
 
-const PERSON = { '@type': 'Person', '@id': abs('/#nomo'), name: 'Nomo', alternateName: 'nomowho', url: abs('/about/'), sameAs: ['https://www.instagram.com/nomowho/'], description: '旅遊內容創作者，經營 Instagram @nomowho「我出去一下就回來」，寫建築、藝術、歷史與自然。' };
-const ORG = { '@type': 'Organization', '@id': abs('/#org'), name: '我出去一下就回來', alternateName: ['我出去一下', 'Out and About', 'nomowho', 'Nomo'], url: abs('/'), logo: { '@type': 'ImageObject', url: abs('/assets/browser-logo.png') }, sameAs: ['https://www.instagram.com/nomowho/'] };
+const OFFICIAL_PROFILES = ['https://www.instagram.com/nomowho/', 'https://www.facebook.com/nomogram/', 'https://www.threads.com/@nomowho'];
+const PERSON = { '@type': 'Person', '@id': abs('/#nomo'), name: 'Nomo', alternateName: 'nomowho', url: abs('/about/'), sameAs: OFFICIAL_PROFILES, description: '旅遊內容創作者，經營 Instagram @nomowho「我出去一下就回來」，寫建築、藝術、歷史與自然。' };
+const ORG = { '@type': 'Organization', '@id': abs('/#org'), name: '我出去一下就回來', alternateName: ['我出去一下', 'Out and About', 'nomowho', 'Nomo'], url: abs('/'), logo: { '@type': 'ImageObject', url: abs('/assets/browser-logo.png') }, sameAs: OFFICIAL_PROFILES };
 const crumbLd = items => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(p) })) });
 const listLd = (name, list) => ({ '@type': 'ItemList', name, numberOfItems: list.length, itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(x.u), name: x.n })) });
 
@@ -420,7 +451,7 @@ for (const p of POSTS) {
   const u = url.post(p.id);
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': abs(u) + '#article', headline: cut(title, 110), name: title, description: desc,
-      image: images.length ? images.slice(0, 6).map(s => imgObj(s, imageCaps(d))) : [ogImg(p)], inLanguage: 'zh-Hant-TW',
+      image: images.length ? articleImages(d, images) : [ogImg(p)], inLanguage: 'zh-Hant-TW',
       datePublished: iso(p.date), dateModified: modOf(p, d), articleSection: `${catLabel(p.cat)} ${CATS[p.cat] ? CATS[p.cat].zh : ''}`.trim(),
       keywords: [p.zh, p.area, REGION_ZH[p.region] || p.region, CATS[p.cat] ? CATS[p.cat].zh : p.cat, '旅遊'].join(', '),
       mainEntityOfPage: { '@type': 'WebPage', '@id': abs(u) }, isPartOf: { '@id': abs('/#website') },
@@ -519,7 +550,7 @@ newsAll.forEach(n => {
   </article><section class="more"><div class="box"><div class="sh"><h2>More Stories</h2><span>接著讀</span></div><div class="grid">${guideMore.map(p => postCard(p,{place:false,land:true})).join('')}</div></div></section>`;
   page({file:'guides/aomori-winter/index.html',title:g.title+'｜Out and About',desc:g.dek,canonical:u,type:'article',image:abs('/'+g.cover),style:'post',nav:'GUIDE',main,progress:true,
     extraHead:`<meta property="article:published_time" content="${g.published}">\n<meta property="article:modified_time" content="${modified}">\n`,
-    ld:[{'@context':'https://schema.org','@type':'Article','@id':abs(u)+'#article',headline:g.title,description:g.dek,image:[g.cover,...g.body.filter(b=>b.src).map(b=>b.src)].map(s=>abs('/'+s)),datePublished:g.published,dateModified:modified,inLanguage:'zh-Hant-TW',author:PERSON,publisher:ORG,mainEntityOfPage:{'@type':'WebPage','@id':abs(u)},articleSection:'GUIDE 指南'},crumbLd([['Out and About','/'],['GUIDE','/category/guide/'],['青森冬季行程',u]])]});
+    ld:[{'@context':'https://schema.org','@type':'Article','@id':abs(u)+'#article',headline:g.title,description:g.dek,image:articleImages(g,[g.cover,...g.body.filter(b=>b.src).map(b=>b.src)]),datePublished:g.published,dateModified:modified,inLanguage:'zh-Hant-TW',author:PERSON,publisher:ORG,mainEntityOfPage:{'@type':'WebPage','@id':abs(u)},articleSection:'GUIDE 指南'},crumbLd([['Out and About','/'],['GUIDE','/category/guide/'],['青森冬季行程',u]])]});
   sitemap.push({loc:u,lastmod:modified,images:[g.cover,...g.body.filter(b=>b.src).map(b=>b.src)].map(s=>abs('/'+s))});
 }
 
