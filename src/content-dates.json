@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "78ce251db233cb795d96bfee2315fe0865bf7a40da5637c7a66911ac5722c1cd",
+    "hash": "bd9679dde525a981606fb2e35c882b19045d943d911463ec54e415cc5a1f2466",
     "date": "2026-12-15"
   },
   "/stories/dolomiti-winter/": {
@@ -464,16 +464,16 @@
     "date": "2026-12-10"
   },
   "/news/rapa-nui/": {
-    "hash": "a47bf61559762d9c44356c230298ccaec0148ec41511a597697eaf32907384a7",
-    "date": "2026-12-13"
+    "hash": "890b89a323f36d8ee7a29204b4158beb3417b0d4adbead6581d3c277df0dce78",
+    "date": "2026-12-15"
   },
   "/news/chiricahua/": {
-    "hash": "0f7d5c050ab52e94aeb6582eb4d4182cb764ccfdb0a2005f19c1a0d85902d1eb",
-    "date": "2026-12-13"
+    "hash": "b2b4594a5d8adef301aefc3a8512040103bb5bb0aacd6de7f2cbda635c75360a",
+    "date": "2026-12-15"
   },
   "/news/beautiful-shops/": {
-    "hash": "94e76e954fabcb16a07fa44128254ab68af7c79c8b4f04099ec4e93e56dac07c",
-    "date": "2026-12-14"
+    "hash": "10a340254129bccdd130193566acae397ab9e6dfeeec06ba9368be6889e7e6e7",
+    "date": "2026-12-15"
   },
   "/category/architecture/": {
     "hash": "50b16cf612d25e39f471cfb3d29b2e232cd42ef3654a2970581f003a7467fef7",
@@ -604,12 +604,12 @@
     "date": "2026-12-14"
   },
   "/news/": {
-    "hash": "e1407ad57802553d92fb98c6186019c70899f08994e0aea09b8ec023de60f4ce",
-    "date": "2026-12-14"
+    "hash": "fab41720c57703cc93373814b44cbc1de2358f77b33be6c5b7007a5ebbc021e7",
+    "date": "2026-12-15"
   },
   "/news/archive/": {
-    "hash": "d918a7908caf8945aa3c28d0947c2c72801233beb9ae08e5670fc5ccedf32341",
-    "date": "2026-12-14"
+    "hash": "da7a2cbb349a343d73aa425c7fd8b99e3fb9df457bea3e0bfed05a9ba228ec83",
+    "date": "2026-12-15"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "4dd7dbac474f09e661e0617ec96c2a9ba3a4cd1175bedf7a0753824caf4f3701",
-    "date": "2026-12-14"
+    "hash": "e2eb7a0c13ad2ff9b0320bb00d974ecfaeef6f09b448bf2dda3ea00f3a983edf",
+    "date": "2026-12-15"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1442,5 +1442,13 @@
   "/news/nordics-ski-2027-norway-sweden/": {
     "hash": "c7dd047448b60caa84ea5e5382d5ea3057e86a75f06cdea5f8e024f13249cb56",
     "date": "2026-12-14"
+  },
+  "news:copenhagen-natural-history-museum-2027": {
+    "hash": "09e281e8713ace16baacdf5883407bbee221bb0779e7c877ad2568a9d2b849be",
+    "date": "2026-12-15"
+  },
+  "/news/copenhagen-natural-history-museum-2027/": {
+    "hash": "b6ac78080153bf685632c0b32df917b86d207c209d8913758babf537c9c79505",
+    "date": "2026-12-15"
   }
 }
