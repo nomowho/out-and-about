@@ -62,7 +62,8 @@ const strip = s => String(s).replace(/<[^>]+>/g, '');
 // 避免段落最後一行只剩一個字：段尾最後 3 個中文字（含標點）綁在一起不斷行
 // 2026-12-14 Nomo：全站不顯示圖說（畫面上），圖說文字保留在 img alt 與結構化資料 ImageObject.caption 給搜尋引擎；要恢復把 SHOW_CAPTIONS 改 true
 const SHOW_CAPTIONS = false;
-const figcap = c => SHOW_CAPTIONS && c ? `<figcaption>${c}</figcaption>` : '';
+// 12-15 例外：店家／他人提供的照片要看得到出處，該區塊寫 credit:true（封面寫 coverCredit:true）就照常顯示原圖說
+const figcap = (c, credit) => (SHOW_CAPTIONS || credit) && c ? `<figcaption>${c}</figcaption>` : '';
 // 每張圖的說明文字（圖說／alt），給結構化資料 ImageObject.caption 用
 const plainCap = c => String(c || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const imageCaps = d => { const m = {}; const put = (src, c) => { if (src && !m[src] && plainCap(c)) m[src] = plainCap(c); };
@@ -338,7 +339,7 @@ function block(b) {
   if (b.t === 'img') {
     const size = b.size || 'wide';
     const sizes = size === 'full' ? '100vw' : (size === 'side' || size === 'tall') ? '(max-width:900px) 100vw, 440px' : '(max-width:1000px) 100vw, 980px';
-    return `<figure class="${size}${b.fit === 'natural' ? ' natural' : ''}">${img(b.src, b.alt || b.cap, { sizes }).replace('<img ', b.pos ? `<img style="object-position:${esc(b.pos)}" ` : '<img ')}${figcap(b.cap)}</figure>`;
+    return `<figure class="${size}${b.fit === 'natural' ? ' natural' : ''}">${img(b.src, b.alt || b.cap, { sizes }).replace('<img ', b.pos ? `<img style="object-position:${esc(b.pos)}" ` : '<img ')}${figcap(b.cap, b.credit)}</figure>`;
   }
   if (b.t === 'pair') {
     const caps = (b.cap || '').split(/右：/);
@@ -347,12 +348,12 @@ function block(b) {
     const cell = (s, i) => Array.isArray(s)
       ? `<div class="stack">${s.map((x, j) => img(x, Array.isArray(alts[i]) ? alts[i][j] : alts[i], { sizes: '(max-width:700px) 50vw, 490px' })).join('')}</div>`   /* 12-09：alts 的某格也可以是陣列，上下兩張各自的 alt */
       : img(s, alts[i], { sizes: '(max-width:700px) 50vw, 490px' });
-    return `<figure class="pair"><div class="two">${b.imgs.map(cell).join('')}</div>${figcap(b.cap)}</figure>`;
+    return `<figure class="pair"><div class="two">${b.imgs.map(cell).join('')}</div>${figcap(b.cap, b.credit)}</figure>`;
   }
   // 12-09「上下兩張」：兩張橫式上下疊成單獨一格，寬度比照直式單張，照片保持原比例不裁切
   if (b.t === 'stack') {
     const alts = Array.isArray(b.alts) ? b.alts : [b.cap || '', b.cap || ''];
-    return `<figure class="tall stk"><div class="stack">${b.imgs.map((x, j) => { const h = img(x, alts[j], { sizes: '(max-width:900px) 100vw, 440px' }); const m = h.match(/width="(\d+)" height="(\d+)"/); return m ? h.replace('<img ', `<img style="aspect-ratio:${m[1]}/${m[2]}" `) : h; }).join('')}</div>${figcap(b.cap)}</figure>`;
+    return `<figure class="tall stk"><div class="stack">${b.imgs.map((x, j) => { const h = img(x, alts[j], { sizes: '(max-width:900px) 100vw, 440px' }); const m = h.match(/width="(\d+)" height="(\d+)"/); return m ? h.replace('<img ', `<img style="aspect-ratio:${m[1]}/${m[2]}" `) : h; }).join('')}</div>${figcap(b.cap, b.credit)}</figure>`;
   }
   return '';
 }
@@ -394,8 +395,8 @@ for (const p of POSTS) {
   const top = !cover
     ? `<header class="ahead noimg">${head}</header>`
     : split
-      ? `<section class="split"><header class="ahead">${head}</header><figure>${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '(max-width:900px) 100vw, 44vw' }).replace('<img ', d.coverPos ? `<img style="object-position:${d.coverPos}" ` : '<img ')}${figcap(d.coverCap)}</figure></section>`
-      : `<div class="cover">${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '100vw', mobileKey: 'cover:' + cover }).replace('<img ', (d.coverPos || Number.isFinite(d.coverSaturation)) ? `<img style="${d.coverPos ? `object-position:${d.coverPos};` : ''}${Number.isFinite(d.coverSaturation) ? `filter:saturate(${d.coverSaturation});` : ''}" ` : '<img ')}</div>${SHOW_CAPTIONS && d.coverCap ? `<p class="covercap">${d.coverCap}</p>` : ''}<header class="ahead">${head}</header>`;
+      ? `<section class="split"><header class="ahead">${head}</header><figure>${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '(max-width:900px) 100vw, 44vw' }).replace('<img ', d.coverPos ? `<img style="object-position:${d.coverPos}" ` : '<img ')}${figcap(d.coverCap, d.coverCredit)}</figure></section>`
+      : `<div class="cover">${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '100vw', mobileKey: 'cover:' + cover }).replace('<img ', (d.coverPos || Number.isFinite(d.coverSaturation)) ? `<img style="${d.coverPos ? `object-position:${d.coverPos};` : ''}${Number.isFinite(d.coverSaturation) ? `filter:saturate(${d.coverSaturation});` : ''}" ` : '<img ')}</div>${(SHOW_CAPTIONS || d.coverCredit) && d.coverCap ? `<p class="covercap">${d.coverCap}</p>` : ''}<header class="ahead">${head}</header>`;
   const heads = d.body.filter(b => b.t === 'h');
   const bodyHtml = withSignoff(layoutSides(d.body).map(block), related);
   const linkedInText = new Set([...((bodyHtml.match(/<nav class="related-reading"[\s\S]*?<\/nav>/) || [''])[0]).matchAll(/href="(?:https:\/\/nomowho\.com)?\/stories\/([^/"?#]+)\//g)].map(m => m[1]));
