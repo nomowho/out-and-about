@@ -13,6 +13,7 @@ POST_DETAIL['nazare'] = {
   updated:'2026-12-05',
   cover:'img/nazare/giant.jpg',
   coverCap:'大浪來的日子，找得到浪壁上的衝浪手嗎？攝影：Luis Ascenso（CC BY 2.0）',
+  coverCredit:true,   // 12-15 Nomo：CC BY 2.0 照片要顯示攝影者署名
   cardH:'img/nazare/giant.jpg',
   cardV:true,
   place:{
