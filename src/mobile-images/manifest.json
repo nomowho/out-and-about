@@ -7718,6 +7718,60 @@
       "height": 461
     }
   ],
+  "img/st-basil.jpg": [
+    {
+      "file": "85755d2b9709fbbd.webp",
+      "width": 480,
+      "height": 848
+    },
+    {
+      "file": "ef6a3adf3d6950bd.webp",
+      "width": 720,
+      "height": 1272
+    }
+  ],
+  "img/st-basil/blue.jpg": [
+    {
+      "file": "c56c1f462c0db885.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/st-basil/cover.jpg": [
+    {
+      "file": "6dc1a406689c9875.webp",
+      "width": 720,
+      "height": 368
+    }
+  ],
+  "img/st-basil/domes.jpg": [
+    {
+      "file": "5f5614848a424b23.webp",
+      "width": 682,
+      "height": 1022
+    }
+  ],
+  "img/st-basil/door.jpg": [
+    {
+      "file": "f6198648913d958d.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/st-basil/statue.jpg": [
+    {
+      "file": "0f591832e6595bfd.webp",
+      "width": 720,
+      "height": 1270
+    }
+  ],
+  "img/st-basil/street.jpg": [
+    {
+      "file": "7a3f98978ef6eac6.webp",
+      "width": 720,
+      "height": 1080
+    }
+  ],
   "img/stavanger.jpg": [
     {
       "file": "713f4533cec3cd20.webp",
@@ -10716,6 +10770,23 @@
     },
     {
       "file": "4b67e0d3a46fa1a5.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/st-basil/cover.jpg": [
+    {
+      "file": "09954a9a880e9b9a.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "7f15e9408b762314.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "6953dfcbbbdafcf6.webp",
       "width": 1600,
       "height": 1200
     }
