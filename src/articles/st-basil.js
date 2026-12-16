@@ -17,6 +17,7 @@ POST_DETAIL['st-basil'] = {
     address:{ addressLocality:'Moscow', addressCountry:'RU' }
   },
   cover:'img/st-basil/cover.jpg', coverLayout:'wide',
+  coverPos:'50% 100%',   // 取景對齊照片底部，建築完整露出、不裁原圖（Nomo 12-16）
   coverCap:'2018 年世界盃夏天的莫斯科紅場，人潮盡頭是聖巴西爾大教堂，右邊是救世主塔與列寧墓。',
   cardH:'img/st-basil/blue.jpg',
   cardV:true,
