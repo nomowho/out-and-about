@@ -5,7 +5,7 @@ POST_DETAIL['trevarefabrikken'] = {
   "body": [
     {
       "t": "p",
-      "text": "位於挪威羅浮敦（Lofoten）群島的 Henningsvær，有一座面海而立的老工廠，名叫 Trevarefabrikken。來到這裡，可以喝咖啡、吃點東西，也可以蒸桑拿、聽音樂，甚至住下來。我這次最期待的，是建築後方臨海岩岸上的桑拿屋。"
+      "text": "位於挪威羅浮敦（Lofoten）群島的 Henningsvær，有一座面海而立的老工廠，名叫 Trevarefabrikken。來到這裡，可以喝咖啡、吃點東西，也可以蒸桑拿、聽音樂，甚至住下來。但最令人期待的，就是建築後方臨海岩岸上的桑拿屋。"
     },
     {
       "t": "h",
