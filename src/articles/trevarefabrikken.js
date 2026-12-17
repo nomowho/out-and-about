@@ -36,6 +36,15 @@ POST_DETAIL['trevarefabrikken'] = {
       "cap": "左：岩岸上的桑拿屋，直接貼著自然地形。右：從岩石走向海面，冷熱交替就是這樣開始的。"
     },
     {
+      "t": "h",
+      "id": "sea",
+      "text": "岩岸前的這片海，叫 Vestfjorden"
+    },
+    {
+      "t": "p",
+      "text": "Henningsvær 在羅浮敦最大的島 Austvågøya 南端，是一串靠橋相連的小島，所以常被叫作「羅浮敦的威尼斯」。從桑拿屋望出去，面對的不是外海，而是 Vestfjorden：一道夾在羅浮敦群島和挪威本土之間的寬闊海灣。窗外對岸那排山，已經是本土了。"
+    },
+    {
       "t": "img",
       "src": "img/trevarefabrikken/waterline.jpg",
       "cap": "從海面回頭看，桑拿屋、露台和工廠都在同一段岩岸上。",
@@ -43,11 +52,36 @@ POST_DETAIL['trevarefabrikken'] = {
       "fit": "natural"
     },
     {
+      "t": "p",
+      "text": "這裡在北極圈以北，海面冬天卻不太結冰，是因為墨西哥灣暖流的延伸，也就是北大西洋暖流和挪威暖流，沿著海岸一路把較暖的海水送上來，讓羅浮敦的氣候比同緯度的地方溫和許多。不過溫和是跟同緯度比：氣候資料顯示，Svolvær 一帶的海水溫度大約從三、四月的 5 度，到八月最暖時的 12 度上下。"
+    },
+    {
+      "t": "p",
+      "text": "這片海也是 Henningsvær 會存在的原因。每年一月到四月，北極鱈魚（skrei）會從巴倫支海游進 Vestfjorden 產卵，漁民就在這幾個月集中出海，島上的漁港、魚貨加工和曬魚架都是跟著牠們長出來的。<a href=\"/stories/lofoten-stockfish/\">曬魚架上的鱈魚乾</a>，和桑拿屋前讓人發抖的海水，其實是同一片。"
+    },
+    {
       "t": "img",
       "size": "wide",
       "fit": "natural",
       "src": "img/trevarefabrikken/sea-swim.jpg",
       "cap": "這次在 Trevarefabrikken，我們跳進 0 度的海，再衝回岩岸上的桑拿屋，冷熱交替是整段體驗最難忘的部分。"
+    },
+    {
+      "t": "h",
+      "id": "safety",
+      "text": "站在岩石上，先別急著往下跳"
+    },
+    {
+      "t": "p",
+      "text": "岸邊那幾塊大石頭，看起來就像天然的跳台。但這段岩岸沒有沙灘，也沒有緩坡，岩石從岸邊直接切進水裡。底下有多深、水面下有沒有突出的岩塊，站在上面看不出來，潮汐漲退又會讓水深跟著改變。岩面被海水和海藻磨過的地方也很滑，上岸時手腳都要找穩了再出力。"
+    },
+    {
+      "t": "p",
+      "text": "更大的風險是水溫。冷水一下子浸到全身，身體會本能地倒抽氣、呼吸變得又急又淺，最前面那一分鐘最危險，一口嗆進水，再會游泳的人也可能出事。這種冷休克在水溫十幾度以下就可能發生，而這裡最暖的月份也只有 12 度上下。剛蒸完桑拿、心跳還很快的時候，衝擊只會更大。"
+    },
+    {
+      "t": "p",
+      "text": "所以我會建議從有梯子、能確定出水路線的地方下水，不要一個人，在水裡待個幾十秒就上來，不要游遠。桑拿屋後面備有淡水淋浴，爬出來的人很快就能把身體暖回來。"
     },
     {
       "t": "p",
@@ -184,11 +218,15 @@ POST_DETAIL['trevarefabrikken'] = {
       "可以，官網提供共用場次與包場預約，請自備毛巾、泳衣。"
     ],
     [
+      "在桑拿屋前的海裡跳水安全嗎？",
+      "岩岸沒有緩坡，水深與水下岩塊從上方看不出來，海水最暖的月份也只有 12 度上下，有冷休克風險。建議從有梯子的地方下水、不要單獨行動、停留時間不要長。"
+    ],
+    [
       "Trevarefabrikken 有哪些活動？",
       "活動表可見音樂演出、市集、桌遊、快閃餐飲、問答與派對，另有瑜伽課程和工作坊，實際安排以官網為準。"
     ]
   ],
-  "updated": "2026-11-22",
+  "updated": "2026-12-17",
   "cover": "img/trevarefabrikken/rock-sauna.jpg",
   "cardH": "img/trevarefabrikken/waterline.jpg",
   "cardV": true,
@@ -223,6 +261,16 @@ POST_DETAIL['trevarefabrikken'] = {
       "Yoga",
       "https://www.trevarefabrikken.no/yoga",
       "課程與靜修活動"
+    ],
+    [
+      "Climates to Travel｜Svolvær",
+      "https://climatestotravel.com/climate/norway/svolvær",
+      "Vestfjorden 沿岸海水溫度範圍"
+    ],
+    [
+      "Wikipedia｜Lofoten",
+      "https://en.wikipedia.org/wiki/Lofoten",
+      "暖流與羅浮敦氣候"
     ],
     [
       "Pizzeria",
