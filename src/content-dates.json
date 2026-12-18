@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "e3fb71c4f41059cac5fc4b22e3181ebd6de28d8dd4195cf70a618938041f2e7a",
-    "date": "2026-12-17"
+    "hash": "e46b0e8c62c06a0eac0250b6b9f0bb25c228af1e17adbcc44cf9cd288d35b66e",
+    "date": "2026-12-18"
   },
   "/stories/dolomiti-winter/": {
     "hash": "8b0a40833b6d1eef0744e4a90d0142f531574c1f3970fcf3d2d074bd7dd59b8d",
@@ -464,16 +464,16 @@
     "date": "2026-12-10"
   },
   "/news/rapa-nui/": {
-    "hash": "0323218ad610949c88bf9a7231b9d859ef3a494b9b6b61e3f9a524179d6cef04",
-    "date": "2026-12-16"
+    "hash": "af7db2d8d0c22bfe571754b17c62723d350948de480967a04bea8d51567a633c",
+    "date": "2026-12-18"
   },
   "/news/chiricahua/": {
-    "hash": "e3f91d5f4ef3b5308cadbd904a3629953e798e107b1d9330330d6955cb3ad90b",
-    "date": "2026-12-16"
+    "hash": "09da3c284077399f1487a6c3a604ae3142bed8f3e40c7a8ee5febf9b40d0ac32",
+    "date": "2026-12-18"
   },
   "/news/beautiful-shops/": {
-    "hash": "92f095059f9a280c593e31e023dfee9cdb1e34929975f1bc363bd781569e436a",
-    "date": "2026-12-16"
+    "hash": "c5f5a9489a97fbe07564eeb1bea445aad47adf6fd74ed548bca755082744432d",
+    "date": "2026-12-18"
   },
   "/category/architecture/": {
     "hash": "e08163cceec7d071e589163d18c7ec324a351fe9060b571df693748144651dd5",
@@ -592,8 +592,8 @@
     "date": "2026-12-14"
   },
   "/destinations/": {
-    "hash": "26b19e91b4e8873ba7502aa3d442a35a73277ee8b9f2798a1ab49bf57e9f0e6d",
-    "date": "2026-12-16"
+    "hash": "f1dcdcf6f7735b1b738fc1d8e637c3b1d4ba5183ebef87dfe93fba4ecd18f39f",
+    "date": "2026-12-18"
   },
   "/about/": {
     "hash": "20eb4b5a5b48c9a1355383fd88e0735d68baaebb2956da0519e52e5fcb35591d",
@@ -604,12 +604,12 @@
     "date": "2026-12-16"
   },
   "/news/": {
-    "hash": "9664b6519624c534972ca09a6d6885327192679e19b309487962df816d776364",
-    "date": "2026-12-16"
+    "hash": "08905e23d29dcfdea8a1ee1d825819c7e39a110fa413d698857fa5c0a5c4ad50",
+    "date": "2026-12-18"
   },
   "/news/archive/": {
-    "hash": "da0b7240c6a287e70e0008f5ba772b5e06d1685165a4bece128e857094e748d7",
-    "date": "2026-12-16"
+    "hash": "5a3114796f5f5647b98a179f79e4b89118a982586d60d35026a89b4f23f6665a",
+    "date": "2026-12-18"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "aec3f3d6310262f45925b26a55facfb673cf8c79f74f9dda32b53efe79283adb",
-    "date": "2026-12-16"
+    "hash": "2dc12204f5e3b3324a494feeee0282e52c45b6bacbb98cb16f1fa4e4a7b155cf",
+    "date": "2026-12-18"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1458,5 +1458,21 @@
   "/news/turku-music-centre-fuuga-2026/": {
     "hash": "9c2c863720b874d25246b06425bd6cf4590b4c90505e07694461b63b93b70b24",
     "date": "2026-12-16"
+  },
+  "news:wallpaper-city-of-the-year-2027-shortlist": {
+    "hash": "56f36b8bb178f619d9070c0f5839a9229daac92461300ca46d829193e8d81de3",
+    "date": "2026-12-16"
+  },
+  "/news/wallpaper-city-of-the-year-2027-shortlist/": {
+    "hash": "0fbdbf87de42c948775670a85f03d526dc1821ff9712c403487bf36a1e45778d",
+    "date": "2026-12-18"
+  },
+  "news:dubai-al-fahidi-fort-reopens-2026": {
+    "hash": "18816af1ddb4d6d2645c0ef2d1e1627268bcdef12bf05cbd6dccbb20fe6f95e2",
+    "date": "2026-12-15"
+  },
+  "/news/dubai-al-fahidi-fort-reopens-2026/": {
+    "hash": "da0ed5923d8bdb7e7084ede917e674313b307b25e278251365aace3eecd75b2d",
+    "date": "2026-12-18"
   }
 }
