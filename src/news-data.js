@@ -2,6 +2,39 @@
 // 數字、日期皆對照原文；date＝原文發佈日
 // ⚠️ img 直接引用原站照片，只供本機試作；正式上線要換成有授權的圖（官方新聞圖庫／Unsplash）
 const NEWS = [
+// 來源已查證：2026-12-19
+{
+  id:'bangkok-langham-custom-house-2026', region:'THAILAND', date:'2026.12.18', place:'曼谷，泰國',
+  src:'Wallpaper*', srcTitle:'We check into a former customs house – now one of Bangkok’s most intriguing new hotels', srcAuthor:'Kee Foong',
+  url:'https://www.wallpaper.com/travel/hotels/custom-house-the-langham-bangkok',
+  title:'曼谷舊海關大樓 2026 變身朗廷新飯店：1888 年昭披耶河畔古蹟修了 8 年，非房客也能進',
+  dek:'曼谷昭披耶河畔的舊海關大樓，已改造成 The Langham, Custom House, Bangkok。這座 1888 年啟用的古蹟歷經 8 年修復與新翼興建，老建築作為餐飲空間向大眾開放，60 間客房與 15 間套房則設在新樓。',
+  body:[
+    { h:'曼谷舊海關大樓是什麼來歷？', p:[
+      '根據《Wallpaper*》12月18日報導，Custom House 在 1888 年啟用，是拉瑪五世時代貿易與旅客進入暹羅的門戶。義大利奧地利建築師 Joachim Grassi 在昭披耶河岸設計了 3 棟新帕拉底歐式建築，商人、外交官與王室成員都從這裡入境，國王首次訪歐歸來的盛大接風宴也在此舉行。',
+      '這裡後來改作消防站，再逐漸荒廢。朗廷酒店集團在 2024 年接手管理，與泰國建築師事務所 OBA 創辦人 Smith Obayawat 合作完成計畫。'] },
+    { h:'下沉的老房子是怎麼救回來的？', p:[
+      '修復開始前有一道難題：主樓早已下沉到水位線以下。工程團隊把建築從原有木樁上切開，用鋼樑與混凝土補強整個底座，再將整棟樓一次抬升。',
+      '拱窗、木樓梯、柚木天花樑與地板大多保留下來，外牆重新漆回原本的黃白配色。由於結構與隔音問題，原定設在古蹟裡的客房改到新樓，老建築則轉為餐廳與酒吧，讓一般人也能走進來。'] },
+    { h:'新建的客房樓長什麼樣子？', p:[
+      'Obayawat 刻意避開仿古，也不蓋搶眼的地標。他用「祖父與孫子」的概念，以玻璃廊橋和弧形玻璃金屬屋頂串起新舊兩棟，新樓的切面玻璃立面用來打散刺眼的西曬反光。',
+      '飯店的 60 間客房與 15 間套房都在新樓，部分房型有陽台，2 到 4 樓的視野最好。後側房間面向花園牆，一樓前排附泡腳大小的戲水池但沒有景觀，訂房時值得先問清楚。最大看點是 175 平方公尺的 Custom House Suite，有描繪河岸風景的鑲嵌木牆與兩座面河陽台。'] },
+    { h:'不住房也能去吃什麼？', p:[
+      '餐飲陣容是一大重點。香港朗廷的米其林三星粵菜唐閣在此開設據點，用餐室曾是泰國最早的郵局之一。名廚 Thitid「Ton」Tassanakajohn 主持的 Roi Chak Sam，則以昔日招待貴賓的泰西合璧菜單為靈感，呈現王室宴席料理。',
+      '全日餐廳 Cotton Room 由米其林二星 Gaa 的主廚 Garima Arora 設計印度家常風味菜單。想喝一杯，可以去以泰國鬥魚命名的 Crowntail，或河畔屋頂露台酒吧 Two Spot。'] },
+    { h:'周邊可以怎麼走？', p:[
+      '飯店後方就是泰國第一條現代道路石龍軍路（Charoen Krung），如今聚集畫廊、設計選物店、咖啡館與傳統工匠。步行可到歷史悠久的清真寺、寺廟與主教座堂，隔壁是法國大使館。',
+      '中國城與 IconSiam 購物中心搭一小段船或車就到。飯店地址是 Bang Rak 區 300 Trok Rong Phasi，喜歡老城散步的人，可以把它排進河畔的一個下午。'] }
+  ],
+  faq:[
+    ["曼谷 Custom House 舊海關大樓現在是什麼？", "現在是 The Langham, Custom House, Bangkok 飯店。古蹟本體作為餐廳與酒吧，客房設在旁邊新建的樓棟。"],
+    ["The Langham Custom House Bangkok 有幾間房？", "共有 60 間客房與 15 間套房，全部位於新樓。最大看點是 175 平方公尺的 Custom House Suite。"],
+    ["沒有住宿可以參觀曼谷舊海關大樓嗎？", "可以。建築師 Smith Obayawat 表示，老建築改作餐飲空間，就是希望大眾能走進來享受這個地方。"],
+    ["曼谷舊海關大樓是什麼時候蓋的？", "Custom House 在 1888 年啟用，由建築師 Joachim Grassi 設計，是 3 棟新帕拉底歐式建築。"],
+    ["曼谷朗廷 Custom House 在哪裡？", "位於昭披耶河畔的 Bang Rak 區，地址為 300 Trok Rong Phasi，後方是石龍軍路創意街區。"]
+  ],
+  facts:[['地點','曼谷 Bang Rak 區昭披耶河畔'],['古蹟啟用','1888 年'],['工程','8 年修復與新翼興建'],['房數','60 間客房、15 間套房'],['餐飲','唐閣、Roi Chak Sam、Cotton Room、Crowntail、Two Spot']]
+},
 // 來源已查證：2026-12-18
 {
   id:'wallpaper-city-of-the-year-2027-shortlist', region:'WORLD', date:'2026.12.16', place:'曼谷、雅典等 5 城，全球',
