@@ -2,6 +2,40 @@
 // 數字、日期皆對照原文；date＝原文發佈日
 // ⚠️ img 直接引用原站照片，只供本機試作；正式上線要換成有授權的圖（官方新聞圖庫／Unsplash）
 const NEWS = [
+// 來源已查證：2026-12-24
+{
+  id:'porto-experimental-infante-sagres-2026', region:'PORTUGAL', date:'2026.12.23', place:'波多，葡萄牙',
+  src:'Wallpaper*', srcTitle:'Porto\'s first five-star hotel is back with a new identity, and this time its even better than before', srcAuthor:'Mary Lussiana',
+  url:'https://www.wallpaper.com/travel/hotels/experimental-porto-review',
+  title:'波多第一間五星飯店 2026 換名重生：1951 年的 Infante Sagres 變身 Experimental Porto，85 間房沒有一間相同',
+  dek:'波多第一間五星飯店 Infante Sagres 改名 Experimental Porto 重新登場。彩繪玻璃與老電梯都還在，85 間客房各有不同，雙人房每晚 450 歐元起含早餐。',
+  body:[
+    { h:'Experimental Porto 是什麼來歷？', p:[
+      '根據《Wallpaper*》12月23日報導，Experimental Porto 的前身是 1951 年開幕的 Infante Sagres，也是波多第一間五星飯店。法國 Experimental 集團在 2025 年買下它，經過漫長整修，最近換上新名字迎客。',
+      '這個集團曾在巴黎帶動雞尾酒復興。接手一間在波多人心裡有分量的老飯店，他們希望它看起來像是一直都在那裡，融入這座城市。'] },
+    { h:'老飯店留下了哪些東西？', p:[
+      '大樓梯和原本的新哥德式彩繪玻璃仍是飯店的中心，20 世紀中期的老電梯也還在，有門，裡面還擺著沙發。灰泥裝飾、傳統線板與木鑲板隨處可見。',
+      '室內設計由 Dorothée Meilichzon 和她的工作室 Chzon 操刀。她把斗羅河畫進壁畫和飾帶，許多浴缸外圍用帶綠色調的葡萄牙大理石，切成波浪的形狀。訂製家具則參考了波多的現代主義地標 Batalha 電影院，以及 Casa de Serralves。'] },
+    { h:'85 間客房怎麼選？', p:[
+      '85 間客房的形狀、大小和配色都不一樣。記者推薦 501 號房，可以看到波多的天際線。不少房間也看得到教士塔，這座 18 世紀鐘樓高 75 公尺，至今仍是葡萄牙數一數二高的建築。',
+      '房裡反覆出現圓環圖案，典故來自波多的老房子：牆上的鐵環用來把家具吊進窗戶，河邊的繫船環則讓運貨的 rabelo 木船停靠卸貨。'] },
+    { h:'晚上在飯店吃什麼、喝什麼？', p:[
+      '餐廳 Bruma Atlantica 由巴西主廚 Manu Buffara 主理，用巴西的眼光重新看葡萄牙傳統菜，菜色有扇貝檸汁醃生配脆馬鈴薯、奶油花枝飯，還有芭樂烤肉醬豬肋排。',
+      'Experimental Cocktail Club 從牆面到絲絨沙發都是深紅色。另一間酒吧 La Compagnie 可以直接從街上走進去，酒單約 7 成是葡萄牙酒，其他來自法國、西班牙和義大利的小眾酒莊。'] },
+    { h:'飯店附近有什麼景點？', p:[
+      '飯店位在世界遺產歷史城區，走到斗羅河畔約 15 分鐘，對岸就是波特酒酒窖。附近的聖方濟各教堂外觀是哥德式，裡面的主祭壇和柱子包覆超過 200 公斤的黃金。舊證券交易所宮則以華麗的阿拉伯廳聞名。'] },
+    { h:'編者按', p:[
+      '泳池和水療中心要到 2027 年春天才會啟用，現在入住還用不到。房價是原文刊登的起價，實際價格會隨日期變動，請以飯店官網為準。'] }
+  ],
+  faq:[
+    ["波多 Experimental Porto 是哪間飯店改的？", "前身是 Infante Sagres，1951 年開幕，是波多第一間五星飯店。法國 Experimental 集團 2025 年買下後整修，最近改名重新登場。"],
+    ["Experimental Porto 一晚多少錢？", "雙人房每晚 450 歐元起，含早餐。這是《Wallpaper*》2026 年 12 月 23 日刊登的起價，實際房價請以飯店官網為準。"],
+    ["Experimental Porto 有游泳池嗎？", "目前還沒有開放。泳池和水療中心預計 2027 年春天啟用，在那之前，房客可以使用一樓圖書室和戶外中庭。"],
+    ["Experimental Porto 離斗羅河多遠？", "走路約 15 分鐘就到中世紀風貌的斗羅河畔，對岸是波特酒酒窖。飯店位在波多的世界遺產歷史城區裡。"],
+    ["Experimental Porto 哪間房景觀最好？", "《Wallpaper*》記者推薦 501 號房，可以看到波多的天際線。飯店有不少房間也看得到 75 公尺高的教士塔。"]
+  ],
+  facts:[['地點','葡萄牙波多，世界遺產歷史城區'],['前身','Infante Sagres，1951 年開幕'],['規模','85 間客房，每間都不同'],['房價','雙人房每晚 450 歐元起，含早餐'],['泳池與水療','預計 2027 年春天啟用']]
+},
 // 來源已查證：2026-12-23
 {
   id:'santorini-santo-1911-winery-2026', region:'GREECE', date:'2026.12.22', place:'聖托里尼，希臘',
