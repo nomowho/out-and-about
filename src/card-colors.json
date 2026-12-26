@@ -1,4 +1,15 @@
 {
+ "toyama-museum": {
+  "side": {
+   "file": "img/toyama-museum.jpg",
+   "stamp": "704794:1798296811397",
+   "L": 74.7,
+   "a": -2.1,
+   "b": 0.9,
+   "C": 4.4,
+   "busy": 6.2
+  }
+ },
  "toyama-starbucks": {
   "side": {
    "file": "img/toyama-starbucks.jpg",

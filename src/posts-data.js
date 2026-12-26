@@ -1,6 +1,7 @@
 // IG 最新 20 篇貼文（2026-11-16 從 IG 抓取，likes＝當日按讚數；原始文案存在 100_Todo/drafts/data/ig-latest20-2026-11-16.json）
 // 首頁首屏：按讚數前 7 名；PICK UP：全部 20 篇（新到舊）
 const POSTS = [
+  { id:'toyama-museum',     likes:0,    cat:'ART', extraCats:['ARCHITECTURE','HISTORY','GUIDE'], date:'2026.12.26', region:'Japan', area:'富山', zh:'富山縣美術館', title:'住了幾隻賴著不走的白熊，屋頂是小孩的遊樂場' },
   { id:'toyama-starbucks',  ig:'DhaX-s7n7rG', likes:74,   cat:'ARCHITECTURE', extraCats:['FOOD','HISTORY','GUIDE'], date:'2026.12.26', region:'Japan', area:'富山', zh:'富山環水公園星巴克', title:'「世界最美星巴克」，門口是一條差點被填平的運河' },
   { id:'winter-top10',       likes:0,    cat:'GUIDE', extraCats:['NATURE','HISTORY'],       date:'2026.12.11', region:'World', area:'日本・歐洲', zh:'冬天十大推薦旅遊地', title:'冬天反而更好看的 10 個地方：暖桌船、冰瀑、熱紅酒杯，夏天都等不到' },
   { id:'dolomiti-winter',   ig:'Ddjk1TSEshH', likes:929,  cat:'NATURE', extraCats:['GUIDE','ARCHITECTURE','HISTORY'],       date:'2026.09.21', region:'Italy', area:'Dolomiti',  zh:'多洛米蒂',           title:'冬天的多洛米蒂，到底在美什麼？' },

@@ -10968,6 +10968,23 @@
       "height": 900
     }
   ],
+  "cover:img/toyama-starbucks/cover.jpg": [
+    {
+      "file": "c5903044fb3e0625.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "8239e422b9cf5d01.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "f56c0d63cf621b09.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
   "cover:img/tram-28/cover.jpg": [
     {
       "file": "5ebddd5a2159a8a3.webp",
@@ -11061,23 +11078,6 @@
     },
     {
       "file": "51f3dc3910e944cb.webp",
-      "width": 1600,
-      "height": 1200
-    }
-  ],
-  "cover:img/toyama-starbucks/cover.jpg": [
-    {
-      "file": "c5903044fb3e0625.webp",
-      "width": 800,
-      "height": 600
-    },
-    {
-      "file": "8239e422b9cf5d01.webp",
-      "width": 1200,
-      "height": 900
-    },
-    {
-      "file": "f56c0d63cf621b09.webp",
       "width": 1600,
       "height": 1200
     }
