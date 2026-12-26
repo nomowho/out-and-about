@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "2e793ba28efefa46210f966f3b855ccb2db3681c9df88ad570ce5277d4f338f2",
+    "hash": "661451f551399f9353ae40645ea426f66eac0cfb004526d9fa52e808d68942fa",
     "date": "2026-12-26"
   },
   "/stories/dolomiti-winter/": {
@@ -464,15 +464,15 @@
     "date": "2026-12-10"
   },
   "/news/rapa-nui/": {
-    "hash": "e6721d1f4dff19794cfa33e85f2fbc4d99e13a639cb92568718b3b8b5e678107",
+    "hash": "03b357da3f82d47fec556092f884c4380f5f2c467e548f24db6bb3032ef27542",
     "date": "2026-12-26"
   },
   "/news/chiricahua/": {
-    "hash": "849969902686421262b98227c34b6bde59e362ccde80e5d0f245c2965521e237",
+    "hash": "a786c2806e8e6afcfc9e8dc79829dde127832e0e766b6d6b72a1d02eec0959b7",
     "date": "2026-12-26"
   },
   "/news/beautiful-shops/": {
-    "hash": "95fba5f225f8729da49decf8df20c095add965bd5aff97dfb615fdbab7e0d8a4",
+    "hash": "0b732882f46ba859557f7bfd711af674ae69c664e28b1121ed397a40ed56f862",
     "date": "2026-12-26"
   },
   "/category/architecture/": {
@@ -604,11 +604,11 @@
     "date": "2026-12-16"
   },
   "/news/": {
-    "hash": "dee18e0724ac03652170a4209a4df38e5c62fc57454915b8128e481f2cbd504b",
+    "hash": "6c3850523a0e2b0b19fc0b43b404f1adb86d1ae75d61647de8837e713454aa52",
     "date": "2026-12-26"
   },
   "/news/archive/": {
-    "hash": "e6843248e58b9427eab49a68ddb2aeb87c09eb05a457c8d2e299926f34f373c3",
+    "hash": "f00f1427fa7bdbd0fb0d3599c7e7a16984e9269c77bcb1d30ba2ae7afaefb8c5",
     "date": "2026-12-26"
   },
   "/journal/": {
@@ -1340,7 +1340,7 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "7236853c078ca6b9cde89040a377334139f9d0d7dc2f49c1c38e9d11ae89117b",
+    "hash": "5f4bf042198f75c059260af7d954104097397539e0465323c127cd2576a83dd5",
     "date": "2026-12-26"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
@@ -1524,7 +1524,15 @@
     "date": "2026-12-26"
   },
   "/news/archive/page/3/": {
-    "hash": "20e3089410a7e7e2ee1a45297944e9051b5171da4aa63bd49f8d94d5c606c970",
+    "hash": "3282e6dd2b434270b1309459a84b45785d0cb6a3b2e726b8e3d1d029ae4f0db4",
+    "date": "2026-12-26"
+  },
+  "news:singapore-ang-mo-kio-library-2026": {
+    "hash": "1945c245af6956c913193efe99c746b0ce20a0773d1cf2db7642ce6cf99c1eb2",
+    "date": "2026-12-26"
+  },
+  "/news/singapore-ang-mo-kio-library-2026/": {
+    "hash": "966622795fe19b2094d25d68e0abbcb39a961192a7679fb17b1b45131dd01ff5",
     "date": "2026-12-26"
   }
 }
