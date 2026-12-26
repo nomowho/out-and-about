@@ -1,5 +1,5 @@
 // 富山環水公園星巴克｜由 IG 貼文 DhaX-s7n7rG（2026-12-26 發佈）改寫擴寫；富山縣美術館另寫一篇，這篇只提順路
-// 照片：Nomo 本人拍攝，原檔在「Nomo Claude Code/output/photos/toyama-museum-starbucks/originals/」；cover＝IMG_9432、night＝8818、bridge＝8812、canal＝9463（裁 3:4）、elephants＝9444（裁 3:4）、drink＝D2514AAD
+// 照片：Nomo 本人拍攝，原檔在「Nomo Claude Code/output/photos/toyama-museum-starbucks/originals/」；cover＝IMG_9432（櫻花調自然粉，Nomo 12-26 指定；修色檔 cover/IMG_9432_pink1.jpg）、night＝8818、bridge＝8812、canal＝9463（裁 3:4）、elephants＝9444（裁 3:4）、drink＝D2514AAD
 // 查證（2026-12-26）：
 //   得獎＝2008 年度美國總部主辦店鋪競賽最優秀獎（朝日新聞 2026-01-23）；「世界最美」是流傳的稱號，不是官方頭銜
 //   2018 Good Design Best 100 得獎的是「地區地標店」整個系列，不是單店
@@ -18,7 +18,7 @@ POST_DETAIL['toyama-starbucks'] = {
   },
   cover:'img/toyama-starbucks/cover.jpg', coverLayout:'wide',
   coverCap:'下著細雨的富岩運河，玻璃屋星巴克的露台照樣坐滿人，後面一整排櫻花。',
-  cardH:'img/toyama-starbucks/cover.jpg', cardV:true,
+  cardH:'img/toyama-starbucks/cardh.jpg', cardV:true,   // 縮圖皆 Nomo 12-26 指定：橫式＝IMG_8818（裁近）、直式＝IMG_9463（img/toyama-starbucks.jpg）
   visit:'春天，櫻花季尾聲',
   body:[
     { t:'p', text:'櫻花季的尾聲，夜裡的玻璃屋亮著燈，右邊一整排粉紅夜櫻，燈光映在運河上，店裡滿滿的人。隔天白天再來朝聖，下著濛濛細雨，露台居然照樣滿座。' },
