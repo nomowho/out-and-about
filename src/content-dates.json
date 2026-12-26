@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "0d6804e43c53bb17c063929de7d0c86a1386dc80de06dbac7e4fc7b68e6da2c2",
-    "date": "2026-12-24"
+    "hash": "2e793ba28efefa46210f966f3b855ccb2db3681c9df88ad570ce5277d4f338f2",
+    "date": "2026-12-26"
   },
   "/stories/dolomiti-winter/": {
     "hash": "8b0a40833b6d1eef0744e4a90d0142f531574c1f3970fcf3d2d074bd7dd59b8d",
@@ -464,16 +464,16 @@
     "date": "2026-12-10"
   },
   "/news/rapa-nui/": {
-    "hash": "b22cc57fa9707b7699cbc24b71bbecd3978a51c69d7115edacd65b8b0a4627c0",
-    "date": "2026-12-24"
+    "hash": "e6721d1f4dff19794cfa33e85f2fbc4d99e13a639cb92568718b3b8b5e678107",
+    "date": "2026-12-26"
   },
   "/news/chiricahua/": {
-    "hash": "a5360da168a2b75be7f9a0a10677bdce01eb483044fae549699c8b9f6c7c18a8",
-    "date": "2026-12-24"
+    "hash": "849969902686421262b98227c34b6bde59e362ccde80e5d0f245c2965521e237",
+    "date": "2026-12-26"
   },
   "/news/beautiful-shops/": {
-    "hash": "b7423eb285354837e1f58e6f57886fef90e0a2f59c7691ba74cc49721611f3d3",
-    "date": "2026-12-24"
+    "hash": "95fba5f225f8729da49decf8df20c095add965bd5aff97dfb615fdbab7e0d8a4",
+    "date": "2026-12-26"
   },
   "/category/architecture/": {
     "hash": "e08163cceec7d071e589163d18c7ec324a351fe9060b571df693748144651dd5",
@@ -604,12 +604,12 @@
     "date": "2026-12-16"
   },
   "/news/": {
-    "hash": "36ad9374ad5ad997cf199085542c519bdf2404a5f5e47747028476aab51174da",
-    "date": "2026-12-24"
+    "hash": "dee18e0724ac03652170a4209a4df38e5c62fc57454915b8128e481f2cbd504b",
+    "date": "2026-12-26"
   },
   "/news/archive/": {
-    "hash": "28ce95dd0170c6bfd4b39ca40216294aa325082754f3f0bf38f691098bdb97d8",
-    "date": "2026-12-24"
+    "hash": "e6843248e58b9427eab49a68ddb2aeb87c09eb05a457c8d2e299926f34f373c3",
+    "date": "2026-12-26"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "b2f9197005c1a83ad2830af39dc8275488a2c9f7d4c63c14c2824ff057ae61c9",
-    "date": "2026-12-24"
+    "hash": "7236853c078ca6b9cde89040a377334139f9d0d7dc2f49c1c38e9d11ae89117b",
+    "date": "2026-12-26"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1514,5 +1514,17 @@
   "/news/porto-experimental-infante-sagres-2026/": {
     "hash": "2aaa2c9a5278e8114a0323ab1c940d6a1f176800fe83c4ee6bf20aaeac4774ab",
     "date": "2026-12-24"
+  },
+  "news:niagara-falls-cataract-stairs-2026": {
+    "hash": "1f4acb88ce62665affd8e7f21809f1a934dccd0857c6e36ca137e8b9dfb904b1",
+    "date": "2026-12-26"
+  },
+  "/news/niagara-falls-cataract-stairs-2026/": {
+    "hash": "4f3d8ba91003a160e15be1b1e7ea1caa0cc2e2ac26ed9e9340a9ed25cf0365a6",
+    "date": "2026-12-26"
+  },
+  "/news/archive/page/3/": {
+    "hash": "20e3089410a7e7e2ee1a45297944e9051b5171da4aa63bd49f8d94d5c606c970",
+    "date": "2026-12-26"
   }
 }
