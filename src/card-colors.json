@@ -1,4 +1,15 @@
 {
+ "toyama-starbucks": {
+  "side": {
+   "file": "img/toyama-starbucks.jpg",
+   "stamp": "1265420:1798290172376",
+   "L": 55.7,
+   "a": -0.9,
+   "b": 6.9,
+   "C": 9.4,
+   "busy": 11.3
+  }
+ },
  "winter-top10": {
   "side": {
    "file": "img/winter-top10.jpg",

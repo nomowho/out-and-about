@@ -9,6 +9,7 @@ const CITIES = [
   { id:'sendai',   zh:'仙台',       en:'Sendai',     region:'Japan', lat:38.254, lng:140.873, posts:['tohoku-luxun'] },
   { id:'iwanuma',  zh:'岩沼',       en:'Iwanuma',    region:'Japan', lat:38.104, lng:140.858, posts:['kaneja'] },
   { id:'yamadera', zh:'山形・山寺', en:'Yamadera',   region:'Japan', lat:38.313, lng:140.437, posts:['yamadera'] },
+  { id:'toyama',   zh:'富山',       en:'Toyama',     region:'Japan', lat:36.709, lng:137.213, posts:['toyama-starbucks'] },
   { id:'tokyo',    zh:'東京',       en:'Tokyo',      region:'Japan', lat:35.690, lng:139.770, posts:['tokyo-tower','tokyo-kaminarimon'] },
   { id:'izu',      zh:'伊豆修善寺', en:'Shuzenji',   region:'Japan', lat:34.970, lng:138.930, posts:['izu'] },
   { id:'nagoya',   zh:'名古屋',     en:'Nagoya',     region:'Japan', lat:35.180, lng:136.906, posts:['nagoya-morning','aoi-celestie','nagoya-zokei'] },

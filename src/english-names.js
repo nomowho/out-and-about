@@ -13,6 +13,7 @@ const EN_NAMES = {
   'oirase': ['Oirase Gorge', 'Towada, Aomori', 'Japan'],
   'tohoku-luxun': ["Lu Xun's Lecture Room, Tohoku University", 'Sendai, Miyagi', 'Japan'],
   'kaneja': ['Kanehebisui Shrine', 'Iwanuma, Miyagi', 'Japan'],
+  'toyama-starbucks': ['Starbucks Toyama Kansui Park', 'Toyama', 'Japan'],
   'yamadera': ['Yamadera (Risshakuji Temple)', 'Yamagata', 'Japan'],
   'sagrada-familia-2': ['Sagrada Família (Interior)', 'Barcelona', 'Spain'],
   'sagrada-familia': ['Sagrada Família', 'Barcelona', 'Spain'],

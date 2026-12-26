@@ -9058,6 +9058,55 @@
       "height": 1278
     }
   ],
+  "img/toyama-starbucks.jpg": [
+    {
+      "file": "387335602a7664cd.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-starbucks/bridge.jpg": [
+    {
+      "file": "d32ee3edfc90cca0.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-starbucks/canal.jpg": [
+    {
+      "file": "469da0439db99688.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-starbucks/cover.jpg": [
+    {
+      "file": "077f7b44153fe41c.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-starbucks/drink.jpg": [
+    {
+      "file": "3cbcbc732abec305.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-starbucks/elephants.jpg": [
+    {
+      "file": "e4fc1211fc3d424b.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-starbucks/night.jpg": [
+    {
+      "file": "0616eab7bf60e27a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
   "img/tram-28.jpg": [
     {
       "file": "f032cd2e8a2b2762.webp",
@@ -11005,6 +11054,23 @@
     },
     {
       "file": "51f3dc3910e944cb.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/toyama-starbucks/cover.jpg": [
+    {
+      "file": "c5903044fb3e0625.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "8239e422b9cf5d01.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "f56c0d63cf621b09.webp",
       "width": 1600,
       "height": 1200
     }
