@@ -15,6 +15,7 @@ const CITIES = [
   { id:'nagoya',   zh:'名古屋',     en:'Nagoya',     region:'Japan', lat:35.180, lng:136.906, posts:['nagoya-morning','aoi-celestie','nagoya-zokei'] },
   { id:'konan',    zh:'江南',       en:'Konan',      region:'Japan', lat:35.332, lng:136.870, posts:['hotei-daibutsu'] },
   // 台灣
+  { id:'beitou',   zh:'北投',       en:'Beitou',     region:'Taiwan', lat:25.137, lng:121.513, posts:['beitou-museum'] },
   { id:'hengchun', zh:'恆春半島',   en:'Hengchun',   region:'Taiwan', lat:22.030, lng:120.860, posts:['hengchun'] },
   // 義大利
   { id:'roma',     zh:'羅馬',       en:'Rome',       region:'Italy', lat:41.893, lng:12.486, posts:['terme-di-caracalla','scala-santa','borghese','moses','caravaggio','aventine'] },

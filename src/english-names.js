@@ -13,6 +13,7 @@ const EN_NAMES = {
   'oirase': ['Oirase Gorge', 'Towada, Aomori', 'Japan'],
   'tohoku-luxun': ["Lu Xun's Lecture Room, Tohoku University", 'Sendai, Miyagi', 'Japan'],
   'kaneja': ['Kanehebisui Shrine', 'Iwanuma, Miyagi', 'Japan'],
+  'beitou-museum': ['Beitou Museum', 'Beitou, Taipei', 'Taiwan'],
   'toyama-museum': ['Toyama Prefectural Museum of Art and Design', 'Toyama', 'Japan'],
   'toyama-starbucks': ['Starbucks Toyama Kansui Park', 'Toyama', 'Japan'],
   'yamadera': ['Yamadera (Risshakuji Temple)', 'Yamagata', 'Japan'],

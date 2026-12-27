@@ -11081,5 +11081,438 @@
       "width": 1600,
       "height": 1200
     }
+  ],
+  "img/beitou-museum.jpg": [
+    {
+      "file": "10452acb05cd33eb.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "4326372283c9be85.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/amabiko.jpg": [
+    {
+      "file": "f1e78ac21e64ff51.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "000e0f1aeaa2242a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/book.jpg": [
+    {
+      "file": "078a1da44f83e04f.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/beitou-museum/cardh.jpg": [
+    {
+      "file": "ce79094a45288f0e.webp",
+      "width": 720,
+      "height": 480
+    }
+  ],
+  "img/beitou-museum/chagama.jpg": [
+    {
+      "file": "c79c3a1f498ce975.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "910243002d8e00cd.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/cover.jpg": [
+    {
+      "file": "76cac49cdf29b2b7.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "6e4a3acc8fa26ebe.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/exterior.jpg": [
+    {
+      "file": "60f44eff54c6b2d5.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/hall-side.jpg": [
+    {
+      "file": "cd6e03692b37d24b.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/hall-window.jpg": [
+    {
+      "file": "34e01b2c5a65c9cc.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/hall.jpg": [
+    {
+      "file": "be6297e985c9623a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/jinjahime.jpg": [
+    {
+      "file": "20d5acf455952e95.webp",
+      "width": 720,
+      "height": 396
+    }
+  ],
+  "img/beitou-museum/kappa.jpg": [
+    {
+      "file": "b923491558bfa251.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "8cd0ba98dfb6acbb.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/lanterns.jpg": [
+    {
+      "file": "3dff654823e1662a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/ledger.jpg": [
+    {
+      "file": "9d9646484cb775a1.webp",
+      "width": 720,
+      "height": 389
+    }
+  ],
+  "img/beitou-museum/map.jpg": [
+    {
+      "file": "7155d90d107533a9.webp",
+      "width": 720,
+      "height": 500
+    }
+  ],
+  "img/beitou-museum/nekomata.jpg": [
+    {
+      "file": "2114fc442b634b70.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "f088189831e97693.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/news.jpg": [
+    {
+      "file": "de5bc46acfd84063.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "9f734b0ad42b319a.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/painting.jpg": [
+    {
+      "file": "dfdc558b19f5696c.webp",
+      "width": 720,
+      "height": 454
+    }
+  ],
+  "img/beitou-museum/passport-inside.jpg": [
+    {
+      "file": "1e47accb0f064da9.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "5e5c5d3c5e74a82e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/passport.jpg": [
+    {
+      "file": "7746c2d156afae97.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "8609bc32b2425ef2.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/plate.jpg": [
+    {
+      "file": "293baddf404f4bbf.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "e06b072a0192a0db.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/poster.jpg": [
+    {
+      "file": "034c5eb5b5ed3af4.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "b73b53ff0c64ec1e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/scroll.jpg": [
+    {
+      "file": "535272aab24d4631.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/beitou-museum/stamp.jpg": [
+    {
+      "file": "863299d01d02b3e7.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "d4f77d0f8dc9e4e9.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/stampdesk.jpg": [
+    {
+      "file": "2278c09ac9c013d4.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "94dfad755a07ed39.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/tenbukuro.jpg": [
+    {
+      "file": "4607499f3351250a.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/tengu.jpg": [
+    {
+      "file": "78158b8635494e57.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "f7467ccdd5503099.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/beitou-museum/valley.jpg": [
+    {
+      "file": "8b0a99e83127be1e.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/village.jpg": [
+    {
+      "file": "2874edb9935d17ae.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/xiangyang.jpg": [
+    {
+      "file": "f8d5cf4bf2e3bb9d.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/beitou-museum/yanari.jpg": [
+    {
+      "file": "97faa7d9639a5975.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "c275a895a705ba3e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-museum.jpg": [
+    {
+      "file": "28c2cbf4a423021a.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "bfff15a8d85f4745.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-museum/bear.jpg": [
+    {
+      "file": "a1b910965df26d3c.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "b71284eaefb09dd9.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-museum/cardh.jpg": [
+    {
+      "file": "6cee50bdf2843e9a.webp",
+      "width": 720,
+      "height": 480
+    }
+  ],
+  "img/toyama-museum/chair-garden.jpg": [
+    {
+      "file": "c8d95af5ea724b12.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "9ebdf2cfac96c8de.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-museum/chair-red.jpg": [
+    {
+      "file": "d29885db116c8aec.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "0d30ae2ce2200478.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-museum/corridor.jpg": [
+    {
+      "file": "5c42947a99af08a7.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "58824aace10293c3.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-museum/cover.jpg": [
+    {
+      "file": "3f329f762e14fb44.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-museum/gallery.jpg": [
+    {
+      "file": "0b2818234724ab24.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-museum/life-owl.jpg": [
+    {
+      "file": "0f19c802454fdbf3.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "4bccbf2173c91b38.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-museum/life-red.jpg": [
+    {
+      "file": "08bf64e760c636d7.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "c8d61090918064bd.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-museum/roof.jpg": [
+    {
+      "file": "7eebd60a3c7b1fd8.webp",
+      "width": 720,
+      "height": 435
+    }
+  ],
+  "img/toyama-museum/woodbear.jpg": [
+    {
+      "file": "26138d704edebd06.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "5bfadd1caf913e7d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "cover:img/toyama-museum/cover.jpg": [
+    {
+      "file": "d840221196372f02.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "17868abc240be09e.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "f5d5c0b8aa7ef695.webp",
+      "width": 1600,
+      "height": 1200
+    }
   ]
 }

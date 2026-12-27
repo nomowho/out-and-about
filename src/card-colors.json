@@ -1,4 +1,15 @@
 {
+ "beitou-museum": {
+  "side": {
+   "file": "img/beitou-museum.jpg",
+   "stamp": "763567:1798389420013",
+   "L": 33.5,
+   "a": -2.3,
+   "b": 6.5,
+   "C": 11.3,
+   "busy": 14.7
+  }
+ },
  "toyama-museum": {
   "side": {
    "file": "img/toyama-museum.jpg",
