@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "14edd3c1a35a8cfdf21e3b1e44d42d9b1dfe5ede8fd96fd5c776b33b4f73bad2",
-    "date": "2026-12-26"
+    "hash": "39a86a018aed5e9463ee43df561c214cf582789e6effd8add2f65a6c21d2a9e7",
+    "date": "2026-12-27"
   },
   "/stories/dolomiti-winter/": {
     "hash": "8b0a40833b6d1eef0744e4a90d0142f531574c1f3970fcf3d2d074bd7dd59b8d",
@@ -464,16 +464,16 @@
     "date": "2026-12-10"
   },
   "/news/rapa-nui/": {
-    "hash": "03b357da3f82d47fec556092f884c4380f5f2c467e548f24db6bb3032ef27542",
-    "date": "2026-12-26"
+    "hash": "a641ff71504f092ace1ce4071ea3a4c49b54740e6cf0fbe515a0fdda42b18060",
+    "date": "2026-12-27"
   },
   "/news/chiricahua/": {
-    "hash": "a786c2806e8e6afcfc9e8dc79829dde127832e0e766b6d6b72a1d02eec0959b7",
-    "date": "2026-12-26"
+    "hash": "fe06398a2a647383df4059f00df589cda3da6fc685c7ee3d6e32f84cbd23c13e",
+    "date": "2026-12-27"
   },
   "/news/beautiful-shops/": {
-    "hash": "0b732882f46ba859557f7bfd711af674ae69c664e28b1121ed397a40ed56f862",
-    "date": "2026-12-26"
+    "hash": "1ea1d93f6d48d44d5ac62b79ac8bf30372d81051d5570d349e7e6310d48a2481",
+    "date": "2026-12-27"
   },
   "/category/architecture/": {
     "hash": "aa7697000a201faf1cca82e567c849bcf55c37d17cf0a3270c8edcfc7236189f",
@@ -604,12 +604,12 @@
     "date": "2026-12-26"
   },
   "/news/": {
-    "hash": "6c3850523a0e2b0b19fc0b43b404f1adb86d1ae75d61647de8837e713454aa52",
-    "date": "2026-12-26"
+    "hash": "385f511e43f92f04dec114eddd66ab760b907cfe05a5493e459398f12704b5dd",
+    "date": "2026-12-27"
   },
   "/news/archive/": {
-    "hash": "f00f1427fa7bdbd0fb0d3599c7e7a16984e9269c77bcb1d30ba2ae7afaefb8c5",
-    "date": "2026-12-26"
+    "hash": "cb460bc201b9a03b5d9125df728d929296851c9a5d7527eb73efe7ba81478880",
+    "date": "2026-12-27"
   },
   "/journal/": {
     "hash": "22b8b85db0a17762ab96ca791edd5a0cca1d93afdd1d260b0870a536f5ca0cc8",
@@ -1340,8 +1340,8 @@
     "date": "2026-12-06"
   },
   "/news/archive/page/2/": {
-    "hash": "5f4bf042198f75c059260af7d954104097397539e0465323c127cd2576a83dd5",
-    "date": "2026-12-26"
+    "hash": "b05c4ee6450762b3ade301b86ead851974d33af3ebfe588a47ebdc6b6da37ba8",
+    "date": "2026-12-27"
   },
   "news:finnish-lapland-sled-dog-welfare-2026": {
     "hash": "9c766b0b583d557c796cb72f152ea2e8ebc7dacd143bbeef239a409a82905398",
@@ -1524,8 +1524,8 @@
     "date": "2026-12-26"
   },
   "/news/archive/page/3/": {
-    "hash": "3282e6dd2b434270b1309459a84b45785d0cb6a3b2e726b8e3d1d029ae4f0db4",
-    "date": "2026-12-26"
+    "hash": "bbf6c750160ae016ce8d97da3db688ba49db334d587336ac2b9fd14efe5ae6b4",
+    "date": "2026-12-27"
   },
   "news:singapore-ang-mo-kio-library-2026": {
     "hash": "1945c245af6956c913193efe99c746b0ce20a0773d1cf2db7642ce6cf99c1eb2",
@@ -1550,5 +1550,13 @@
   "/stories/toyama-museum/": {
     "hash": "2648778c34d4974cc468ed444079d1d2a0675aef5f9d6040330612a13ba2e281",
     "date": "2026-12-26"
+  },
+  "news:dezeen-best-hotels-2026-japan": {
+    "hash": "3f6d9eb9266439ed124d3c3364fd5999282d067f30565a7b28986ebfc192e7c4",
+    "date": "2026-12-27"
+  },
+  "/news/dezeen-best-hotels-2026-japan/": {
+    "hash": "581f64a13e8f364d32fe73703576097658dfeae73aaf36371beb333115f87d91",
+    "date": "2026-12-27"
   }
 }

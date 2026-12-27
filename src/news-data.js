@@ -2,6 +2,41 @@
 // 數字、日期皆對照原文；date＝原文發佈日
 // ⚠️ img 直接引用原站照片，只供本機試作；正式上線要換成有授權的圖（官方新聞圖庫／Unsplash）
 const NEWS = [
+// 來源已查證：2026-12-27
+// 原文是 Dezeen 年度回顧，選的是「今年刊登過、最受歡迎也最搶眼」的飯店，沒有排名次；原文沒有房價、開幕日與交通，所以不寫
+{
+  id:'dezeen-best-hotels-2026-japan', region:'JAPAN', date:'2026.12.26', place:'淡路島、京都、東京，日本',
+  src:'Dezeen', srcTitle:'The best hotels of 2026', srcAuthor:'Cajsa Carlson',
+  url:'https://www.dezeen.com/2026/12/26/best-hotels-2026-review/',
+  title:'日本 4 間飯店入選 Dezeen 2026 年度十大：淡路島坂茂、京都隈研吾，離島上還有夯土別墅',
+  dek:'《Dezeen》2026 十大飯店，日本占 4 間：淡路島 Pasona Naturverse Retreat、佐木島 Not a Hotel Setouchi、東京 Tomi Ginza 和 Capella Kyoto。',
+  body:[
+    { h:'Dezeen 2026 年度飯店有哪些日本飯店？', p:[
+      '根據《Dezeen》12月26日的年度回顧，2026 年最多人讀的飯店報導，前十名有 4 間在日本，分別位於淡路島、佐木島、東京與京都。',
+      '其餘 6 間，英國有 3 間，希臘、美國和香港各 1 間。'] },
+    { h:'坂茂在淡路島蓋了什麼樣的飯店？', p:[
+      'Pasona Naturverse Retreat 是一間木造的養生飯店，由普立茲克獎得主坂茂設計。建築呈 D 字形，夾在海岸與森林之間，57 間客房圍著有天窗的中庭。',
+      '這是坂茂替日本企業 Pasona 集團在淡路島上設計的第三件作品。'] },
+    { h:'佐木島的夯土別墅是誰設計的？', p:[
+      'Not a Hotel Setouchi 由總部在哥本哈根的建築事務所 BIG 設計，也是他們在日本的第一批建築。偏遠的佐木島上有三棟夯土別墅，另外還有一座餐廳。創辦人 Bjarke Ingels 說，這些房子是把島上起伏的地形延伸出去。'] },
+    { h:'東京和京都的兩間有什麼特別？', p:[
+      'Tomi Ginza 位在東京新富町，離東京車站和銀座站都不遠。建築師芦沢啓治把一棟 10 層樓的舊旅舍改成精品飯店，每層樓只有一間套房，適合一群人同住。他想要的感覺，是到一位很有品味的朋友家過夜。',
+      'Capella Kyoto 由隈研吾設計，室內交給 Brewin Design Office。靈感來自京都町家：從開放的公共空間一路往裡走，越深越私密。'] },
+    { h:'日本以外，還有哪幾間上榜？', p:[
+      '希臘錫羅斯島的 Olen 只有 7 間套房，整座嵌進懸崖，階梯狀的外形像露天劇場，正對愛琴海。美國紐約州哈德遜的 Pocketbook Hudson，前身是一間老手提包工廠，大窗、木結構和木地板都留了下來。',
+      '香港置地文華東方酒店換上如恩設計的新立面，赤陶磚交錯排列，像一塊織毯。英國入選的是 Yarlington Lodge、Aethos Shoreditch 和 Crafted at Powdermills，三間都是用既有建築改的。'] },
+    { h:'編者按', p:[
+      '這份名單選自《Dezeen》今年刊登過的飯店，原文沒有附上房價。想入住的話，房價和訂房方式請查各飯店官網。'] }
+  ],
+  faq:[
+    ["Dezeen 2026 年度十大飯店，日本有哪幾間？", "共 4 間：淡路島 Pasona Naturverse Retreat、佐木島 Not a Hotel Setouchi、東京 Tomi Ginza、Capella Kyoto。"],
+    ["坂茂設計的淡路島飯店叫什麼名字？", "叫 Pasona Naturverse Retreat，是一間 D 字形的木造養生飯店，介於海岸與森林之間，共有 57 間客房，圍繞著有天窗的中庭。"],
+    ["Capella Kyoto 是誰設計的？", "建築由隈研吾設計，室內由 Brewin Design Office 負責。空間參考京都町家的順序，從開放的公共區域，一路走進比較私密的地方。"],
+    ["東京 Tomi Ginza 適合多人一起住嗎？", "適合，它就是針對東京的多人住宿需求而設計。飯店在新富町，10 層樓的建築每層只有一間套房，離東京車站和銀座站都不遠。"],
+    ["Not a Hotel Setouchi 在哪裡？", "在日本的佐木島，由建築事務所 BIG 設計，有三棟夯土別墅和一座餐廳，是這間事務所在日本的第一批建築作品。"]
+  ],
+  facts:[['名單','Dezeen 2026 年度十大飯店，日本占 4 間'],['淡路島','Pasona Naturverse Retreat，坂茂設計，57 間客房'],['佐木島','Not a Hotel Setouchi，BIG 設計，三棟夯土別墅'],['東京','Tomi Ginza，芦沢啓治設計，一層一間套房'],['京都','Capella Kyoto，隈研吾設計']]
+},
 // 來源已查證：2026-12-26
 // 原文沒有寫圖書館的開幕日期與開放時間；設計負責人的名字內文作 Rosanna、名單作 Rosanne，所以只寫姓氏 Chong
 {
