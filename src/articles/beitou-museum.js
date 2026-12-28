@@ -134,8 +134,8 @@ POST_DETAIL['beitou-museum'] = {
 
     { t:'h', id:'walk', text:'帶著護照下山，找齊十隻妖怪' },
     { t:'p', text:'看完展，還有九隻妖怪躲在北投街上。一本 350 元的「北投妖怪散策護照」包含北投文物館和向陽心苑各一次入場，沿路每找到一隻，就能蓋一個章。' },
-    { t:'pair', imgs:['img/beitou-museum/passport.jpg','img/beitou-museum/stamp.jpg'], cap:'左：黑底燙金的北投妖怪散策護照。右：疊滿十色的「怪不得來北投」主章。' },
-    { t:'img', size:'tall', src:'img/beitou-museum/passport-inside.jpg', cap:'護照內頁有姓名、生日和「最愛的妖怪」欄位，蓋著北投文物館和向陽心苑的紀念戳。' },
+    { t:'pair', imgs:['img/beitou-museum/passport.jpg','img/beitou-museum/passport-inside.jpg'], cap:'左：黑底燙金的北投妖怪散策護照。右：護照內頁有姓名、生日和「最愛的妖怪」欄位，蓋著北投文物館和向陽心苑的紀念戳。' },
+    { t:'img', size:'wide', src:'img/beitou-museum/stamp.jpg', cap:'疊滿十色的「怪不得來北投」主章，十隻妖怪擠在同一個圓裡。' },
     { t:'p', text:'護照最後一頁是「怪不得來北投」的主章，每隻妖怪一個顏色，十個顏色疊滿，圖案才會完整。前一個顏色乾了再蓋下一個，不然會糊成一團。' },
     { t:'img', size:'wide', src:'img/beitou-museum/map.jpg', cap:'妖怪散策地圖，每個據點都標了一隻妖怪。' },
     { t:'route', items:[
@@ -152,7 +152,7 @@ POST_DETAIL['beitou-museum'] = {
     { t:'stack', imgs:['img/beitou-museum/valley.jpg','img/beitou-museum/xiangyang.jpg'], alts:['白煙瀰漫的地熱谷，遊客站在木棧道上看。','紅瓦白牆的向陽心苑，藏在大樹後面。'] },
     { t:'pair', imgs:['img/beitou-museum/stampdesk.jpg','img/beitou-museum/nekomata.jpg'], cap:'左：北投文物館裡的文福茶釜集章台。右：蓋在護照裡的貓又印章。' },
     { t:'p', text:'地熱谷和向陽心苑最早收，先跑這兩站，三間飯店可以留到晚上。上山搭公車，再一路往下走，腿會輕鬆很多。' },
-    { t:'stack', imgs:['img/beitou-museum/village.jpg','img/beitou-museum/lanterns.jpg'], alts:['北投中心新村的白色拱門。','天黑後亮起的一排紅白燈籠。'] },
+    { t:'img', size:'wide', src:'img/beitou-museum/lanterns.jpg', cap:'天黑後亮起的一排紅白燈籠。' },
   ],
   info:[
     ['館名','北投文物館（Beitou Museum），前身為佳山旅館'],

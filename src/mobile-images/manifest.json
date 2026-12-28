@@ -11312,14 +11312,9 @@
   ],
   "img/beitou-museum/stamp.jpg": [
     {
-      "file": "863299d01d02b3e7.webp",
-      "width": 540,
-      "height": 720
-    },
-    {
       "file": "d4f77d0f8dc9e4e9.webp",
       "width": 720,
-      "height": 960
+      "height": 480
     }
   ],
   "img/beitou-museum/stampdesk.jpg": [
