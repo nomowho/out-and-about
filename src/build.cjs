@@ -422,7 +422,7 @@ for (const p of POSTS) {
       <div class="meta"><a href="${url.cat(p.cat)}">${catLabel(p.cat)}</a><span>· ${areaEn(p)}</span><time datetime="${iso(p.date)}">${p.date}</time></div>
       <h1>${title}</h1>
       <p class="dek">${d.dek}</p>
-      <div class="by"><strong style="color:var(--ink)"><span lang="en">Text &amp; Photography by Nomo</span>｜<a href="/" style="white-space:nowrap;text-decoration:underline #C8F500 3px;text-underline-offset:.22em;text-decoration-skip-ink:none">我出去一下</a></strong>${d.visit ? `<span>造訪｜${d.visit}</span>` : ''}<span>${d.updated ? '更新' : '網站版'}｜<time datetime="${modOf(p, d)}">${modOf(p, d).replace(/-/g, '.')}</time></span><span>地點｜${p.zh}，${p.area}</span></div>`;
+      <div class="by"><strong style="color:var(--ink)"><span lang="en">Text &amp; Photography by Nomo</span>｜<a href="/" style="white-space:nowrap;text-decoration:underline #C8F500 3px;text-underline-offset:.22em;text-decoration-skip-ink:none">我出去一下</a></strong>${d.visit ? `<span>造訪｜${d.visit}</span>` : ''}<span>地點｜${p.zh}，${p.area}</span></div>`;
   const split = d.coverLayout === 'split' || (d.coverLayout !== 'wide' && !!cover && (cd => !!cd && cd.h > cd.w * 1.1)(dims(cover))); /* 封面是直式照片就自動用左右分欄；要強制橫幅版型才寫 coverLayout:'wide' */
   const top = !cover
     ? `<header class="ahead noimg">${head}</header>`
@@ -849,12 +849,12 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
       <p>資訊可能隨時間改變，因此會盡可能標示參訪時間、更新內容與資料來源；若發現有誤，也會持續修正。</p>
       <h2 id="policy">編輯原則</h2>
       <p>STORIES 的文章、照片都來自我自己走過的地方。</p>
-      <p>年代、數字、開放時間與票價，會對照官方網站或可靠的資料來源；有查證的文章，出處列在文末的「資料來源」，並標上查閱日期。頁首的「更新」日期，是這篇文章最後一次改動內容的時間。</p>
+      <p>年代、數字、開放時間與票價，會對照官方網站或可靠的資料來源；有查證的文章，出處列在文末的「資料來源」，並標上查閱日期。頁首的日期，是這篇文章最初發佈的日期。</p>
       <p>NEWS 世界旅遊新訊是編譯自國際媒體的報導，每一篇都標明原始媒體並附上原文連結，著作權屬於原刊登媒體。首頁呈現最新 10 篇，較早的報導仍可在<a href="/news/archive/">新聞存檔</a>閱讀。</p>
       <h2 id="analytics">網站使用分析</h2>
       <p>本站使用 Google Analytics 了解頁面瀏覽、文章捲動進度、推薦文章曝光與點擊，以及前往 Instagram 的點擊。分析不傳送站內搜尋框文字，網址會移除查詢參數；不啟用廣告個人化。若瀏覽器啟用「不要追蹤」或 Global Privacy Control，本站不載入 Google Analytics。Google 如何處理資料，可參閱<a href="https://policies.google.com/privacy" rel="noopener" target="_blank">隱私權政策</a>。</p>
       <h2 id="contact">更正與聯絡</h2>
-      <p>如果您發現哪裡寫錯了，或開放資訊已經改變，歡迎到 Instagram <a href="https://www.instagram.com/nomowho/" rel="me noopener">@nomowho</a> 私訊告訴我，確認後會更正並更新日期。</p>
+      <p>如果您發現哪裡寫錯了，或開放資訊已經改變，歡迎到 Instagram <a href="https://www.instagram.com/nomowho/" rel="me noopener">@nomowho</a> 私訊告訴我，確認後會更正。</p>
       <p class="pull">旅行終究會結束，但好奇心可以一直在路上。</p>
     </div></article>`;
   const desc = 'Out and About（我出去一下就回來）是 Nomo 的旅行、風景與文化個人誌：走得遠一點，看得深一些。親自走過的建築、藝術、歷史、自然與信仰，一半故事，一半旅行資訊。';
