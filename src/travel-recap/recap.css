@@ -25,6 +25,7 @@
 .recap .rc-trio img{height:clamp(58px,7.4vw,96px);width:auto}
 .recap .rc-layers{background:var(--mist)}
 .recap .rc-lead{margin-top:12px;color:#4d4d4d}
+.recap .rc-lead strong{color:#111;font-weight:700}
 .recap .rc-four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px);margin-top:40px}
 .recap .rc-four img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
 .recap .rc-four h3{margin-top:18px}
