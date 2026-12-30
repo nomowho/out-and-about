@@ -8368,18 +8368,6 @@
       "height": 960
     }
   ],
-  "img/takaoka-doraemon/buddha-face.jpg": [
-    {
-      "file": "075156cd24da211d.webp",
-      "width": 540,
-      "height": 720
-    },
-    {
-      "file": "f62538f00e2543a6.webp",
-      "width": 720,
-      "height": 960
-    }
-  ],
   "img/takaoka-doraemon/buddha.jpg": [
     {
       "file": "86fd33493062af91.webp",
@@ -8486,6 +8474,13 @@
     },
     {
       "file": "a7d5b1cf0b25a280.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/takaoka-doraemon/sign.jpg": [
+    {
+      "file": "8108032362bf7ddc.webp",
       "width": 720,
       "height": 960
     }
