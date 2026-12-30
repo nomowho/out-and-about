@@ -1,0 +1,97 @@
+<div class="recap">
+<section class="rc-hero">
+  <div class="rc-in">
+    <div>
+      <div class="rc-trio" aria-hidden="true"><img src="/img/travel-recap/obj/trecime.webp" width="257" height="264" alt=""><img src="/img/travel-recap/obj/apple.webp" width="260" height="280" alt=""><img src="/img/travel-recap/obj/tram.webp" width="247" height="265" alt=""><img src="/img/travel-recap/obj/tower.webp" width="137" height="240" alt=""><img src="/img/travel-recap/obj/dino.webp" width="299" height="235" alt=""></div>
+      <h1>我把一整年的旅行，<span class="rc-nb">做成 81 秒的</span><span class="rc-nb">地球動畫</span></h1>
+      <p>2026 從台灣出發，去了日本東北、北陸和首爾，最後飛進義大利 Dolomiti。四趟旅行、27 個停靠點，都畫在同一顆地球上。整支沒有實拍畫面，是我請 AI 寫程式畫出來的。</p>
+      <a class="rc-btn" href="#prompt">複製 prompt 自己做</a>
+    </div>
+    <video id="film" src="/assets/travel-recap/film.mp4" poster="/img/travel-recap/poster.jpg" muted loop playsinline controls preload="metadata" aria-label="81 秒的旅行回顧動畫，從台灣出發，經過日本、韓國到義大利"></video>
+  </div>
+</section>
+
+<section class="rc-layers">
+  <div class="rc-in">
+    <h2>一個畫面，疊了四層</h2>
+    <p class="rc-lead">這是影片裡停在高岡的同一格，由下往上一層一層加。</p>
+    <div class="rc-four">
+      <figure><img src="/img/travel-recap/layer-a.jpg" alt="只有衛星影像的能登半島" width="720" height="1280" loading="lazy"><h3>衛星影像</h3><p>把衛星照片貼在 3D 地球上，鏡頭就能從太空一路拉近到海岸線。</p></figure>
+      <figure><img src="/img/travel-recap/layer-b.jpg" alt="加上海岸線與火車路線" width="720" height="1280" loading="lazy"><h3>路線</h3><p>飛機是發光的弧線，火車是虛線，自駕是實線，看線就知道怎麼去的。</p></figure>
+      <figure><img src="/img/travel-recap/layer-c.jpg" alt="加上電車、咖啡杯與花瓶模型" width="720" height="1280" loading="lazy"><h3>小物件</h3><p>每到一站就多一個。小松是九谷燒，富山是咖啡，高岡是路面電車。</p></figure>
+      <figure><img src="/img/travel-recap/layer-d.jpg" alt="加上地名與累計數字的完成畫面" width="720" height="1280" loading="lazy"><h3>文字</h3><p>地名、第幾趟、飛了幾次、累計多少公里，到站時一起更新。</p></figure>
+    </div>
+  </div>
+</section>
+
+<section class="rc-steps">
+  <div class="rc-in">
+    <h2>不會寫程式，<span class="rc-nb">也能照這四步做</span></h2>
+    <ol>
+      <li><img src="/img/travel-recap/obj/suitcase.webp" width="187" height="275" alt=""><h3>先把行程列清楚</h3><p>去了哪些地方、順序、幾月、搭什麼去的。這份清單越完整，後面越少重來。</p></li>
+      <li><img src="/img/travel-recap/obj/camera.webp" width="260" height="247" alt=""><h3>再說想看到什麼</h3><p>直式還是橫式、大概幾秒、鏡頭怎麼走。不要的也要講，像我就特別寫了鏡頭不要抖、不要左右晃。</p></li>
+      <li><img src="/img/travel-recap/obj/rowboat.webp" width="283" height="198" alt=""><h3>看一版，改一版</h3><p>用平常講話的方式就好。「義大利那邊太快」這樣一句，AI 就知道要改哪裡。</p></li>
+      <li><img src="/img/travel-recap/obj/plane.webp" width="278" height="249" alt=""><h3>最後匯出成影片</h3><p>1080×1920 直式，每秒 30 格，一共 2,430 格。輸出就是 MP4，可以拿去發 Reels。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="rc-prompt" id="prompt">
+  <div class="rc-in">
+    <h2>複製這段 prompt，<span class="rc-nb">換成你的行程</span></h2>
+    <p class="rc-lead">黃色的地方改成你自己的，再貼到 Claude Code 這類能幫你寫程式的 AI 工具裡。</p>
+    <div class="rc-sheet">
+      <div class="rc-stand" aria-hidden="true"><img src="/img/travel-recap/obj/torii.webp" width="261" height="286" alt=""><img src="/img/travel-recap/obj/gondola.webp" width="267" height="183" alt=""><img src="/img/travel-recap/obj/cone.webp" width="148" height="284" alt=""></div>
+      <div class="rc-bar"><button class="rc-btn" id="copy" type="button">複製 prompt</button><p id="note" role="status">第一版出來之後，再用講話的方式慢慢改。</p></div>
+<pre id="text">請幫我做一個可以播放的旅行回顧動畫網頁，直接做出成品，不要只給建議。
+
+我的資料
+出發地：<mark>【台灣】</mark>
+影片長度：<mark>【60 秒】</mark>
+行程，照時間順序：
+<mark>【第 1 趟｜1月｜日本東北：台北 →飛機→ 仙台 →巴士→ 山形 →飛機→ 台北】</mark>
+<mark>【第 2 趟｜4月｜日本北陸：台北 →飛機→ 小松 →新幹線→ 富山 →飛機→ 台北】</mark>
+
+畫面
+- 直式 9:16，手機上看得清楚
+- 真實衛星影像的 3D 地球，背景是深藍色星空
+- 介面用繁體中文，地名英文在左、中文在右
+- 每一趟旅行用不同顏色的路線
+- 飛機是發光的弧線，火車是虛線，巴士是點線，開車是實線
+- 每到一站放一個小小的 3D 模型，選當地有代表性的建築、食物或交通工具，造型自己設計，不要用卡通角色或品牌商標
+- 文字和模型不要互相蓋住
+
+流程
+- 開頭：地球慢慢轉，停在出發地
+- 中間：照行程一站一站走，累計飛行趟數、國家數和里程
+- 結尾：地球放在畫面中間持續轉動，黏滿這一年的小模型，下面放國旗和統計數字
+
+鏡頭
+- 移動要平順，不要抖動，也不要左右晃
+- 每一站至少停留 1 秒，距離很近的地方自動拉近
+
+功能
+- 播放、暫停、重播、拖曳進度
+- 匯出 1080×1920 的 MP4
+
+規則
+- 資料不清楚就先問我，不要自己編造城市或路線
+- 同一個國家去很多次只算一次，純轉機不算，里程標明是估算
+- 衛星影像和地圖要用可以合法使用的來源，並標註出處
+- 做完請自己從頭播放一次，檢查文字有沒有重疊或超出畫面，鏡頭會不會晃</pre>
+    </div>
+  </div>
+</section>
+
+<section class="rc-ask" id="ask">
+  <div class="rc-in">
+    <div class="rc-say">
+      <h2>下一趟去哪裡，<span class="rc-nb">來 IG 看我更新</span></h2>
+      <p>旅途中的照片和影片放在 IG @nomowho。每個地方的故事、交通和門票，寫在網站「我出去一下就回來」。</p>
+      <div class="rc-go"><a class="rc-btn" href="https://www.instagram.com/nomowho/">追蹤 IG</a><a class="rc-btn rc-alt" href="https://nomowho.com/stories/">看網站文章</a></div>
+    </div>
+    <img src="/img/travel-recap/globe.jpg" alt="片尾滿是各站小物件的地球" width="800" height="800" loading="lazy">
+  </div>
+</section>
+<div class="rc-in rc-credit">衛星影像：NASA Blue Marble；<a href="https://s2maps.eu">Sentinel-2 cloudless</a> by EOX IT Services GmbH（含修改過的 Copernicus Sentinel 2016、2017 資料，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）。海岸線與國界：Natural Earth。里程為估算值。</div>
+</div>

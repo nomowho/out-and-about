@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>旅行回顧動畫怎麼做？附可複製的 prompt｜我出去一下就回來</title>
+<meta name="description" content="把一整年的旅行做成 81 秒的地球動畫：從台灣出發，經過日本、首爾到義大利 Dolomiti。整支請 AI 寫程式畫出來，附四個步驟和可以直接複製的 prompt。">
+<meta name="author" content="Nomo">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://nomowho.com/travel-recap/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://nomowho.com/travel-recap/">
+<link rel="alternate" hreflang="x-default" href="https://nomowho.com/travel-recap/">
+<link rel="alternate" type="application/rss+xml" title="Out and About" href="https://nomowho.com/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="我出去一下就回來">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="旅行回顧動畫怎麼做？附可複製的 prompt｜我出去一下就回來">
+<meta property="og:description" content="把一整年的旅行做成 81 秒的地球動畫：從台灣出發，經過日本、首爾到義大利 Dolomiti。整支請 AI 寫程式畫出來，附四個步驟和可以直接複製的 prompt。">
+<meta property="og:url" content="https://nomowho.com/travel-recap/">
+<meta property="og:image" content="https://img.nomowho.com/img/travel-recap/og.jpg?v=75ef6ae2">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="旅行回顧動畫怎麼做？附可複製的 prompt｜我出去一下就回來">
+<meta name="twitter:description" content="把一整年的旅行做成 81 秒的地球動畫：從台灣出發，經過日本、首爾到義大利 Dolomiti。整支請 AI 寫程式畫出來，附四個步驟和可以直接複製的 prompt。">
+<meta name="twitter:image" content="https://img.nomowho.com/img/travel-recap/og.jpg?v=75ef6ae2">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com https://static.cloudflareinsights.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://www.googletagmanager.com; frame-src https://www.instagram.com; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<link rel="icon" href="/favicon.ico" sizes="48x48 96x96">
+<link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/assets/browser-logo.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/assets/browser-logo.png">
+<link rel="preconnect" href="https://img.nomowho.com">
+<link rel="stylesheet" href="/assets/travel-recap.css?v=a0cd395a526b">
+<script src="/assets/travel-recap.js?v=d7b4f0b8aa16" defer></script>
+<link rel="preload" href="/assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/post.css?v=89f3d89b0423">
+<link rel="stylesheet" href="/assets/common.css?v=132f0f302994">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"2026 旅行回顧地球動畫","description":"把一整年的旅行做成 81 秒的地球動畫：從台灣出發，經過日本、首爾到義大利 Dolomiti。整支請 AI 寫程式畫出來，附四個步驟和可以直接複製的 prompt。","thumbnailUrl":["https://img.nomowho.com/img/travel-recap/og.jpg?v=75ef6ae2"],"uploadDate":"2026-12-30T00:00:00+08:00","duration":"PT1M21S","contentUrl":"https://nomowho.com/assets/travel-recap/film.mp4","inLanguage":"zh-Hant-TW","creator":{"@id":"https://nomowho.com/#nomo"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Out and About","item":"https://nomowho.com/"},{"@type":"ListItem","position":2,"name":"旅行地球動畫","item":"https://nomowho.com/travel-recap/"}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="head" id="head">
+  <div class="bar">
+    <div class="tools"><button type="button" id="menuBtn" aria-label="開啟選單" aria-expanded="false" aria-controls="drawer"><i class="burger" aria-hidden="true"></i><span>Menu</span></button></div>
+    <a class="logo" href="/" aria-label="Out and About 首頁"><b>Out and About</b><small>我出去一下就回來</small></a>
+    <div class="tools r"><a class="header-search" href="/stories/#story-query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>找文章</span></a><a class="en ig" href="https://www.instagram.com/nomowho/" rel="me noopener">Instagram</a></div>
+  </div>
+  <nav class="nav" aria-label="分類"><a href="/news/">NEWS</a><a href="/destinations/">DESTINATIONS</a><a href="/category/architecture/">ARCHITECTURE</a><a href="/category/art/">ART</a><a href="/category/history/">HISTORY</a><a href="/category/nature/">NATURE</a><a href="/category/food/" class="lite">CUISINE</a><a href="/category/guide/" class="lite">GUIDE</a></nav>
+  
+  
+</header>
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-in">
+    <button type="button" class="drawer-x" id="menuClose" aria-label="關閉選單">✕</button>
+    <a class="drawer-search" href="/stories/#story-query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>找文章</span></a>
+    <p class="drawer-h">CATEGORY</p>
+    <ul><li><a href="/news/"><b>NEWS</b><span>世界旅遊新訊</span></a></li>
+      <li><a href="/category/architecture/"><b>ARCHITECTURE</b><span>建築</span></a></li><li><a href="/category/art/"><b>ART</b><span>藝術</span></a></li><li><a href="/category/history/"><b>HISTORY</b><span>歷史</span></a></li><li><a href="/category/nature/"><b>NATURE</b><span>自然</span></a></li><li><a href="/category/food/"><b>CUISINE</b><span>美食</span></a></li><li><a href="/category/guide/"><b>GUIDE</b><span>指南</span></a></li></ul>
+    <p class="drawer-h">SERIES</p>
+    <ul class="sm"><li><a href="/series/japan/">深見　日本</a></li><li><a href="/series/italy-drive/">深見　義大利</a></li><li><a href="/series/portugal/">深見　葡萄牙</a></li><li><a href="/series/norway/">深見　挪威</a></li><li><a href="/series/austria/">深見　奧地利</a></li><li><a href="/series/architecture-walk/">建築散策</a></li><li><a href="/series/art-wander/">藝術漫遊</a></li><li><a href="/series/tohoku-winter/">冬日限定　日本東北</a></li><li><a href="/series/nagoya/">被低估的城市　名古屋</a></li><li><a href="/series/heritage/">先存起來的世界遺產</a></li><li><a href="/series/christmas-markets/">聖誕市集特輯</a></li><li><a href="/series/pilgrimage/">向神明借點運氣</a></li><li><a href="/series/day-trips/">一日遊必選</a></li><li><a href="/series/odd-places/">有趣的怪地方</a></li><li><a href="/series/roman-legacy/">羅馬人的遺產</a></li></ul>
+    <p class="drawer-h"><a href="/stories/">ALL STORIES</a></p>
+    <p class="drawer-h"><a href="/destinations/">DESTINATIONS</a></p>
+    <ul class="sm two"><li><a href="/destinations/japan/">日本</a></li><li><a href="/destinations/taiwan/">台灣</a></li><li><a href="/destinations/italy/">義大利</a></li><li><a href="/destinations/spain/">西班牙</a></li><li><a href="/destinations/france/">法國</a></li><li><a href="/destinations/portugal/">葡萄牙</a></li><li><a href="/destinations/austria/">奧地利</a></li><li><a href="/destinations/germany/">德國</a></li><li><a href="/destinations/hungary/">匈牙利</a></li><li><a href="/destinations/norway/">挪威</a></li><li><a href="/destinations/sweden/">瑞典</a></li><li><a href="/destinations/denmark/">丹麥</a></li><li><a href="/destinations/faroe/">法羅群島</a></li><li><a href="/destinations/russia/">俄羅斯</a></li><li><a href="/destinations/vatican/">梵蒂岡</a></li></ul>
+    <p class="drawer-foot"><a href="/about/">關於 Out and About</a><a href="/travel-recap/">旅行地球動畫怎麼做</a><a href="https://www.instagram.com/nomowho/" rel="me noopener">Instagram @nomowho</a></p>
+  </div>
+</div>
+<main id="main"><div class="recap">
+<section class="rc-hero">
+  <div class="rc-in">
+    <div>
+      <div class="rc-trio" aria-hidden="true"><img src="https://img.nomowho.com/img/travel-recap/obj/trecime.webp?v=f118ab37" width="257" height="264" alt=""><img src="https://img.nomowho.com/img/travel-recap/obj/apple.webp?v=6cdab946" width="260" height="280" alt=""><img src="https://img.nomowho.com/img/travel-recap/obj/tram.webp?v=62e871ba" width="247" height="265" alt=""><img src="https://img.nomowho.com/img/travel-recap/obj/tower.webp?v=fd30ed19" width="137" height="240" alt=""><img src="https://img.nomowho.com/img/travel-recap/obj/dino.webp?v=35beaf2d" width="299" height="235" alt=""></div>
+      <h1>我把一整年的旅行，<span class="rc-nb">做成 81 秒的</span><span class="rc-nb">地球動畫</span></h1>
+      <p>2026 從台灣出發，去了日本東北、北陸和首爾，最後飛進義大利 Dolomiti。四趟旅行、27 個停靠點，都畫在同一顆地球上。整支沒有實拍畫面，是我請 AI 寫程式畫出<span class="nw">來的。</span></p>
+      <a class="rc-btn" href="#prompt">複製 prompt 自己做</a>
+    </div>
+    <video id="film" src="/assets/travel-recap/film.mp4" poster="https://img.nomowho.com/img/travel-recap/poster.jpg?v=fa662597" muted loop playsinline controls preload="metadata" aria-label="81 秒的旅行回顧動畫，從台灣出發，經過日本、韓國到義大利"></video>
+  </div>
+</section>
+
+<section class="rc-layers">
+  <div class="rc-in">
+    <h2>一個畫面，疊<span class="nw">了四層</span></h2>
+    <p class="rc-lead">這是影片裡停在高岡的同一格，由下往上一層一<span class="nw">層加。</span></p>
+    <div class="rc-four">
+      <figure><img src="https://img.nomowho.com/img/travel-recap/layer-a.jpg?v=6ec76454" alt="只有衛星影像的能登半島" width="720" height="1280" loading="lazy"><h3>衛<span class="nw">星影像</span></h3><p>把衛星照片貼在 3D 地球上，鏡頭就能從太空一路拉近到海<span class="nw">岸線。</span></p></figure>
+      <figure><img src="https://img.nomowho.com/img/travel-recap/layer-b.jpg?v=f95afb01" alt="加上海岸線與火車路線" width="720" height="1280" loading="lazy"><h3>路線</h3><p>飛機是發光的弧線，火車是虛線，自駕是實線，看線就知道怎麼<span class="nw">去的。</span></p></figure>
+      <figure><img src="https://img.nomowho.com/img/travel-recap/layer-c.jpg?v=540a3e45" alt="加上電車、咖啡杯與花瓶模型" width="720" height="1280" loading="lazy"><h3><span class="nw">小物件</span></h3><p>每到一站就多一個。小松是九谷燒，富山是咖啡，高岡是路面<span class="nw">電車。</span></p></figure>
+      <figure><img src="https://img.nomowho.com/img/travel-recap/layer-d.jpg?v=f97f81a0" alt="加上地名與累計數字的完成畫面" width="720" height="1280" loading="lazy"><h3>文字</h3><p>地名、第幾趟、飛了幾次、累計多少公里，到站時一起<span class="nw">更新。</span></p></figure>
+    </div>
+  </div>
+</section>
+
+<section class="rc-steps">
+  <div class="rc-in">
+    <h2>不會寫程式，<span class="rc-nb">也能照這四步做</span></h2>
+    <ol>
+      <li><img src="https://img.nomowho.com/img/travel-recap/obj/suitcase.webp?v=6919b9e5" width="187" height="275" alt=""><h3>先把行程<span class="nw">列清楚</span></h3><p>去了哪些地方、順序、幾月、搭什麼去的。這份清單越完整，後面越少<span class="nw">重來。</span></p></li>
+      <li><img src="https://img.nomowho.com/img/travel-recap/obj/camera.webp?v=6df2c38a" width="260" height="247" alt=""><h3>再說想看<span class="nw">到什麼</span></h3><p>直式還是橫式、大概幾秒、鏡頭怎麼走。不要的也要講，像我就特別寫了鏡頭不要抖、不要左<span class="nw">右晃。</span></p></li>
+      <li><img src="https://img.nomowho.com/img/travel-recap/obj/rowboat.webp?v=c73a7ca3" width="283" height="198" alt=""><h3>看一版，<span class="nw">改一版</span></h3><p>用平常講話的方式就好。「義大利那邊太快」這樣一句，AI 就知道要改<span class="nw">哪裡。</span></p></li>
+      <li><img src="https://img.nomowho.com/img/travel-recap/obj/plane.webp?v=24e6e444" width="278" height="249" alt=""><h3>最後匯出<span class="nw">成影片</span></h3><p>1080×1920 直式，每秒 30 格，一共 2,430 格。輸出就是 MP4，可以拿去發 Reels。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="rc-prompt" id="prompt">
+  <div class="rc-in">
+    <h2>複製這段 prompt，<span class="rc-nb">換成你的行程</span></h2>
+    <p class="rc-lead">黃色的地方改成你自己的，再貼到 Claude Code 這類能幫你寫程式的 AI 工<span class="nw">具裡。</span></p>
+    <div class="rc-sheet">
+      <div class="rc-stand" aria-hidden="true"><img src="https://img.nomowho.com/img/travel-recap/obj/torii.webp?v=d159a9b5" width="261" height="286" alt=""><img src="https://img.nomowho.com/img/travel-recap/obj/gondola.webp?v=a07b3f76" width="267" height="183" alt=""><img src="https://img.nomowho.com/img/travel-recap/obj/cone.webp?v=1a3cf31d" width="148" height="284" alt=""></div>
+      <div class="rc-bar"><button class="rc-btn" id="copy" type="button">複製 prompt</button><p id="note" role="status">第一版出來之後，再用講話的方式慢<span class="nw">慢改。</span></p></div>
+<pre id="text">請幫我做一個可以播放的旅行回顧動畫網頁，直接做出成品，不要只給建議。
+
+我的資料
+出發地：<mark>【台灣】</mark>
+影片長度：<mark>【60 秒】</mark>
+行程，照時間順序：
+<mark>【第 1 趟｜1月｜日本東北：台北 →飛機→ 仙台 →巴士→ 山形 →飛機→ 台北】</mark>
+<mark>【第 2 趟｜4月｜日本北陸：台北 →飛機→ 小松 →新幹線→ 富山 →飛機→ 台北】</mark>
+
+畫面
+- 直式 9:16，手機上看得清楚
+- 真實衛星影像的 3D 地球，背景是深藍色星空
+- 介面用繁體中文，地名英文在左、中文在右
+- 每一趟旅行用不同顏色的路線
+- 飛機是發光的弧線，火車是虛線，巴士是點線，開車是實線
+- 每到一站放一個小小的 3D 模型，選當地有代表性的建築、食物或交通工具，造型自己設計，不要用卡通角色或品牌商標
+- 文字和模型不要互相蓋住
+
+流程
+- 開頭：地球慢慢轉，停在出發地
+- 中間：照行程一站一站走，累計飛行趟數、國家數和里程
+- 結尾：地球放在畫面中間持續轉動，黏滿這一年的小模型，下面放國旗和統計數字
+
+鏡頭
+- 移動要平順，不要抖動，也不要左右晃
+- 每一站至少停留 1 秒，距離很近的地方自動拉近
+
+功能
+- 播放、暫停、重播、拖曳進度
+- 匯出 1080×1920 的 MP4
+
+規則
+- 資料不清楚就先問我，不要自己編造城市或路線
+- 同一個國家去很多次只算一次，純轉機不算，里程標明是估算
+- 衛星影像和地圖要用可以合法使用的來源，並標註出處
+- 做完請自己從頭播放一次，檢查文字有沒有重疊或超出畫面，鏡頭會不會晃</pre>
+    </div>
+  </div>
+</section>
+
+<section class="rc-ask" id="ask">
+  <div class="rc-in">
+    <div class="rc-say">
+      <h2>下一趟去哪裡，<span class="rc-nb">來 IG 看我更新</span></h2>
+      <p>旅途中的照片和影片放在 IG @nomowho。每個地方的故事、交通和門票，寫在網站「我出去一下就回<span class="nw">來」。</span></p>
+      <div class="rc-go"><a class="rc-btn" href="https://www.instagram.com/nomowho/">追蹤 IG</a><a class="rc-btn rc-alt" href="https://nomowho.com/stories/">看網站文章</a></div>
+    </div>
+    <img src="https://img.nomowho.com/img/travel-recap/globe.jpg?v=bb72c1a3" alt="片尾滿是各站小物件的地球" width="800" height="800" loading="lazy">
+  </div>
+</section>
+<div class="rc-in rc-credit">衛星影像：NASA Blue Marble；<a href="https://s2maps.eu">Sentinel-2 cloudless</a> by EOX IT Services GmbH（含修改過的 Copernicus Sentinel 2016、2017 資料，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）。海岸線與國界：Natural Earth。里程為估算值。</div>
+</div></main>
+<footer>
+  <a class="logo" href="/"><b>Out and About</b><small>我出去一下就回來</small></a>
+  <nav aria-label="頁尾"><a href="/about/">ABOUT</a><a href="/stories/">ALL STORIES</a><a href="/news/">NEWS</a><a href="/destinations/">DESTINATIONS</a><a href="/category/architecture/">ARCHITECTURE</a><a href="/category/art/">ART</a><a href="/category/history/">HISTORY</a><a href="/category/nature/">NATURE</a><a href="/category/food/" class="lite">CUISINE</a><a href="/category/guide/" class="lite">GUIDE</a><a href="https://www.instagram.com/nomowho/" rel="me noopener">INSTAGRAM</a></nav>
+  <p>© 2026 Nomo · Text by Nomo</p>
+</footer>
+<script src="/assets/site.js?v=39841b107fd6" defer></script>
+
+<script src="/assets/analytics.js?v=f160b27d0474" data-measurement="G-RS611J1FNZ" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "63b0710a1d22431c9d0ab2947373b84d"}'></script>
+</body>
+</html>

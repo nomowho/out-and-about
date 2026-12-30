@@ -266,7 +266,7 @@ ${ld.map(x => `<script type="application/ld+json">${JSON.stringify(structuredDat
     <p class="drawer-h"><a href="/stories/">ALL STORIES</a></p>
     <p class="drawer-h"><a href="/destinations/">DESTINATIONS</a></p>
     <ul class="sm two">${regions.map(r => `<li><a href="${url.dest(r)}">${REGION_ZH[r]}</a></li>`).join('')}</ul>
-    <p class="drawer-foot"><a href="/about/">關於 Out and About</a><a href="https://www.instagram.com/nomowho/" rel="me noopener">Instagram @nomowho</a></p>
+    <p class="drawer-foot"><a href="/about/">關於 Out and About</a><a href="/travel-recap/">旅行地球動畫怎麼做</a><a href="https://www.instagram.com/nomowho/" rel="me noopener">Instagram @nomowho</a></p>
   </div>
 </div>
 <main id="main">${noOrphan(fixLinks(main))}</main>
@@ -861,6 +861,17 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
   page({ file: 'about/index.html', title: '關於作者 Nomo（nomowho）｜我出去一下就回來', desc, canonical: '/about/', image: ogImg(TOP7[0]), style: 'post', nav: '', main,
     ld: [{ '@context': 'https://schema.org', '@type': 'AboutPage', '@id': abs('/about/'), name: '關於我出去一下就回來', inLanguage: 'zh-Hant-TW', mainEntity: PERSON, isPartOf: { '@id': abs('/#website') } }, crumbLd([['Out and About', '/'], ['關於', '/about/']])] });
   sitemap.push({ loc: '/about/', lastmod: BUILD_DATE, images: [] });
+
+  /* ── 旅行地球動畫製作介紹 /travel-recap/（Nomo 2026-12-30）：原稿在 Nomo Claude Code 的 output/travel-recap-intro/，用 tools/out-and-about/port-travel-recap.py 轉成 src/travel-recap/ ── */
+  {
+    const u = '/travel-recap/', dir = path.join(SRC, 'travel-recap');
+    for (const [from, to] of [['recap.css', 'travel-recap.css'], ['recap.js', 'travel-recap.js']]) fs.copyFileSync(path.join(dir, from), path.join(ROOT, 'assets', to));
+    const title = '旅行回顧動畫怎麼做？附可複製的 prompt｜我出去一下就回來', desc = '把一整年的旅行做成 81 秒的地球動畫：從台灣出發，經過日本、首爾到義大利 Dolomiti。整支請 AI 寫程式畫出來，附四個步驟和可以直接複製的 prompt。', image = abs('/img/travel-recap/og.jpg');
+    page({ file: 'travel-recap/index.html', title, desc, canonical: u, image, style: 'post', nav: '', main: fs.readFileSync(path.join(dir, 'main.html'), 'utf8'), footNote: 'Text by Nomo',
+      extraHead: `<link rel="stylesheet" href="/assets/travel-recap.css?v=${assetVersion('travel-recap.css')}">\n<script src="/assets/travel-recap.js?v=${assetVersion('travel-recap.js')}" defer></script>\n`,
+      ld: [{ '@context': 'https://schema.org', '@type': 'VideoObject', name: '2026 旅行回顧地球動畫', description: desc, thumbnailUrl: [image], uploadDate: '2026-12-30T00:00:00+08:00', duration: 'PT1M21S', contentUrl: abs('/assets/travel-recap/film.mp4'), inLanguage: 'zh-Hant-TW', creator: { '@id': abs('/#nomo') } }, crumbLd([['Out and About', '/'], ['旅行地球動畫', u]])] });
+    sitemap.push({ loc: u, lastmod: BUILD_DATE, images: [image] });
+  }
 
   /* ── 全部系列 /series/（Nomo 11-25：首頁 SERIES 的 View More 連過來；順序同首頁 SERIES 區） ── */
   {

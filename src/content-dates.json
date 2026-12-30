@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "9a43716992836b59f7fe7dc295e7cedfdd01802c81c15e2bcd19a0e823c5de22",
+    "hash": "f3a70e4b10474fc1b7159338c740e0c64d3f6541d815327224a2ca17669f3ec2",
     "date": "2026-12-30"
   },
   "/stories/dolomiti-winter/": {
@@ -1589,6 +1589,10 @@
   },
   "/news/japan-jesta-entry-screening-2028/": {
     "hash": "21ffdb3ef77dd9d0924c16dfee66795ab9b8cd2ebd241e983804171bc9d527c7",
+    "date": "2026-12-30"
+  },
+  "/travel-recap/": {
+    "hash": "39a64b035f16e6aa2192adec511851ef0a48f02888cdc7e935756b5d001c7b8b",
     "date": "2026-12-30"
   }
 }
