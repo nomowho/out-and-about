@@ -1,4 +1,15 @@
 {
+ "toyama-glass-museum": {
+  "side": {
+   "file": "img/toyama-glass-museum.jpg",
+   "stamp": "741961:1798612895805",
+   "L": 48.7,
+   "a": 7.6,
+   "b": 21.2,
+   "C": 25.6,
+   "busy": 19.7
+  }
+ },
  "beitou-museum": {
   "side": {
    "file": "img/beitou-museum.jpg",

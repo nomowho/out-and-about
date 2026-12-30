@@ -11172,13 +11172,6 @@
       "height": 405
     }
   ],
-  "img/beitou-museum/jinjahime.jpg": [
-    {
-      "file": "20d5acf455952e95.webp",
-      "width": 720,
-      "height": 396
-    }
-  ],
   "img/beitou-museum/heart-window.jpg": [
     {
       "file": "900513303f87ff16.webp",
@@ -11379,13 +11372,6 @@
       "height": 405
     }
   ],
-  "img/beitou-museum/village.jpg": [
-    {
-      "file": "2874edb9935d17ae.webp",
-      "width": 720,
-      "height": 405
-    }
-  ],
   "img/beitou-museum/xiangyang.jpg": [
     {
       "file": "f8d5cf4bf2e3bb9d.webp",
@@ -11544,6 +11530,125 @@
       "file": "f5d5c0b8aa7ef695.webp",
       "width": 1600,
       "height": 1200
+    }
+  ],
+  "img/toyama-glass-museum.jpg": [
+    {
+      "file": "fe5057a355fa66b9.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "b1208a6176631807.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-glass-museum/atrium.jpg": [
+    {
+      "file": "cd5c53609d94cd9b.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-glass-museum/boat.jpg": [
+    {
+      "file": "0f16d2285c83cb34.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-glass-museum/cardh.jpg": [
+    {
+      "file": "ab5de174d75f1408.webp",
+      "width": 720,
+      "height": 480
+    }
+  ],
+  "img/toyama-glass-museum/chandeliers.jpg": [
+    {
+      "file": "ec48eafc4350fec8.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "23e14cb1fd1f953c.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-glass-museum/cover.jpg": [
+    {
+      "file": "42a4c7dc0eda66fc.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "af050de14a3772de.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-glass-museum/exterior.jpg": [
+    {
+      "file": "52e82447d3351d16.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/toyama-glass-museum/forest.jpg": [
+    {
+      "file": "b028536b48da5a98.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "bcd1af08483b3519.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-glass-museum/library.jpg": [
+    {
+      "file": "5a52f58bc9a15674.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-glass-museum/rabbit.jpg": [
+    {
+      "file": "54ebb6905a582441.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "674a131650a03c76.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-glass-museum/reeds.jpg": [
+    {
+      "file": "46c4f54e49aa155d.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "c6e1fb87bb82595d.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-glass-museum/snail.jpg": [
+    {
+      "file": "c298ac4e103bab76.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "e67ee343c94ce65b.webp",
+      "width": 720,
+      "height": 960
     }
   ]
 }

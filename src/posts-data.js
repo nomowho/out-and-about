@@ -1,6 +1,7 @@
 // IG 最新 20 篇貼文（2026-11-16 從 IG 抓取，likes＝當日按讚數；原始文案存在 100_Todo/drafts/data/ig-latest20-2026-11-16.json）
 // 首頁首屏：按讚數前 7 名；PICK UP：全部 20 篇（新到舊）
 const POSTS = [
+  { id:'toyama-glass-museum', ig:'DhiIopuH3SN', likes:46,  cat:'ART', extraCats:['ARCHITECTURE','HISTORY','GUIDE'], date:'2026.12.30', region:'Japan', area:'富山', zh:'富山市玻璃美術館', title:'隈研吾蓋了一座冰山，裡面卻是溫暖的森林' },
   { id:'beitou-museum',      likes:0,    cat:'HISTORY', extraCats:['ART','ARCHITECTURE','GUIDE'], date:'2026.12.28', region:'Taiwan', area:'台北', zh:'北投文物館', title:'百鬼住進北投百年溫泉旅館，河童佔了最大的湯屋' },
   { id:'toyama-museum',     likes:0,    cat:'ART', extraCats:['ARCHITECTURE','HISTORY','GUIDE'], date:'2026.12.26', region:'Japan', area:'富山', zh:'富山縣美術館', title:'住了幾隻賴著不走的白熊，屋頂是小孩的遊樂場' },
   { id:'toyama-starbucks',  ig:'DhaX-s7n7rG', likes:74,   cat:'ARCHITECTURE', extraCats:['FOOD','HISTORY','GUIDE'], date:'2026.12.26', region:'Japan', area:'富山', zh:'富山環水公園星巴克', title:'「世界最美星巴克」，門口是一條差點被填平的運河' },
