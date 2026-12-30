@@ -1,4 +1,15 @@
 {
+ "takaoka-doraemon": {
+  "side": {
+   "file": "img/takaoka-doraemon.jpg",
+   "stamp": "862785:1798622689660",
+   "L": 59.1,
+   "a": 0.4,
+   "b": -6,
+   "C": 12.2,
+   "busy": 14.6
+  }
+ },
  "toyama-glass-museum": {
   "side": {
    "file": "img/toyama-glass-museum.jpg",
