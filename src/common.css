@@ -767,6 +767,23 @@ a.morebtn{display:flex;flex-direction:column;align-items:center;text-decoration:
 .body .related-reading li:last-child{margin-bottom:0}
 .body .related-reading>p:not(.reading-label){margin:0 0 14px}
 
+/* 文章中段「順著故事延伸」與旅行資訊下方「接續行程」（2026-12-31） */
+.story-next{clear:both;margin:44px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair)}
+.story-next a,.trip-next a{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;padding:16px 0;color:var(--ink)}
+.body .story-next a[href]{text-decoration:none;background:none}
+.story-next figure,.trip-next figure{width:96px;aspect-ratio:1;margin:0;overflow:hidden;background:#ddd}
+.story-next img,.trip-next img{width:100%;height:100%;object-fit:cover}
+.story-next small{display:block;font-size:12.5px;letter-spacing:.1em;color:var(--gray);margin-bottom:4px}
+.story-next b,.trip-next b{display:block;font-size:16px;font-weight:700;line-height:1.6}
+.story-next span:not(.nw),.trip-next div>span{display:block;font-size:13px;color:var(--gray);margin-top:4px}
+.trip-next{margin-top:36px}
+.trip-next h3{font-size:18px;font-weight:700;line-height:1.6;margin:0 0 10px}
+.trip-next ul{list-style:none;margin:0;padding:0}
+.trip-next li{border-top:1px solid var(--hair)}
+@media(hover:hover){.story-next a:hover b,.trip-next a:hover b{text-decoration:underline;text-decoration-color:#C8F500;text-decoration-thickness:3px;text-underline-offset:.22em}}
+@media(max-width:560px){.story-next a,.trip-next a{grid-template-columns:80px 1fr;gap:14px}.story-next figure,.trip-next figure{width:80px}}
+@media print{.story-next,.trip-next{display:none}}
+
 /* 可爬取的日誌／新聞分頁，維持原有黑白編輯風格。 */
 .pagination{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:620px;margin:48px auto 64px;font-size:14px}
 .pagination a{display:inline-flex;align-items:center;min-height:44px;padding:8px 2px;border-bottom:2px solid #C8F500;color:var(--ink)}

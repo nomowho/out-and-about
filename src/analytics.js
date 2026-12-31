@@ -59,14 +59,20 @@
   addEventListener('scroll', function () { if (!queued && body) { queued = true; requestAnimationFrame(depth); } }, { passive: true });
   addEventListener('resize', depth, { passive: true }); depth();
   function destination(a) { try { var u = new URL(a.href); return u.origin + u.pathname; } catch (_) { return ''; } }
-  var recommendations = [].slice.call(document.querySelectorAll('.related-reading a[href], .more a.card[href]'));
+  // 2026-12-31：推薦分成 story（文章中段）、trip（接續行程）、body_end（文末手寫連結）、editor（More Stories）。
+  // 改版前只有 body_end 與 editor；新舊比較要看 recommendation_slot，不能只看總比值。
+  var recommendations = [].slice.call(document.querySelectorAll('.body>p a[href^="/stories/"], .body>p a[href^="/guides/"], .story-next a[href], .related-reading a[href], .trip-next a[href], .more a.card[href]'));
+  function slot(a) {
+    if (typeof a.closest !== 'function') return 'unknown';
+    return a.closest('.trip-next') ? 'trip' : a.closest('.related-reading') ? 'body_end' : a.closest('.more') ? 'editor' : 'story';
+  }
   var seen = new WeakSet(), timers = new WeakMap();
   if ('IntersectionObserver' in window) {
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         var a = entry.target; clearTimeout(timers.get(a));
         if (!entry.isIntersecting || entry.intersectionRatio < .5 || seen.has(a)) return;
-        timers.set(a, setTimeout(function () { if (document.visibilityState !== 'hidden') { seen.add(a); event('recommendation_view', { article_path: source, link_url: destination(a), link_position: recommendations.indexOf(a) + 1 }); observer.unobserve(a); } }, 1000));
+        timers.set(a, setTimeout(function () { if (document.visibilityState !== 'hidden') { seen.add(a); event('recommendation_view', { article_path: source, link_url: destination(a), link_position: recommendations.indexOf(a) + 1, recommendation_slot: slot(a) }); observer.unobserve(a); } }, 1000));
       });
     }, { threshold: [.5] });
     recommendations.forEach(function (a) { observer.observe(a); });
@@ -74,7 +80,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href]'); if (!a) return;
     if (recommendations.indexOf(a) !== -1) {
-      var values = { article_path: source, link_url: destination(a), link_position: recommendations.indexOf(a) + 1 };
+      var values = { article_path: source, link_url: destination(a), link_position: recommendations.indexOf(a) + 1, recommendation_slot: slot(a) };
       // Same-tab navigation can freeze the queued event in the back/forward
       // cache. Give the tag a bounded opportunity to flush, never trap a link
       // when analytics is blocked, and preserve modified/new-tab clicks.

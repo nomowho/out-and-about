@@ -53,4 +53,14 @@ assert(startupEntries.indexOf(defaults)<startupEntries.findIndex(a=>a[0]==='js')
  q.clicks.input({target:{id:'story-query',value:'a'}});q.timers.at(-1)();assert.equal(ev().filter(a=>a[1]==='site_search').length,1,'one-character terms are ignored');
  q.clicks.input({target:{id:'other',value:'abc'}});assert.equal(q.timers.length,before+3,'other inputs do not start a search timer');
 }
+// Recommendation slots (12-31): each reading context is reported separately.
+{
+ for(const [sel,name] of [['.trip-next','trip'],['.related-reading','body_end'],['.more','editor'],['.story-next','story']]){
+  const q=run();q.rec.closest=s=>s===sel?{}:null;
+  q.observed[0]([{target:q.rec,isIntersecting:true,intersectionRatio:.8}]);q.timers.at(-1)();
+  q.clicks.click({target:{closest:()=>q.rec},button:0,ctrlKey:true,preventDefault(){}});
+  const ev=q.ctx.dataLayer.map(a=>Array.from(a)).filter(a=>/^recommendation_/.test(a[1]));
+  assert.deepEqual(ev.map(a=>[a[1],a[2].recommendation_slot]),[['recommendation_view',name],['recommendation_click',name]]);
+ }
+}
 console.log('PASS GA4: sanitised URLs, depth deduplication, visible recommendations, normal links, deferred tag, DNT/GPC and preview exclusion');

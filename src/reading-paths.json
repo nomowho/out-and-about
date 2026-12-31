@@ -1,0 +1,77 @@
+{
+  "_note": "接續行程區的設定。ask＝把標題換成讀者會問的問題（文章裡要真的有答案）；trip＝指定清單（沒指定的文章自動挑）；startFrom＝城市 id 對應的出發地中文名；guides＝有行程攻略的地區，會自動排在第一個。",
+  "startFrom": {
+    "konan": "名古屋",
+    "yamadera": "山寺",
+    "reine": "羅浮敦",
+    "flakstad": "羅浮敦",
+    "henningsvaer": "羅浮敦",
+    "a-village": "羅浮敦",
+    "fronteira": "阿連特茹",
+    "marco-de-canaveses": " Marco de Canaveses ",
+    "misasa": "三德山"
+  },
+  "ask": {
+    "oirase": "奧入瀨溪流冬天值得去嗎？",
+    "hoshino-oirase": "冬天住在奧入瀨溪邊，是什麼感覺？",
+    "towada": "冬天去十和田神社要注意什麼？",
+    "aomori-museum": "冬天看得到青森犬嗎？",
+    "seiryuji": "昭和大佛冬天怎麼去？"
+  },
+  "guides": [
+    {
+      "areas": [
+        "青森"
+      ],
+      "href": "/guides/aomori-winter/",
+      "title": "青森冬季三天與五天自由行攻略",
+      "sub": "交通與住宿怎麼排",
+      "img": "img/aomori-top10/cover.jpg"
+    }
+  ],
+  "trip": {
+    "seiryuji": {
+      "heading": "從青森市區出發，還可以怎麼安排？",
+      "ids": [
+        "oirase",
+        "towada"
+      ]
+    },
+    "aomori-museum": {
+      "heading": "從青森市區出發，還可以怎麼安排？",
+      "ids": [
+        "oirase",
+        "hoshino-oirase"
+      ]
+    },
+    "towada": {
+      "heading": "冬天的東北，還可以怎麼安排？",
+      "ids": [
+        "aomori-museum",
+        "geibikei"
+      ]
+    },
+    "hoshino-oirase": {
+      "heading": "冬天的東北，還可以怎麼安排？",
+      "ids": [
+        "seiryuji",
+        "geibikei"
+      ]
+    },
+    "oirase": {
+      "heading": "冬天的東北，還可以怎麼安排？",
+      "ids": [
+        "geibikei",
+        "yamadera"
+      ]
+    },
+    "aomori-top10": {
+      "heading": "冬天的東北，還可以怎麼安排？",
+      "ids": [
+        "geibikei",
+        "yamadera",
+        "kaneja"
+      ]
+    }
+  }
+}

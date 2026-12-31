@@ -347,6 +347,27 @@ function relatedPosts(p, n = 3) {
   return candidates.sort((a, b) => rank(b) - rank(a) || tie(a) - tie(b)).slice(0, n);
 }
 
+/* ── 三種推薦位置（2026-12-31）：挑選規則在 next-reads.cjs，設定在 reading-paths.json ── */
+const READING_PATHS = JSON.parse(read('reading-paths.json'));
+const nextReads = require('./next-reads.cjs')({ POSTS, POST_DETAIL, SERIES, CITIES, REGION_ZH, paths: READING_PATHS });
+const storyIds = html => [...html.matchAll(/href="(?:https:\/\/nomowho\.com)?\/stories\/([^/"?#]+)\//g)].map(m => m[1]);
+const smallThumb = h => h.replace(/ sizes="[^"]*"/, ' sizes="96px"');
+const storyNext = p => `<aside class="story-next" aria-label="順著故事延伸"><a href="${url.post(p.id)}"><figure>${smallThumb(thumb(p))}</figure><div><small>順著故事延伸</small><b>${p.title}</b><span>${p.zh}，${p.area}</span></div></a></aside>`;
+const tripNext = ({ heading, guide, trip }) => !trip.length && !guide ? '' : `<nav class="trip-next" aria-labelledby="trip-h"><h3 id="trip-h">${heading}</h3><ul>${guide ? `<li><a href="${guide.href}"><figure>${img(guide.img, '', { sizes: '96px', small: true })}</figure><div><b>${guide.title}</b><span>${guide.sub}</span></div></a></li>` : ''}${trip.map(x => `<li><a href="${url.post(x.id)}"><figure>${smallThumb(thumb(x))}</figure><div><b>${(READING_PATHS.ask || {})[x.id] || x.title}</b><span>${x.zh}，${x.area}</span></div></a></li>`).join('')}</ul></nav>`;
+// 中段位置：依文字量找最接近一半的小標題，插在它前面，不打斷段落
+function storySlot(body) {
+  const lens = body.map(plainLen), total = lens.reduce((a, b) => a + b, 0) || 1;
+  let sum = 0, best = -1, gap = Infinity;
+  body.forEach((b, i) => { const at = sum / total; if (i && b.t === 'h' && at >= .3 && at <= .75 && Math.abs(at - .5) < gap) { best = i; gap = Math.abs(at - .5); } sum += lens[i]; });
+  return best;
+}
+// 正文中段（15%–92%）已有手寫站內連結，就不再自動插入
+function hasStoryLink(body) {
+  const lens = body.map(plainLen), total = lens.reduce((a, b) => a + b, 0) || 1;
+  let sum = 0;
+  return body.some((b, i) => { const at = (sum + lens[i] / 2) / total; sum += lens[i]; return b.t === 'p' && !/^→/.test(b.text) && at > .15 && at < .92 && storyIds(fixLinks(b.text)).length > 0; });
+}
+
 function layoutSides(body) {
   const out = body.map(b => ({ ...b }));
   for (let i = 0; i < out.length; i++) {
@@ -416,7 +437,6 @@ for (const p of POSTS) {
   const title = d.seoTitle || p.title, desc = cut(d.dek, 155);
   const cover = d.cover || null;
   const images = [cover, ...d.body.flatMap(b => b.src ? [b.src] : (b.imgs || []).flat())].filter(Boolean);
-  const relatedPool = relatedPosts(p, 12), related = relatedPool.slice(0, 3);   // 文字版「接著讀」用前 3 篇；文末卡片改推排名接著的另外 3 篇（11-28，避免兩處推薦同一組）
   const head = `
       <nav class="crumb" aria-label="位置"><a href="/">TOP</a><i>›</i><a href="${url.cat(p.cat)}">${catLabel(p.cat)}</a><i>›</i><a href="${REGION_ORDER.includes(p.region) ? url.dest(p.region) : '/destinations/'}">${REGION_ZH[p.region] || p.region}</a></nav>
       <div class="meta"><a href="${url.cat(p.cat)}">${catLabel(p.cat)}</a><span>· ${areaEn(p)}</span><time datetime="${iso(p.date)}">${p.date}</time></div>
@@ -430,16 +450,19 @@ for (const p of POSTS) {
       ? `<section class="split"><header class="ahead">${head}</header><figure>${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '(max-width:900px) 100vw, 44vw' }).replace('<img ', d.coverPos ? `<img style="object-position:${d.coverPos}" ` : '<img ')}${figcap(d.coverCap, d.coverCredit)}</figure></section>`
       : `<div class="cover">${img(cover, d.coverCap || p.zh, { lazy: false, sizes: '100vw', mobileKey: 'cover:' + cover }).replace('<img ', (d.coverPos || Number.isFinite(d.coverSaturation)) ? `<img style="${d.coverPos ? `object-position:${d.coverPos};` : ''}${Number.isFinite(d.coverSaturation) ? `filter:saturate(${d.coverSaturation});` : ''}" ` : '<img ')}</div>${(SHOW_CAPTIONS || d.coverCredit) && d.coverCap ? `<p class="covercap">${d.coverCap}</p>` : ''}<header class="ahead">${head}</header>`;
   const heads = d.body.filter(b => b.t === 'h');
-  const bodyHtml = withSignoff(layoutSides(d.body).map(block), related);
-  const linkedInText = new Set([...((bodyHtml.match(/<nav class="related-reading"[\s\S]*?<\/nav>/) || [''])[0]).matchAll(/href="(?:https:\/\/nomowho\.com)?\/stories\/([^/"?#]+)\//g)].map(m => m[1]));
-  const moreCards = relatedPool.filter(x => !linkedInText.has(x.id)).slice(0, 3);
+  const bodyList = layoutSides(d.body), blocks = bodyList.map(block);
+  const reads = nextReads(p, { linked: new Set(storyIds(fixLinks(blocks.join('')))), linkedPages: new Set([...blocks.join('').matchAll(/href="(\/guides\/[^"]+)"/g)].map(m => m[1])), storyLinked: hasStoryLink(bodyList) });
+  const slotAt = reads.story ? storySlot(bodyList) : -1;
+  if (slotAt > 0) blocks[slotAt] = storyNext(reads.story) + blocks[slotAt];
+  const bodyHtml = withSignoff(blocks);   // 文末「接著讀」只放手寫連結；自動推薦移到旅行資訊下方（2026-12-31）
+  const moreCards = reads.editor;
   const main = `<article>${top}
       <nav class="toc" id="contents" aria-label="目次"><details class="in"><summary><h2>CONTENTS 目次</h2><span class="toc-action" aria-hidden="true"></span></summary><ol>
         ${heads.map(b => `<li><a href="#${b.id}">${b.text}</a></li>`).join('')}
         ${d.info ? '<li><a href="#info">旅行資訊</a></li>' : ''}${d.faq ? '<li><a href="#qa">常見問題</a></li>' : ''}${d.sources ? '<li><a href="#sources">資料來源</a></li>' : ''}
       </ol></details></nav>
       <div class="body">${bodyHtml}</div>
-      ${d.info ? `<section class="info" id="info"><div class="in"><h2><span class="en">Travel Info</span><span>旅行資訊</span></h2><dl>${d.info.concat(mapRow(p.id)).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl><p class="note">開放時間與費用可能調整，出發前請以官方公告為準。</p></div></section>` : ''}
+      ${d.info ? `<section class="info" id="info"><div class="in"><h2><span class="en">Travel Info</span><span>旅行資訊</span></h2><dl>${d.info.concat(mapRow(p.id)).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl><p class="note">開放時間與費用可能調整，出發前請以官方公告為準。</p></div>${tripNext(reads)}</section>` : ''}
       ${d.faq ? `<section class="qa" id="qa"><h2><span class="en">Q&amp;A</span><span>常見問題</span></h2><dl>${d.faq.map(([q, a]) => `<dt>${q}</dt><dd>${a}</dd>`).join('')}</dl></section>` : ''}
       ${d.sources ? `<section class="refs" id="sources"><h2><span class="en">Sources</span><span>資料來源</span></h2><ol>${d.sources.map(([t, h, note]) => `<li><a href="${h}" target="_blank" rel="noopener">${t}</a>${note ? `<span>${note}</span>` : ''}</li>`).join('')}</ol></section>` : ''}
       ${authorBox(!!d.sources)}
@@ -556,17 +579,19 @@ newsAll.forEach(n => {
 }
 
 /* ── 列表頁（分類／系列／目的地） ── */
+const AOMORI_ENTRIES = [{ href: url.post('aomori-top10'), label: '青森冬天必去景點 TOP10' }, { href: guideUrl, label: '青森冬季 3 天與 5 天行程' }];   // 日本目的地頁與深見日本專題（2026-12-31）
+const guideEntries = (links, cls = '') => [].concat(links || []).map(l => `<p><a${cls ? ` class="${cls}"` : ''} href="${l.href}">${l.label} →</a></p>`).join('');
 function listPage({ file, u, label, h1, desc, posts, lead, leadImage, nav, crumb, groups, guide, guideLink, othersTitle, othersZh, others }) {
   const grid = list => `<div class="grid">${list.map(p => postCard(p, { land: true, cardImage: u.startsWith('/category/') && POST_DETAIL[p.id] && (POST_DETAIL[p.id].cardsByCategory || {})[nav] })).join('')}</div>`;
   const main = `
     <section class="top">${lead ? `<div class="bg" style="background-image:url(/img/${lead.id}.m.jpg)"></div>` : ''}<div class="box">
       <nav class="crumb" aria-label="位置"><a href="/">TOP</a>›<span>${crumb}</span>›<span>${h1}</span></nav>
       <div class="grid2">
-        <div><div class="label">${label}</div><h1>${h1}</h1><p>${desc}</p><div class="count">${posts.length} ${posts.length === 1 ? 'STORY' : 'STORIES'}</div>${guideLink && !guide ? `<p><a class="guide-entry" href="${guideLink.href}">${guideLink.label} →</a></p>` : ''}</div>
+        <div><div class="label">${label}</div><h1>${h1}</h1><p>${desc}</p><div class="count">${posts.length} ${posts.length === 1 ? 'STORY' : 'STORIES'}</div>${!guide ? guideEntries(guideLink, 'guide-entry') : ''}</div>
         ${lead ? `<a href="${url.post(lead.id)}" aria-label="${esc(lead.title)}"><figure>${img(leadImage || `img/${lead.id}.jpg`, lead.zh, { lazy: false, sizes: '(max-width:900px) 100vw, 600px' })}</figure></a>` : ''}
       </div>
     </div></section>
-${guide ? `<section class="series-guide" aria-label="旅行規劃"><h2>這趟旅行，怎麼安排？</h2>${guideLink ? `<p><a href="${guideLink.href}">${guideLink.label} →</a></p>` : ''}<div class="guide-columns">${guide.map(([title, text, ids]) => `<div><h3>${esc(title)}</h3><p>${esc(text)}</p><ul>${ids.map(id => { if (!byId[id]) throw new Error('Unknown guide article: ' + id); return `<li><a href="${url.post(id)}">${esc(byId[id].zh)}</a></li>`; }).join('')}</ul></div>`).join('')}</div><p class="guide-note">天數與參觀時間為規劃建議，不含跨區交通；各景點的開放與預約資訊列在文章中。</p></section>` : ''}
+${guide ? `<section class="series-guide" aria-label="旅行規劃"><h2>這趟旅行，怎麼安排？</h2>${guideEntries(guideLink)}<div class="guide-columns">${guide.map(([title, text, ids]) => `<div><h3>${esc(title)}</h3><p>${esc(text)}</p><ul>${ids.map(id => { if (!byId[id]) throw new Error('Unknown guide article: ' + id); return `<li><a href="${url.post(id)}">${esc(byId[id].zh)}</a></li>`; }).join('')}</ul></div>`).join('')}</div><p class="guide-note">天數與參觀時間為規劃建議，不含跨區交通；各景點的開放與預約資訊列在文章中。</p></section>` : ''}
     <section class="list box">${groups ? `<nav class="areas" id="areas" aria-label="依地區篩選"><a href="#areas" data-area="" class="on" aria-current="true">全部<small>${posts.length}</small></a>${groups.map(([g, list]) => `<a href="#${encodeURIComponent(g)}" data-area="${esc(g)}">${g}<small>${list.length}</small></a>`).join('')}</nav>` + groups.map(([g, list]) => `<div class="grpsec" data-area="${esc(g)}"><h2 class="grp" id="${esc(g)}">${g}<small>${list.length}</small></h2>${grid(list)}</div>`).join('') : grid(posts)}</section>
     <section class="others box">
       <div class="sh"><h2>${othersTitle}</h2><span>${othersZh}</span></div>
@@ -588,7 +613,7 @@ for (const [k, c] of Object.entries(CATS)) {
 }
 for (const s of SERIES) {
   const posts = s.ids.map(i => byId[i]).filter(Boolean);
-  listPage({ file: `series/${s.id}/index.html`, u: url.series(s.id), label: 'SERIES　系列專題', h1: s.t, desc: s.intro || s.d, guide: SERIES_GUIDES[s.id], guideLink: s.id === 'tohoku-winter' ? {href: guideUrl, label: '青森冬季 3 天與 5 天行程'} : null, posts, lead: byId[s.img] || leadOf(posts), leadImage: s.pageImage, nav: '', crumb: 'SERIES',
+  listPage({ file: `series/${s.id}/index.html`, u: url.series(s.id), label: 'SERIES　系列專題', h1: s.t, desc: s.intro || s.d, guide: SERIES_GUIDES[s.id], guideLink: s.id === 'tohoku-winter' ? {href: guideUrl, label: '青森冬季 3 天與 5 天行程'} : s.id === 'japan' ? AOMORI_ENTRIES : null, posts, lead: byId[s.img] || leadOf(posts), leadImage: s.pageImage, nav: '', crumb: 'SERIES',
     othersTitle: 'More Series', othersZh: '其他系列專題',
     others: [...SERIES_THEMES, ...SERIES_SHOWN].filter(x => x.id !== s.id).map(x => ({ u: url.series(x.id), t: x.t, n: x.ids.length, img: x.card || (fs.existsSync(path.join(ROOT, 'img', x.img + '.jpg')) ? `img/${x.img}.jpg` : null) })) });
 }
@@ -600,7 +625,7 @@ for (const [from, to] of Object.entries(SERIES_MOVED)) {   // 舊系列網址 �
 for (const r of regions) {
   const posts = postsNew.filter(p => p.region === r);
   const areas = [...new Set(posts.map(p => p.area))];
-  listPage({ file: `destinations/${r.toLowerCase()}/index.html`, u: url.dest(r), label: `DESTINATION　${r.toUpperCase()}`, h1: `${REGION_ZH[r]}旅行`, desc: `在${REGION_ZH[r]}走過的地方：${areas.join('、')}。`, posts, lead: leadOf(posts), nav: 'COUNTRIES', crumb: '<a href="/destinations/">DESTINATIONS</a>',
+  listPage({ file: `destinations/${r.toLowerCase()}/index.html`, u: url.dest(r), label: `DESTINATION　${r.toUpperCase()}`, h1: `${REGION_ZH[r]}旅行`, desc: `在${REGION_ZH[r]}走過的地方：${areas.join('、')}。`, posts, lead: leadOf(posts), guideLink: r === 'Japan' ? AOMORI_ENTRIES : null, nav: 'COUNTRIES', crumb: '<a href="/destinations/">DESTINATIONS</a>',
     groups: areas.length > 1 ? areas.map(a => [a, posts.filter(p => p.area === a)]) : null,
     othersTitle: 'Other Countries', othersZh: '其他國家',
     others: regions.filter(x => x !== r).map(x => { const l = POSTS.filter(p => p.region === x); return { u: url.dest(x), t: `${REGION_ZH[x]}`, n: l.length, img: cardImg(leadOf(l)) }; }) });

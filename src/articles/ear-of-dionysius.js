@@ -34,7 +34,7 @@ POST_DETAIL['ear-of-dionysius'] = {
     { t:'pair', imgs:['img/ear-of-dionysius/blue-face.jpg','img/ear-of-dionysius/bronze-head.jpg'], cap:"左：藍色的人臉雕塑。右：岩壁間的青銅頭像，當代作品放進古代的洞裡。" },
     { t:'p', text:'站在這裡，課本上的神話就矗立在眼前。下次去西西里，別只看蔚藍海岸，也走進地底聽一次回音吧。' },
     { t:'pair', imgs:['img/ear-of-dionysius/pool.jpg','img/ear-of-dionysius/angel.jpg'], cap:"左：洞裡水池中的人像，靠倒影延伸。右：戶外的有翼人像，直接和天空相接。" },
-    { t:'p', text:'→ 同城順遊：<a href="post.html#siracusa">錫拉庫薩與奧提伽島</a>；卡拉瓦喬的畫：<a href="post.html#caravaggio">羅馬免費看卡拉瓦喬</a>' }
+    { t:'p', text:'→ 同城順遊：<a href="post.html#siracusa">錫拉庫薩與奧提伽島</a>；卡拉瓦喬的畫：<a href="post.html#caravaggio">羅馬卡拉瓦喬名畫散步</a>' }
   ],
   info:[
     ['名稱','狄奧尼修斯之耳 Orecchio di Dionisio'],

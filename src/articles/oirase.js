@@ -42,11 +42,12 @@ POST_DETAIL['oirase'] = {
 
     { t:'h', id:'tour', text:'冬天怎麼走奧入瀨' },
     { t:'p', text:'冬天自己走奧入瀨並不容易：積雪結冰、可通行的路段有限，路線巴士也大多停駛。我參加的是星野奧入瀨溪流飯店的「冬日苔冰探險」導覽，全程由飯店的導遊帶隊，出發前會先替每個人換上防滑的雪地健行鞋，確認鞋底咬住地面才出發；路上還發放大鏡，讓大家蹲下來近距離看雪縫裡的苔蘚。飯店的戶外行程很多，都要事先預約。' },
+    { t:'p', text:'奧入瀨離青森市區不近，冬天搭飯店接駁要兩個半小時左右。上山之前，可以先在市區看<a href="post.html#aomori-museum">青森縣立美術館</a>和<a href="post.html#seiryuji">青龍寺昭和大佛</a>。' },
     { t:'pair', imgs:['img/oirase/content-06_card_L.jpg','img/oirase/content-06_card_R.jpg'], cap:"左：拿放大鏡看苔蘚，世界突然變小了。右：雪地裝備穿好，才出發。" },
     { t:'img', size:'side', src:'img/oirase/content-07_card.jpg', cap:"整條溪從頭到尾都有水聲，是這趟最記得的聲音。" },
     { t:'p', text:'夏天的奧入瀨屬於所有人，冬天的奧入瀨，只屬於願意走進寂靜的人。你願意為一個風景，忍受零下的安靜嗎？' },
     { t:'p', text:'如果走到溪流源頭的十和田湖畔，可以順便去看高村光太郎的「乙女之像」。這座 1953 年的雕像同時也是一座功勞碑，紀念的三位先人裡，第一位就是大町桂月。' },
-    { t:'p', text:'→ 住在溪邊：<a href="post.html#hoshino-oirase">奧入瀨溪流飯店冬季住宿心得</a>；順遊：<a href="post.html#towada">十和田神社與十和田湖</a>' },
+    { t:'p', text:'→ 住在溪邊：<a href="post.html#hoshino-oirase">奧入瀨溪流飯店冬季住宿心得</a>；順遊：<a href="post.html#towada">十和田神社與十和田湖</a>；其他地方：<a href="post.html#aomori-top10">青森冬天必去景點 TOP10</a>' },
   ],
   info:[
     ['範圍','青森縣十和田市，十和田湖子之口至燒山，約 14 公里'],
