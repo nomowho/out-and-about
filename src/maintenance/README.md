@@ -29,7 +29,7 @@
 
 參數 `article_path` 為來源文章，`link_url` 為目的文章／IG，`link_position` 為推薦順序。先用即時報表驗證，再用長期資料評估。追蹤會受瀏覽器拒絕追蹤、廣告阻擋及快速離頁影響，不能當成全部訪客的完整紀錄。GA4 不會提高 Google 搜尋排名。
 
-**推薦版位（2026-12-31 起）**：`recommendation_slot` 分 `story`（文章中段，含正文手寫站內連結）、`trip`（旅行資訊下方的接續行程）、`body_end`（文末手寫連結）、`editor`（More Stories）。改版前只有 `body_end` 與 `editor`，點擊／曝光事件比為 2.05%；新舊比較要用同樣兩個版位，不能直接比全站總比值。要在 GA4 報表看到分版位數字，需先註冊事件範圍自訂維度 `recommendation_slot`，註冊前的資料不會補上。
+**推薦版位（2026-12-31 起）**：`recommendation_slot` 分 `story`（文章中段，含正文手寫站內連結）、`trip`（旅行資訊下方的接續行程）、`body_end`（文末手寫連結）、`editor`（More Stories）。改版前只有 `body_end` 與 `editor`，點擊／曝光事件比為 2.05%；新舊比較要用同樣兩個版位，不能直接比全站總比值。GA4 自訂維度『推薦版位』對應 `recommendation_slot`，2026-12-31 註冊，之前的資料沒有分版位。
 
 挑選規則在 `next-reads.cjs`，指定清單、問句標題與攻略入口在 `reading-paths.json`；同一頁不重複推薦同一篇，由 `tests/related-reading.cjs` 檢查。新文章要先在 `geo-data.js` 加座標，才會出現在附近文章的接續行程。
 
