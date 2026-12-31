@@ -1,6 +1,6 @@
 // 富山市玻璃美術館｜由 IG 貼文（2026-12-29 21:00 上線，DhiIopuH3SN）改寫擴寫
 // 照片：Nomo 本人拍攝（2026-04-10），原檔在「Nomo Claude Code/output/photos/toyama-glass-museum/originals/」
-//   cover＝9070（裁 3:4）、cardh／exterior＝8933、直式縮圖＝9077（裁 3:4，img/toyama-glass-museum.jpg）、atrium＝9131、forest＝9136（裁）、reeds＝8896、chandeliers＝A2C75BD2（裁）、boat＝9130、snail＝9046（裁）、rabbit＝8912、library＝9017
+//   cover＝9070（裁 3:4）、cardh／exterior＝8933、直式縮圖＝9077（裁 3:4，img/toyama-glass-museum.jpg）、atrium＝9131、forest＝9136（裁）、reeds＝8896、chandeliers＝A2C75BD2（裁）、boat＝9034（12-31 Nomo 換，原 9130）、snail＝9046（裁）、rabbit＝8912、library＝9017
 // 查證（2026-12-29～30）：
 //   外牆意象、斜光筒、杉木板、設計團隊、26,792.82 ㎡、2015-05 竣工＝館方建築頁；約 1,000 片面板＝日刊現代；羽板約 10,000 公尺＝MATCHA
 //   大和百貨 2007-09 遷出＝國交省；2010-01 市長宣布在舊址蓋美術館、2002 延期後改在街區展示、1985 市民課程、1991 學校、1994 工房、2015-06 部分作品與富山玻璃造形研究所及工房共同製作、2015-08 開館＝市府「令和8年度玻璃美術館協議會資料」
