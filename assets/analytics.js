@@ -31,6 +31,10 @@
       postId = content;
       campaign = { campaign_source: 'facebook', campaign_medium: 'social', campaign_name: name, campaign_content: postId };
       if (isTest) campaign.debug_mode = true;
+    } else if (unambiguous && params.get('utm_source') === 'facebook' && params.get('utm_medium') === 'social' &&
+        name === 'nomogram_home' && content === 'comment') {
+      // go.nomowho.com/fb：粉專留言的首頁連結。不對應單篇貼文，只記活動來源，不送 fb_post_id／facebook_landing。
+      campaign = { campaign_source: 'facebook', campaign_medium: 'social', campaign_name: name, campaign_content: content };
     }
   } catch (_) {}
 

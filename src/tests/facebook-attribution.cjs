@@ -22,6 +22,10 @@ for(const bad of [query('person@example.com'),query('20261125_under_01')+'&utm_c
 const qa=capture(query('qa_20261124_under_01').replace('nomogram_articles','nomogram_tracking_test'));
 assert.equal(config(qa).campaign_name,'nomogram_tracking_test');assert.equal(config(qa).debug_mode,true);assert(!('debug_mode' in config(first)));
 assert(!config(capture(query('qa_20261124_under_01'))).campaign_content,'QA IDs must not enter real campaign');
+const homeQuery='?utm_source=facebook&utm_medium=social&utm_campaign=nomogram_home&utm_content=comment&fbclid=private-click-id',home=capture(homeQuery);
+assert.equal(config(home).campaign_name,'nomogram_home','Page home link must keep its campaign');assert.equal(config(home).campaign_source,'facebook');assert.equal(config(home).campaign_medium,'social');assert.equal(config(home).campaign_content,'comment');
+assert(!home.some(x=>x[1]==='facebook_landing'));assert(events(home).every(x=>!('fb_post_id' in x[2])),'Home link is not a post');assert(!JSON.stringify(home).includes('private-click-id'));
+for(const bad of [homeQuery.replace('=comment','=person@example.com'),homeQuery.replace('=facebook','=other'),homeQuery+'&utm_content=comment',query('comment'),homeQuery.replace('=comment','=20261125_under_01')])assert(!config(capture(bad)).campaign_name,'Reject anything but the fixed home link');
 for(const n of [{globalPrivacyControl:true},{doNotTrack:'1'}])assert.equal(capture(query('20261125_under_01'),n).length,0);
 const qaDefaults=qa.find(a=>a[0]==='set');
 assert(qaDefaults, 'QA attribution must be available before Google tag initialisation');

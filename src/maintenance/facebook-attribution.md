@@ -13,6 +13,8 @@
 
 測試代碼前綴 `qa_`，活動固定為 `nomogram_tracking_test`，只對測試活動啟用 `debug_mode` 供 DebugView 核對參數，不與正式 `nomogram_articles` 混用。
 
+首頁短網址 `go.nomowho.com/fb` 是例外：固定 `utm_campaign=nomogram_home`＋`utm_content=comment`，只記活動來源，不送 `fb_post_id` 與 `facebook_landing`（2026-12-31 起；之前的造訪沒有記到這個活動）。
+
 ## 產生連結與對照表
 
 在專案根目錄執行：
