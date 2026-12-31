@@ -500,28 +500,28 @@
     "date": "2026-12-30"
   },
   "/series/japan/": {
-    "hash": "2957bde5fa0bdd58b71245c4bf7b55f82657e719374eb7caf0410e47bac5e002",
+    "hash": "2c65b45d82c746a3eecb884ef5d997b84acdff938e69b1bf8eafe01932736390",
     "date": "2026-12-31"
   },
   "/series/italy-drive/": {
-    "hash": "f88afca3083c3dd484c927c87fcc2022f300b7c03e1aa13173c726d0abedb4e7",
-    "date": "2026-12-30"
+    "hash": "ea807144438a1f21d0f3903c2805a4a9488502af7703c608bd441c94ebdda1ec",
+    "date": "2026-12-31"
   },
   "/series/portugal/": {
-    "hash": "24280c3cd6c2a29b32081f351b38a913b4fd9cd1d5655f739cea48b5e3a37e6e",
-    "date": "2026-12-30"
+    "hash": "cf26767f317180e9214f85c94b0c9a98578c520f52e1f6678ee977dd8f7243ea",
+    "date": "2026-12-31"
   },
   "/series/norway/": {
-    "hash": "71547743346d98eac7338224f7e701546d92136312f8e585b8dcef485ff9bc9d",
-    "date": "2026-12-30"
+    "hash": "a10e7df3b16cbf3466e23aecbd7b5ea5f6a7091d26f0903a143a649f5a3f7526",
+    "date": "2026-12-31"
   },
   "/series/architecture-walk/": {
-    "hash": "c8a1eb918f8c881091e0366175eea1b0acf219607cb02c9f5d5af64a30ccfb87",
-    "date": "2026-12-30"
+    "hash": "857581374d32112d8a32a52db3c63abecb6ebdb378a018f638aa1e1252ed4011",
+    "date": "2026-12-31"
   },
   "/series/art-wander/": {
-    "hash": "8998e197a2119164c5ecaadab73fb1f19a3bef86e3cc2d84dedd0db16ae76ab3",
-    "date": "2026-12-30"
+    "hash": "77efb1a7570d671b07f3b8f514a40c43b39eaddf0eae62a68104881546c5e5e8",
+    "date": "2026-12-31"
   },
   "/series/tohoku-winter/": {
     "hash": "fb4a4da0ededc66ed5dabf6bfbf78a2720d4507e98cca32c4b8895d3a8dc423d",
@@ -596,8 +596,8 @@
     "date": "2026-12-30"
   },
   "/about/": {
-    "hash": "eb9b6758b9642459735e5071c1d67f31356d425f8ce2c35e7b51d386ba4b6bc2",
-    "date": "2026-12-28"
+    "hash": "a760eca043b69f563c0a4f2ee7a76978dff2235201a26654475998f074a9ea2d",
+    "date": "2026-12-31"
   },
   "/stories/": {
     "hash": "58b0285a51718bef2db3dda0ab15b77101952256a78e3cf46eb6e4306fba2817",
@@ -1392,8 +1392,8 @@
     "date": "2026-12-08"
   },
   "/series/austria/": {
-    "hash": "c591efdf4f027ec0ee681f19bfbcf1984a981130b7cc8439a30ddada20c3b8de",
-    "date": "2026-12-30"
+    "hash": "0410e2cb7a8f75eb7f405121eb150e56ddacdad19eea88b81b1caff4d8cface9",
+    "date": "2026-12-31"
   },
   "news:metz-shigeru-ban-retrospective-2026": {
     "hash": "6d27c178c4192d5e1b4561f932a2f49132ac0761f22cf3fc44f900b2ff51dd28",
@@ -1617,6 +1617,10 @@
   },
   "/news/wallpaper-four-destinations-2027/": {
     "hash": "604b4a98a7ab90c1f2a35a4876a9cdb5ba5f09c158ca803a2b1b94aae55d6bce",
+    "date": "2026-12-31"
+  },
+  "/photography/": {
+    "hash": "ecddcdbaada14f072406586d186960b29462aaa327dfa031cd58aeb50b56e8fc",
     "date": "2026-12-31"
   }
 }

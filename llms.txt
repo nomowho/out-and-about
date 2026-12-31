@@ -423,5 +423,6 @@
 ## Optional
 
 - [關於 Out and About](https://nomowho.com/about/)
+- [攝影與影像授權](https://nomowho.com/photography/)
 - [Sitemap](https://nomowho.com/sitemap.xml)
 - [RSS](https://nomowho.com/feed.xml)

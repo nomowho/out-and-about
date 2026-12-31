@@ -25,6 +25,8 @@ const postsNew = [...POSTS].sort((a, b) => b.date.localeCompare(a.date));
 // 系列專題：region／cat 型的系列自動收錄（新到舊）；沒有照片的系列（img 或 wide 為空）首頁先不放
 for (const s of SERIES) if (!s.ids) s.ids = postsNew.filter(p => (s.region && p.region === s.region) || (s.cat && hasCat(p, s.cat))).map(p => p.id);
 const SERIES_GUIDES = JSON.parse(read('series-guides.json'));
+const editorial = require('./editorial.cjs');
+editorial.select(SERIES, SERIES_GUIDES, byId);
 const NEWS_TRAVEL_NOTES = JSON.parse(read('news-travel-notes.json'));
 const AOMORI_GUIDE = JSON.parse(read('aomori-winter.json'));
 const guideUrl = '/guides/aomori-winter/';
@@ -79,7 +81,8 @@ const imageCaps = d => { const m = {}; const put = (src, c) => { if (src && !m[s
 const photoCredits = JSON.parse(read('photo-credits.json'));
 const photoSources = {
   nomo: { creator: { '@type': 'Person', '@id': abs('/#nomo'), name: 'Nomo' },
-    creditText: 'Nomo｜我出去一下', copyrightNotice: '© Nomo' },
+    creditText: 'Nomo｜我出去一下', copyrightNotice: '© Nomo',
+    license: abs(editorial.licensing + '#terms'), acquireLicensePage: abs(editorial.licensing + '#request') },
   aufzug: { creditText: 'Aufzug Cafe' },
   prinz: { creator: { '@type': 'Person', name: 'Christian Prinz' }, creditText: 'Christian Prinz – Little Prinz Productions' },
   ascenso: { creator: { '@type': 'Person', name: 'Luis Ascenso' }, creditText: 'Luis Ascenso（CC BY 2.0）' }
@@ -581,18 +584,18 @@ newsAll.forEach(n => {
 /* ── 列表頁（分類／系列／目的地） ── */
 const AOMORI_ENTRIES = [{ href: url.post('aomori-top10'), label: '青森冬天必去景點 TOP10' }, { href: guideUrl, label: '青森冬季 3 天與 5 天行程' }];   // 日本目的地頁與深見日本專題（2026-12-31）
 const guideEntries = (links, cls = '') => [].concat(links || []).map(l => `<p><a${cls ? ` class="${cls}"` : ''} href="${l.href}">${l.label} →</a></p>`).join('');
-function listPage({ file, u, label, h1, desc, posts, lead, leadImage, nav, crumb, groups, guide, guideLink, othersTitle, othersZh, others }) {
+function listPage({ file, u, label, h1, desc, posts, lead, leadImage, nav, crumb, groups, selection, guide, guideLink, othersTitle, othersZh, others }) {
   const grid = list => `<div class="grid">${list.map(p => postCard(p, { land: true, cardImage: u.startsWith('/category/') && POST_DETAIL[p.id] && (POST_DETAIL[p.id].cardsByCategory || {})[nav] })).join('')}</div>`;
   const main = `
     <section class="top">${lead ? `<div class="bg" style="background-image:url(/img/${lead.id}.m.jpg)"></div>` : ''}<div class="box">
       <nav class="crumb" aria-label="位置"><a href="/">TOP</a>›<span>${crumb}</span>›<span>${h1}</span></nav>
       <div class="grid2">
-        <div><div class="label">${label}</div><h1>${h1}</h1><p>${desc}</p><div class="count">${posts.length} ${posts.length === 1 ? 'STORY' : 'STORIES'}</div>${!guide ? guideEntries(guideLink, 'guide-entry') : ''}</div>
+        <div><div class="label">${label}</div><h1>${h1}</h1><p>${desc}</p><div class="count">${posts.length} ${posts.length === 1 ? 'STORY' : 'STORIES'}</div>${selection ? `<p><a class="guide-entry" href="#all-stories">看全部 ${posts.length} 篇 ↓</a></p>` : !guide ? guideEntries(guideLink, 'guide-entry') : ''}</div>
         ${lead ? `<a href="${url.post(lead.id)}" aria-label="${esc(lead.title)}"><figure>${img(leadImage || `img/${lead.id}.jpg`, lead.zh, { lazy: false, sizes: '(max-width:900px) 100vw, 600px' })}</figure></a>` : ''}
       </div>
     </div></section>
-${guide ? `<section class="series-guide" aria-label="旅行規劃"><h2>這趟旅行，怎麼安排？</h2>${guideEntries(guideLink)}<div class="guide-columns">${guide.map(([title, text, ids]) => `<div><h3>${esc(title)}</h3><p>${esc(text)}</p><ul>${ids.map(id => { if (!byId[id]) throw new Error('Unknown guide article: ' + id); return `<li><a href="${url.post(id)}">${esc(byId[id].zh)}</a></li>`; }).join('')}</ul></div>`).join('')}</div><p class="guide-note">天數與參觀時間為規劃建議，不含跨區交通；各景點的開放與預約資訊列在文章中。</p></section>` : ''}
-    <section class="list box">${groups ? `<nav class="areas" id="areas" aria-label="依地區篩選"><a href="#areas" data-area="" class="on" aria-current="true">全部<small>${posts.length}</small></a>${groups.map(([g, list]) => `<a href="#${encodeURIComponent(g)}" data-area="${esc(g)}">${g}<small>${list.length}</small></a>`).join('')}</nav>` + groups.map(([g, list]) => `<div class="grpsec" data-area="${esc(g)}"><h2 class="grp" id="${esc(g)}">${g}<small>${list.length}</small></h2>${grid(list)}</div>`).join('') : grid(posts)}</section>
+${selection ? `<section class="series-guide" aria-label="旅行規劃"><h2>主題精選 · ${selection.count} 篇</h2><div class="guide-columns">${selection.sections.map(([heading,list],i)=>`<div><h3>${esc(heading)}</h3><p>${esc(selection.notes[i])}</p><ul>${list.map(p=>`<li><a href="${url.post(p.id)}">${esc(p.zh)}</a></li>`).join('')}</ul></div>`).join('')}</div>${guideEntries([].concat(guideLink||[]).filter(l=>!posts.some(p=>url.post(p.id)===l.href)))}<p class="guide-note"><a href="${selection.href}">依${selection.href.includes("destinations")?"地區":"分類"}瀏覽${selection.name}文章 →</a></p></section>` : guide ? `<section class="series-guide" aria-label="旅行規劃"><h2>這趟旅行，怎麼安排？</h2>${guideEntries(guideLink)}<div class="guide-columns">${guide.map(([title, text, ids]) => `<div><h3>${esc(title)}</h3><p>${esc(text)}</p><ul>${ids.map(id => { if (!byId[id]) throw new Error('Unknown guide article: ' + id); return `<li><a href="${url.post(id)}">${esc(byId[id].zh)}</a></li>`; }).join('')}</ul></div>`).join('')}</div><p class="guide-note">天數與參觀時間為規劃建議，不含跨區交通；各景點的開放與預約資訊列在文章中。</p></section>` : ''}
+    <section class="list box">${selection ? `<h2 class="grp" id="all-stories" tabindex="-1">全部文章<small>${posts.length} 篇 · 由新到舊</small></h2>` : ''}${groups ? `<nav class="areas" id="areas" aria-label="依地區篩選"><a href="#areas" data-area="" class="on" aria-current="true">全部<small>${posts.length}</small></a>${groups.map(([g, list]) => `<a href="#${encodeURIComponent(g)}" data-area="${esc(g)}">${g}<small>${list.length}</small></a>`).join('')}</nav>` + groups.map(([g, list]) => `<div class="grpsec" data-area="${esc(g)}"><h2 class="grp" id="${esc(g)}">${g}<small>${list.length}</small></h2>${grid(list)}</div>`).join('') : grid(posts)}</section>
     <section class="others box">
       <div class="sh"><h2>${othersTitle}</h2><span>${othersZh}</span></div>
       <div class="rail">${others.map(o => `<a class="s" href="${o.u}"><figure>${o.img ? img(o.img, o.t, { sizes: '(max-width:900px) 50vw, 270px' }) : ''}</figure><div><h3>${o.t}</h3><span>${o.n} ${o.n === 1 ? 'STORY' : 'STORIES'} ›</span></div></a>`).join('')}</div>
@@ -600,7 +603,7 @@ ${guide ? `<section class="series-guide" aria-label="旅行規劃"><h2>這趟旅
   const ld = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': abs(u), name: h1, description: desc, inLanguage: 'zh-Hant-TW', isPartOf: { '@id': abs('/#website') },
     mainEntity: listLd(h1, posts.map(p => ({ u: url.post(p.id), n: (POST_DETAIL[p.id] || {}).seoTitle || p.title }))) },
     crumbLd([['Out and About', '/'], [h1, u]])];
-  page({ file, title: `${h1}｜${posts.length} 篇旅行文章｜Out and About`, desc: `${desc}共 ${posts.length} 篇，包括${posts.slice(0, 8).map(p => p.zh).join('、')}等，每篇附旅行資訊與常見問題。`.slice(0, 155), canonical: u, image: leadImage ? abs('/' + leadImage) : ogImg(lead), style: 'category', nav, main, ld });
+  page({ file, title: selection ? `${h1}｜${selection.subtitle}｜Out and About` : `${h1}｜${posts.length} 篇旅行文章｜Out and About`, desc: selection ? `${selection.subtitle}。依三個主題精選 ${selection.count} 篇，另收錄${selection.name}全部 ${posts.length} 篇旅行文章。` : `${desc}共 ${posts.length} 篇，包括${posts.slice(0, 8).map(p => p.zh).join('、')}等，每篇附旅行資訊與常見問題。`.slice(0, 155), canonical: u, image: leadImage ? abs('/' + leadImage) : ogImg(lead), style: 'category', nav, main, ld });
   sitemap.push({ loc: u, lastmod: posts.length ? iso([...posts].sort((a, b) => b.date.localeCompare(a.date))[0].date) : BUILD_DATE, images: [] });
 }
 const leadOf = list => [...list].filter(p => p.photo !== false).sort((a, b) => b.likes - a.likes)[0];
@@ -613,7 +616,7 @@ for (const [k, c] of Object.entries(CATS)) {
 }
 for (const s of SERIES) {
   const posts = s.ids.map(i => byId[i]).filter(Boolean);
-  listPage({ file: `series/${s.id}/index.html`, u: url.series(s.id), label: 'SERIES　系列專題', h1: s.t, desc: s.intro || s.d, guide: SERIES_GUIDES[s.id], guideLink: s.id === 'tohoku-winter' ? {href: guideUrl, label: '青森冬季 3 天與 5 天行程'} : s.id === 'japan' ? AOMORI_ENTRIES : null, posts, lead: byId[s.img] || leadOf(posts), leadImage: s.pageImage, nav: '', crumb: 'SERIES',
+  listPage({ file: `series/${s.id}/index.html`, u: url.series(s.id), selection: s.selection, label: s.selection ? 'SERIES　主題選讀' : 'SERIES　系列專題', h1: s.t, desc: s.intro || s.d, guide: SERIES_GUIDES[s.id], guideLink: s.id === 'tohoku-winter' ? {href: guideUrl, label: '青森冬季 3 天與 5 天行程'} : s.id === 'japan' ? AOMORI_ENTRIES : null, posts, lead: byId[s.img] || leadOf(posts), leadImage: s.pageImage, nav: '', crumb: 'SERIES',
     othersTitle: 'More Series', othersZh: '其他系列專題',
     others: [...SERIES_THEMES, ...SERIES_SHOWN].filter(x => x.id !== s.id).map(x => ({ u: url.series(x.id), t: x.t, n: x.ids.length, img: x.card || (fs.existsSync(path.join(ROOT, 'img', x.img + '.jpg')) ? `img/${x.img}.jpg` : null) })) });
 }
@@ -850,6 +853,15 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
   sitemap.unshift({ loc: '/', lastmod: BUILD_DATE, images: [] });
 }
 
+{
+  const {licensing:u, title, description:desc, main} = editorial;
+  page({file:'photography/index.html', canonical:u, title:title+'｜Nomo｜Out and About', desc, main,
+    image:abs('/assets/nomo-logo.jpg'), style:'post', ld:[
+      {'@context':'https://schema.org','@type':'WebPage','@id':abs(u),url:abs(u),name:title,description:desc,inLanguage:'zh-Hant-TW',author:PERSON},
+      crumbLd([['Out and About','/'],['關於作者','/about/'],[title,u]])]});
+  sitemap.push({loc:u,lastmod:BUILD_DATE,images:[]});
+}
+
 /* ── 關於／404 ── */
 {
   const main = `<article class="about">
@@ -878,6 +890,8 @@ for (const [oldCat, newCat] of [['faith', 'history']]) {
       <p>NEWS 世界旅遊新訊是編譯自國際媒體的報導，每一篇都標明原始媒體並附上原文連結，著作權屬於原刊登媒體。首頁呈現最新 10 篇，較早的報導仍可在<a href="/news/archive/">新聞存檔</a>閱讀。</p>
       <h2 id="analytics">網站使用分析</h2>
       <p>本站使用 Google Analytics 了解頁面瀏覽、文章捲動進度、推薦文章曝光與點擊，以及前往 Instagram 的點擊。分析不傳送站內搜尋框文字，網址會移除查詢參數；不啟用廣告個人化。若瀏覽器啟用「不要追蹤」或 Global Privacy Control，本站不載入 Google Analytics。Google 如何處理資料，可參閱<a href="https://policies.google.com/privacy" rel="noopener" target="_blank">隱私權政策</a>。</p>
+      <h2 id="photography">攝影與影像授權</h2>
+      <p>想使用旅途中拍攝的照片，請參考<a href="/photography/">照片使用、署名與授權洽詢方式</a>。</p>
       <h2 id="contact">更正與聯絡</h2>
       <p>如果您發現哪裡寫錯了，或開放資訊已經改變，歡迎到 Instagram <a href="https://www.instagram.com/nomowho/" rel="me noopener">@nomowho</a> 私訊告訴我，確認後會更正。</p>
       <p class="pull">旅行終究會結束，但好奇心可以一直在路上。</p>
@@ -1038,6 +1052,7 @@ ${newsAll.map(n => `- [${n.title}](${abs(url.news(n.id))}): ${cut(n.dek || '', 1
 ## Optional
 
 - [關於 Out and About](${abs('/about/')})
+- [攝影與影像授權](${abs(editorial.licensing)})
 - [Sitemap](${abs('/sitemap.xml')})
 - [RSS](${abs('/feed.xml')})
 `);
