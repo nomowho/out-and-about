@@ -1,6 +1,7 @@
 // IG 最新 20 篇貼文（2026-11-16 從 IG 抓取，likes＝當日按讚數；原始文案存在 100_Todo/drafts/data/ig-latest20-2026-11-16.json）
 // 首頁首屏：按讚數前 7 名；PICK UP：全部 20 篇（新到舊）
 const POSTS = [
+  { id:'toyama-iwase',      likes:0,    cat:'FOOD', extraCats:['HISTORY','GUIDE'], date:'2026.12.31', region:'Japan', area:'富山', zh:'富山岩瀨・桝田酒造店', title:'差點被拆的老倉庫，現在睡著 1,500 種酒' },
   { id:'takaoka-doraemon', likes:0,    cat:'HISTORY', extraCats:['ART','GUIDE'], date:'2026.12.30', region:'Japan', area:'高岡', zh:'高岡哆啦A夢', title:'哆啦A夢的起點不在東京？高岡的電車，車門就是任意門' },
   { id:'toyama-glass-museum', ig:'DhiIopuH3SN', likes:46,  cat:'ART', extraCats:['ARCHITECTURE','HISTORY','GUIDE'], date:'2026.12.30', region:'Japan', area:'富山', zh:'富山市玻璃美術館', title:'隈研吾蓋了一座冰山，裡面卻是溫暖的森林' },
   { id:'beitou-museum',      likes:0,    cat:'HISTORY', extraCats:['ART','ARCHITECTURE','GUIDE'], date:'2026.12.28', region:'Taiwan', area:'台北', zh:'北投文物館', title:'百鬼住進北投百年溫泉旅館，河童佔了最大的湯屋' },

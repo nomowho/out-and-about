@@ -1888,6 +1888,18 @@
       "height": 406
     }
   ],
+  "img/budapest-parliament.jpg": [
+    {
+      "file": "3b13001a62c5dd54.webp",
+      "width": 480,
+      "height": 853
+    },
+    {
+      "file": "ece8f149df14d205.webp",
+      "width": 720,
+      "height": 1279
+    }
+  ],
   "img/budapest-parliament/arches.jpg": [
     {
       "file": "86bc257fa17299b5.webp",
@@ -2439,6 +2451,13 @@
       "file": "b4e380e3c0daed08.webp",
       "width": 720,
       "height": 405
+    }
+  ],
+  "img/dolomiti-winter.jpg": [
+    {
+      "file": "151aaa98fa48651f.webp",
+      "width": 720,
+      "height": 978
     }
   ],
   "img/dolomiti-winter/c02.jpg": [
@@ -8027,60 +8046,6 @@
       "height": 461
     }
   ],
-  "img/st-basil.jpg": [
-    {
-      "file": "85755d2b9709fbbd.webp",
-      "width": 480,
-      "height": 848
-    },
-    {
-      "file": "ef6a3adf3d6950bd.webp",
-      "width": 720,
-      "height": 1272
-    }
-  ],
-  "img/st-basil/blue.jpg": [
-    {
-      "file": "c56c1f462c0db885.webp",
-      "width": 720,
-      "height": 404
-    }
-  ],
-  "img/st-basil/cover.jpg": [
-    {
-      "file": "6dc1a406689c9875.webp",
-      "width": 720,
-      "height": 368
-    }
-  ],
-  "img/st-basil/domes.jpg": [
-    {
-      "file": "5f5614848a424b23.webp",
-      "width": 682,
-      "height": 1022
-    }
-  ],
-  "img/st-basil/door.jpg": [
-    {
-      "file": "f6198648913d958d.webp",
-      "width": 720,
-      "height": 540
-    }
-  ],
-  "img/st-basil/statue.jpg": [
-    {
-      "file": "0f591832e6595bfd.webp",
-      "width": 720,
-      "height": 1270
-    }
-  ],
-  "img/st-basil/street.jpg": [
-    {
-      "file": "7a3f98978ef6eac6.webp",
-      "width": 720,
-      "height": 1080
-    }
-  ],
   "img/stavanger.jpg": [
     {
       "file": "713f4533cec3cd20.webp",
@@ -9648,6 +9613,137 @@
       "height": 960
     }
   ],
+  "img/toyama-iwase.jpg": [
+    {
+      "file": "e46daa7c3c22a138.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "da5faaf0a44d68e7.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-iwase/cardh.jpg": [
+    {
+      "file": "a9efa0ad97139be6.webp",
+      "width": 720,
+      "height": 480
+    }
+  ],
+  "img/toyama-iwase/cellar.jpg": [
+    {
+      "file": "a1bb827c43444f74.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "3ecf175cf1c080d5.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-iwase/cover.jpg": [
+    {
+      "file": "3f12e419d9a3defd.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "72fa6de893425fea.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-iwase/empty.jpg": [
+    {
+      "file": "c50545dfe856b1d5.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "9d509b8b8bc62d42.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-iwase/fridge.jpg": [
+    {
+      "file": "3f572d0de5045f36.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-iwase/lane.jpg": [
+    {
+      "file": "47132493eb33ce53.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "b970f3e366bf338e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-iwase/link8888.jpg": [
+    {
+      "file": "38bd18f42916afee.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "540bc2578dd4be6e.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-iwase/mansion.jpg": [
+    {
+      "file": "d790e63c8b786258.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-iwase/mountain.jpg": [
+    {
+      "file": "db1c6f90773a90c3.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-iwase/squid.jpg": [
+    {
+      "file": "4612e68a497e4ca3.webp",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "img/toyama-iwase/table.jpg": [
+    {
+      "file": "408029aece342513.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "1937cb93b4db6111.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
+  "img/toyama-iwase/umbrella.jpg": [
+    {
+      "file": "a0da98c666f119da.webp",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "file": "e5ed695dcd639569.webp",
+      "width": 720,
+      "height": 960
+    }
+  ],
   "img/toyama-museum.jpg": [
     {
       "file": "28c2cbf4a423021a.webp",
@@ -10967,23 +11063,6 @@
       "height": 1200
     }
   ],
-  "cover:img/belvedere-klimt/crowd.jpg": [
-    {
-      "file": "1ee4f589e0b15716.webp",
-      "width": 800,
-      "height": 600
-    },
-    {
-      "file": "4c7283f4fbf88bff.webp",
-      "width": 1200,
-      "height": 900
-    },
-    {
-      "file": "e6f469e1760c293c.webp",
-      "width": 1600,
-      "height": 1200
-    }
-  ],
   "cover:img/belvedere/cover.jpg": [
     {
       "file": "0c5235684b353b75.webp",
@@ -10997,6 +11076,23 @@
     },
     {
       "file": "526097a6be6c2669.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "cover:img/belvedere-klimt/crowd.jpg": [
+    {
+      "file": "1ee4f589e0b15716.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "4c7283f4fbf88bff.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "e6f469e1760c293c.webp",
       "width": 1600,
       "height": 1200
     }
@@ -11362,23 +11458,6 @@
       "height": 1200
     }
   ],
-  "cover:img/oirase/content-01_card.jpg": [
-    {
-      "file": "e7c399da6258c9b1.webp",
-      "width": 800,
-      "height": 600
-    },
-    {
-      "file": "ab9f8e7608f7877d.webp",
-      "width": 1200,
-      "height": 900
-    },
-    {
-      "file": "b8a0d5fc855af9e2.webp",
-      "width": 1600,
-      "height": 1200
-    }
-  ],
   "cover:img/oslo-people/cover.jpg": [
     {
       "file": "9556ec75f0e0d7ac.webp",
@@ -11557,23 +11636,6 @@
     },
     {
       "file": "4b67e0d3a46fa1a5.webp",
-      "width": 1600,
-      "height": 1200
-    }
-  ],
-  "cover:img/st-basil/cover.jpg": [
-    {
-      "file": "8252ff9045035d36.webp",
-      "width": 800,
-      "height": 600
-    },
-    {
-      "file": "195d78badd2db5c8.webp",
-      "width": 1200,
-      "height": 900
-    },
-    {
-      "file": "a69d8bc5c1d7903a.webp",
       "width": 1600,
       "height": 1200
     }
@@ -11796,6 +11858,23 @@
       "height": 1200
     }
   ],
+  "cover:img/oirase/content-01_card.jpg": [
+    {
+      "file": "e7c399da6258c9b1.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "ab9f8e7608f7877d.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "b8a0d5fc855af9e2.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
   "cover:img/yehliu/cover.jpg": [
     {
       "file": "ae112f50c5ecd9a3.webp",
@@ -11809,6 +11888,77 @@
     },
     {
       "file": "51f3dc3910e944cb.webp",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "img/st-basil.jpg": [
+    {
+      "file": "85755d2b9709fbbd.webp",
+      "width": 480,
+      "height": 848
+    },
+    {
+      "file": "ef6a3adf3d6950bd.webp",
+      "width": 720,
+      "height": 1272
+    }
+  ],
+  "img/st-basil/blue.jpg": [
+    {
+      "file": "c56c1f462c0db885.webp",
+      "width": 720,
+      "height": 404
+    }
+  ],
+  "img/st-basil/cover.jpg": [
+    {
+      "file": "6dc1a406689c9875.webp",
+      "width": 720,
+      "height": 368
+    }
+  ],
+  "img/st-basil/domes.jpg": [
+    {
+      "file": "5f5614848a424b23.webp",
+      "width": 682,
+      "height": 1022
+    }
+  ],
+  "img/st-basil/door.jpg": [
+    {
+      "file": "f6198648913d958d.webp",
+      "width": 720,
+      "height": 540
+    }
+  ],
+  "img/st-basil/statue.jpg": [
+    {
+      "file": "0f591832e6595bfd.webp",
+      "width": 720,
+      "height": 1270
+    }
+  ],
+  "img/st-basil/street.jpg": [
+    {
+      "file": "7a3f98978ef6eac6.webp",
+      "width": 720,
+      "height": 1080
+    }
+  ],
+  "cover:img/st-basil/cover.jpg": [
+    {
+      "file": "8252ff9045035d36.webp",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "195d78badd2db5c8.webp",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "file": "a69d8bc5c1d7903a.webp",
       "width": 1600,
       "height": 1200
     }

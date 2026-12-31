@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "e196013c4f71e303d141ca931bcab73a385fdc8e9b04f7991cdbb5ce00c13947",
+    "hash": "4addac3368f93b55d0abc1ec0996c89aa7e36f3179390fcc369f4264c4d9da17",
     "date": "2026-12-31"
   },
   "/stories/dolomiti-winter/": {
@@ -64,7 +64,7 @@
     "date": "2026-12-31"
   },
   "/stories/nagoya-morning/": {
-    "hash": "1ddd574cace4d29a86a87511c587d486be8e365d63aea4cc8df9efd2f4805b20",
+    "hash": "a1410c59fbc3169f9884755dc63fb28288bf1fd0436435527825a7f6dfe9fac4",
     "date": "2026-12-31"
   },
   "/stories/tokyo-kaminarimon/": {
@@ -440,12 +440,12 @@
     "date": "2026-12-06"
   },
   "/news/kanagawa-silent-river-tree-sauna-2026/": {
-    "hash": "630c2741501d1af7334c7c3130f6a3f62ab2a069fe116aa81fe7cfa26662aec8",
-    "date": "2026-12-14"
+    "hash": "b7b43b845206206483a23092f3c339e0aa40fd05b318c7aa6bbe5f2ca3b1784d",
+    "date": "2026-12-31"
   },
   "/news/niigata-2027/": {
-    "hash": "49e43d0a76509ab42a759a39794409c224eadeaced9ef4ef470be35c522c949b",
-    "date": "2026-12-26"
+    "hash": "18215edde7a05b857778a9520dce38d80a5313b4f96eaf38026b306babb5f0b9",
+    "date": "2026-12-31"
   },
   "/news/shanghai-grand-opera-house-staircase-fee-2026/": {
     "hash": "bebb2f9f5aec0d3d7aa4168e3ca80dd655627e1f6ca32271aa18efa348d0e9f7",
@@ -476,132 +476,132 @@
     "date": "2026-12-31"
   },
   "/category/architecture/": {
-    "hash": "7f480e278d0d42d439f96d847970402c9141dc2408a8c883a474b4ccdad4a640",
-    "date": "2026-12-30"
+    "hash": "b2c46f293b93fa51fe82f008e4f9ec2c32483427309a344d6322b99ae7ccba1e",
+    "date": "2026-12-31"
   },
   "/category/art/": {
-    "hash": "ce87f949b318cb4f8a536cfc8d47b4940af3c10f6bce2f96ccde3379eccc4e0a",
-    "date": "2026-12-30"
+    "hash": "b19a0459285c9eb6eb6f12f584b6600201e753ddb8fcc338423d0a441f464600",
+    "date": "2026-12-31"
   },
   "/category/history/": {
-    "hash": "bcc5b2b130b056926c9ffaae6ea7cd4587031bab5b838f7e7c86b23c21c5bf5e",
-    "date": "2026-12-30"
+    "hash": "2bc900a3d105f644bbdd80c9571d150212322127652ff03ea11de65acc5caf72",
+    "date": "2026-12-31"
   },
   "/category/nature/": {
-    "hash": "d287baf943ba977e502857ddef6ed8d3fbb5a4d77779ce949d602584a456e182",
-    "date": "2026-12-30"
+    "hash": "78a45c12260eeade8efd525ab57a80ef09e9fbe856c782fe6299e808bc59507e",
+    "date": "2026-12-31"
   },
   "/category/food/": {
-    "hash": "caf665c419ed510d0badad712e88093b9a5855af8443645d69b6cc22f361b2b6",
-    "date": "2026-12-30"
+    "hash": "148c00d694c7fcd0eba2c4abf643a644961173498e53b95591928150f8d075bb",
+    "date": "2026-12-31"
   },
   "/category/guide/": {
-    "hash": "bd50fe4c946049ba674bd02e12304fda9720715197d729369eb42417581ed09a",
-    "date": "2026-12-30"
+    "hash": "d4a4296863f2d4ae62863abc8ccf68804d115580bfcff22aadb4e7c7b8f13062",
+    "date": "2026-12-31"
   },
   "/series/japan/": {
-    "hash": "2c65b45d82c746a3eecb884ef5d997b84acdff938e69b1bf8eafe01932736390",
+    "hash": "47f43a179ba63631f879bad721bf2073704dc634bdef64a81d89ccb52392c095",
     "date": "2026-12-31"
   },
   "/series/italy-drive/": {
-    "hash": "ea807144438a1f21d0f3903c2805a4a9488502af7703c608bd441c94ebdda1ec",
+    "hash": "8f824ad5f0ac51c075a4ed8819e6eaf0b2c3a0258bf2f82c847df6975ccc5bb9",
     "date": "2026-12-31"
   },
   "/series/portugal/": {
-    "hash": "cf26767f317180e9214f85c94b0c9a98578c520f52e1f6678ee977dd8f7243ea",
+    "hash": "95fe9e15baaf4c07fed748ea6b9dcded12c3cfa07c5c6dbcd66d72fc50a385dc",
     "date": "2026-12-31"
   },
   "/series/norway/": {
-    "hash": "a10e7df3b16cbf3466e23aecbd7b5ea5f6a7091d26f0903a143a649f5a3f7526",
+    "hash": "897eb53cee032220e70bf5a2ce98e35f26a9be9a254f5241c3b4c199872d8fc5",
     "date": "2026-12-31"
   },
   "/series/architecture-walk/": {
-    "hash": "857581374d32112d8a32a52db3c63abecb6ebdb378a018f638aa1e1252ed4011",
+    "hash": "f52031ef35e23a1ac07e2b70701e162b30546c465694c06ce72be2b3e554a569",
     "date": "2026-12-31"
   },
   "/series/art-wander/": {
-    "hash": "77efb1a7570d671b07f3b8f514a40c43b39eaddf0eae62a68104881546c5e5e8",
+    "hash": "ac093a765647cc7be0f10d821d767af716c4d4f5a63bc3190a3582390bd94f86",
     "date": "2026-12-31"
   },
   "/series/tohoku-winter/": {
-    "hash": "fb4a4da0ededc66ed5dabf6bfbf78a2720d4507e98cca32c4b8895d3a8dc423d",
-    "date": "2026-12-30"
+    "hash": "f3aeeafccdacf3a03a5aadf2f2e33da418894bd96c853ec3766af1aa1b2e7ef4",
+    "date": "2026-12-31"
   },
   "/series/nagoya/": {
-    "hash": "eb854305773a8edd37938db1111cdfa44a5bac5548208ec2005f3acf8559915b",
-    "date": "2026-12-30"
+    "hash": "bf50f25e083c3933dc254d3340420ad2d29bfdd08d36b8e2611685ba87990969",
+    "date": "2026-12-31"
   },
   "/destinations/japan/": {
-    "hash": "d801d8a0a7bf420970f5d0b11a76cd27b52fe1d93110161c6b076ecc84bc5eac",
+    "hash": "d9a106b41ddd727803a0a10d46a4c9c7c6dae65ef59ae92ea6f53ea7019c2c99",
     "date": "2026-12-31"
   },
   "/destinations/taiwan/": {
-    "hash": "48b1734ae8b1bea3845700849c29898d89c73ce3767fc8468dbd1e65dee5992b",
-    "date": "2026-12-30"
+    "hash": "8fec094b78226e1db11792285e59f29882f110abbf809e91bcd4939f94ef34ec",
+    "date": "2026-12-31"
   },
   "/destinations/italy/": {
-    "hash": "6007a86e70986666f888eacb6d51d973f2d52b82d3402519da161af27a0d5ca9",
-    "date": "2026-12-30"
+    "hash": "d82cc832993f266e3238b6f7b6bec455af8903c2ce11615cd2acc1266943adbb",
+    "date": "2026-12-31"
   },
   "/destinations/spain/": {
-    "hash": "2087227766ee7bf12e249c2d28655e2ec7fd43c53879a001850415cd6e06e821",
-    "date": "2026-12-30"
+    "hash": "3c41aa66d590b6b9e893c2d48f3c03f4578c2468f0d2e0a8e1a183b7e8c9d881",
+    "date": "2026-12-31"
   },
   "/destinations/france/": {
-    "hash": "02d93e633147881b381979b54ddf44f762d949a71d0831d80bce3d3865cc18e3",
-    "date": "2026-12-30"
+    "hash": "9a257733cb20be0888ce55905095cb51dbd5e2ceaadb162cb81703937b5c36ba",
+    "date": "2026-12-31"
   },
   "/destinations/portugal/": {
-    "hash": "4b5baa88d0bee47af7e0d128300625463bceec4cbbce2d52d49c799c1ccb5a4d",
-    "date": "2026-12-30"
+    "hash": "9bca707dc01ef2bfacbae85089e4bba9e0b41b9e7add059ac29e1c1a16e81f66",
+    "date": "2026-12-31"
   },
   "/destinations/austria/": {
-    "hash": "e95d1242694198f849758b043b7b8c031f4d0ab19a23c155753f51d09dc97a57",
-    "date": "2026-12-30"
+    "hash": "9a4f967b9896396d99ad685cd92c7485fdcb279125573d6532c84dd141c890ff",
+    "date": "2026-12-31"
   },
   "/destinations/germany/": {
-    "hash": "5a64a7952cfc0a02d14f4c8d79a01fb8467435958eeeb28870e0eaa002ea16eb",
-    "date": "2026-12-30"
+    "hash": "faaee5b092e2b33f63aaa2b7155a561587f1a8f7579c2ce310d2493d47792e74",
+    "date": "2026-12-31"
   },
   "/destinations/hungary/": {
-    "hash": "3bab711509ac82155fb0fc1cbde636a6823f5effb4abe22ff7e23857559ff02a",
-    "date": "2026-12-30"
+    "hash": "3e2e3d778002592af6f2921814215d37915184c521dd2212dce0892603bea7fc",
+    "date": "2026-12-31"
   },
   "/destinations/norway/": {
-    "hash": "c33570c2b551cb286ce0155ba2873a6995cfcc44a7490b228d856f26b41220d9",
-    "date": "2026-12-30"
+    "hash": "a12d717fabf50195e77c79c98b50639e874df7e2077beda5a65f3363cce28914",
+    "date": "2026-12-31"
   },
   "/destinations/sweden/": {
-    "hash": "bb01cf6c770ad8611f53b99d37551d2c4ff10524b9336fe7946ed6b0db8af2b0",
-    "date": "2026-12-30"
+    "hash": "505226ad7ad7c06677bc0f5fba4cec87b30f50ee30c628a4a9ab54d0808a504b",
+    "date": "2026-12-31"
   },
   "/destinations/denmark/": {
-    "hash": "5eae7e8ca81d4463113a7097ae09ba294ba915c6b2d4984bb8e7c11dfa5ddde2",
-    "date": "2026-12-30"
+    "hash": "ae9f546417cc6f518fed5d0aaf6c94cf4452d1d42cf758dc12385fef3ae8b58b",
+    "date": "2026-12-31"
   },
   "/destinations/faroe/": {
-    "hash": "d0a71b19592e8a79b29881c3f6c6f4227dc8e4c5fb54e2ea95cdbdbb92243f06",
-    "date": "2026-12-30"
+    "hash": "45ac7245a3b63cb1bfb1406b4beefe67045eaaf5c2c4b7bc5bfa140b34346707",
+    "date": "2026-12-31"
   },
   "/destinations/russia/": {
-    "hash": "bda5259720e728e9143e2930508f1ef7beb9550a209887bd0efb93d75e97d6e2",
-    "date": "2026-12-30"
+    "hash": "7e1a94c0c4a45c45ed5964d38b1af6745316146205a772f7de5a3f057f5b2c98",
+    "date": "2026-12-31"
   },
   "/destinations/vatican/": {
-    "hash": "1c301470cae47ec8b7cd74f2e1510b8de80d1db5b03d8b0da848db38f638aeb4",
-    "date": "2026-12-30"
+    "hash": "091e861bd53acf43cb5f283830e84b1b3aed1ef727a437f5b0734db377299a82",
+    "date": "2026-12-31"
   },
   "/destinations/": {
-    "hash": "7c1b934c6d0fc95462aefd06c4ff205350e16e3b5a53de248399b617617f8e8b",
-    "date": "2026-12-30"
+    "hash": "2a1a12154124e5e55b3b0e184f75017fedd19b6ac4382790500650367e4e6ada",
+    "date": "2026-12-31"
   },
   "/about/": {
     "hash": "a760eca043b69f563c0a4f2ee7a76978dff2235201a26654475998f074a9ea2d",
     "date": "2026-12-31"
   },
   "/stories/": {
-    "hash": "58b0285a51718bef2db3dda0ab15b77101952256a78e3cf46eb6e4306fba2817",
-    "date": "2026-12-30"
+    "hash": "eecdc3235da63295fc42a691e3234f633617aa7a08ff015cd4a15bbe343936da",
+    "date": "2026-12-31"
   },
   "/news/": {
     "hash": "bc11aa328401176705d7c9ddd87b00aa97b3610fdb980cb91556d0c66bf9e3c1",
@@ -1140,8 +1140,8 @@
     "date": "2026-11-25"
   },
   "/404.html": {
-    "hash": "400b4c7f6956ee89b81c9098819f560ff01e18c2fa7cced1c12e1c2393f8ddbf",
-    "date": "2026-12-30"
+    "hash": "94d564a135ccf115637f04e9cb05c62e69c3c3053680ad00d52e7a093d66ad43",
+    "date": "2026-12-31"
   },
   "news:paris-nightclubs-revival-2026": {
     "hash": "78e3804114030015707a974d6a22308085685772239ac3a1767a4394974e9d08",
@@ -1212,32 +1212,32 @@
     "date": "2026-12-06"
   },
   "/series/heritage/": {
-    "hash": "f47a456e741b03b4c4ffd2f5b51d38c4eea73ad141e05f5fdfe4188f60a308ae",
-    "date": "2026-12-30"
+    "hash": "abd16de51527f1e46b78aa60c56b058b66263d7f4a8b34cd40ac407c75731e0f",
+    "date": "2026-12-31"
   },
   "/series/christmas-markets/": {
-    "hash": "2ea03fec56d1c6b27946a6e29ab77ee3279aa53cdb656b36cc17866d827df1d8",
-    "date": "2026-12-30"
+    "hash": "3c59fb6dc23b92a140989a2eb56abc3e1bb4aea90cc1346a03df07c5b5c307b7",
+    "date": "2026-12-31"
   },
   "/series/pilgrimage/": {
-    "hash": "b7b9c5dda8aa1356a805d8b6e68ae8e07097a62266f5bbc11406e160c31588e4",
-    "date": "2026-12-30"
+    "hash": "f3ab5df32d3591316c1c2d5919ec408bb5fa2d83c9aa5a1af841b134c8e0ea80",
+    "date": "2026-12-31"
   },
   "/series/day-trips/": {
-    "hash": "fd096dd09ab3c13c82b9f349d8dba11b4a93483d49285c0e90e199e50d0be0ed",
-    "date": "2026-12-30"
+    "hash": "0aaacf88cd76e5823da86a00d3bd05402e9129eb78df873055fd4f5e4ab80511",
+    "date": "2026-12-31"
   },
   "/series/odd-places/": {
-    "hash": "ca04dabe7f35d6f12f5a9f46466cf2bc8e898e9ed357b2676abba2437ad379f8",
-    "date": "2026-12-30"
+    "hash": "a049d2407744586ac1cabac183e6be41cd86e0c45f531a4fdac2339fd488696f",
+    "date": "2026-12-31"
   },
   "/series/roman-legacy/": {
-    "hash": "6a2b7c0017b35c6b3117bd52de0bf88a727163cd6ec0069accc6bd62b358990c",
-    "date": "2026-12-30"
+    "hash": "1ae2bb08e23a425abb29b9d3a0869ab589f6b5d67ec6f9fdfe6819613a57be11",
+    "date": "2026-12-31"
   },
   "/series/": {
-    "hash": "5b3350b17c1b101744173cd17df633c25aef9545b838002a54ff72ac409775ed",
-    "date": "2026-12-30"
+    "hash": "40e811725ad20dd46039fcccda5002b76a817b33bd96075e3bb1a2830baf4ad9",
+    "date": "2026-12-31"
   },
   "/journal/page/11/": {
     "hash": "9b7f8975773be431ee3958b4c4a5bdf53f4ac8cf0224bb137ad251e11be842bf",
@@ -1252,8 +1252,8 @@
     "date": "2026-11-22"
   },
   "/news/naha-shuri-castle-seiden-restored-2026/": {
-    "hash": "eebc175aeb21d5b09919e675558e27e7cf5532252ce6e2fa47cce5480714cb42",
-    "date": "2026-12-30"
+    "hash": "1bdd68c48b3c9012ca56e469bd92a739e9edd7f31ec92231746302797b7c3f3c",
+    "date": "2026-12-31"
   },
   "/journal/japan/page/4/": {
     "hash": "7c64960f9c5e7f16d271fcecb70cf4762c4da289fc3fa8e3533624a5e995d63a",
@@ -1392,7 +1392,7 @@
     "date": "2026-12-08"
   },
   "/series/austria/": {
-    "hash": "0410e2cb7a8f75eb7f405121eb150e56ddacdad19eea88b81b1caff4d8cface9",
+    "hash": "48fa77678d4fc1d700e97637d59775f262ac0e194bab039b87a752d0d65d64b3",
     "date": "2026-12-31"
   },
   "news:metz-shigeru-ban-retrospective-2026": {
@@ -1540,7 +1540,7 @@
     "date": "2026-12-26"
   },
   "/stories/toyama-starbucks/": {
-    "hash": "b7fe8f16b73cd3793f34d42355a9fe8cf6dc7eef523b9c0b17a58c99618842b0",
+    "hash": "6f64d4d3b7daba4ca922f9aa1d2e5a5e153630f479fa81a10500c44af2ec4dc1",
     "date": "2026-12-31"
   },
   "article:toyama-museum": {
@@ -1548,7 +1548,7 @@
     "date": "2026-12-26"
   },
   "/stories/toyama-museum/": {
-    "hash": "ffd8be5e62f51433e225a66fedc6c45e6e0c38f3bb323d5a470b17f0d1778c39",
+    "hash": "d6e6258a7d54ae5caf10d54d43e967fa989555f3de8e9da229ecb385d7ffe318",
     "date": "2026-12-31"
   },
   "news:dezeen-best-hotels-2026-japan": {
@@ -1600,7 +1600,7 @@
     "date": "2026-12-30"
   },
   "/stories/toyama-glass-museum/": {
-    "hash": "6b330c1e0fe0b23d1d49d817fe5511f798c7f6822d1fdbfb5e4caf30e4880509",
+    "hash": "d13e0871b65ccae6200ecd58a3e09c113351ebcd3fbedd73d2a341310d1dd8da",
     "date": "2026-12-31"
   },
   "article:takaoka-doraemon": {
@@ -1608,7 +1608,7 @@
     "date": "2026-12-30"
   },
   "/stories/takaoka-doraemon/": {
-    "hash": "d5dc5e354f71c211628c77e55cd554b6479b7b1a6230d9172d25e07063fd9408",
+    "hash": "7e960a6b0c5420fdb90b9d51c744d0234b7e81bea3f76cf02984d88bea1171db",
     "date": "2026-12-31"
   },
   "news:wallpaper-four-destinations-2027": {
@@ -1621,6 +1621,14 @@
   },
   "/photography/": {
     "hash": "ecddcdbaada14f072406586d186960b29462aaa327dfa031cd58aeb50b56e8fc",
+    "date": "2026-12-31"
+  },
+  "article:toyama-iwase": {
+    "hash": "5a1fc12640a316cec8ce9f22f4575325d74c2610f6a5e1e4794c85b843656b4b",
+    "date": "2026-12-31"
+  },
+  "/stories/toyama-iwase/": {
+    "hash": "3b9b8541dbdc2862abbb74fa12ea5408cf7f306cd51bd5bc43fccfecb64a7327",
     "date": "2026-12-31"
   }
 }
